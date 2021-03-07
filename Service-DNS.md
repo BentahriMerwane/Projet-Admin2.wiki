@@ -14,16 +14,19 @@
 
 ## Eléments de configuration
 </details>
+
 # Etat des configurations :
 <details>
 <summary> Détail </summary>
 
 </details>
+
 # Documentation :
 <details>
 <summary> Détail </summary>
 
 </details>
+
 # Sécurisation :
 <details>
 <summary> Détail </summary>
