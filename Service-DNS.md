@@ -18,9 +18,12 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 
 ## Comparatif (non finalisé)
 
-
-***
-
+<table>
+<tr>
+<td>poire</td>
+<td>pomme</td>
+</tr>
+</table>
 
 ## Choix, descriptif précis et justification de la solution
 
@@ -44,6 +47,4 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 <summary> Détail </summary>
 
 </details>
-***
 
-***
