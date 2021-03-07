@@ -20,7 +20,7 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 
 <table>
 <tr>
-<td>poire</td>
+<td><b>Solution </b></td>
 <td>pomme</td>
 </tr>
 </table>
