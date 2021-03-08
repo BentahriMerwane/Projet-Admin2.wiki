@@ -46,6 +46,8 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 ## Éléments de configuration
 * Installation des paquets BIND.
 
+## Shéma de l'entreprise : 
+
 </details>
 
 # État des configurations :
