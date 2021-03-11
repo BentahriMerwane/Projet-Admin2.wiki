@@ -48,7 +48,6 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 ## Shéma de l'entreprise : 
 
-![](D:\coursEPHEC\2eme\2éme Quadri\admin\projet\Shéma réseaux de l'entreprise ( DNS ))
 
 </details>
 
