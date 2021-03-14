@@ -47,7 +47,7 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 * Installation des paquets BIND.
 
 ## Shéma de l'entreprise : 
-
+[https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#](https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#)
 
 </details>
 
