@@ -44,14 +44,15 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 
 ## Éléments de configuration
-*Installation de docker
-*Installation des paquets BIND.
-*Création d'un conteneur docker qui seras le serveur DNS et qui répondras à toutes les demandes sur le port 53.
-*Création des zones et enregistrement répondants aux besoins de l'entreprise.
-*Sécuriser le serveur
+* Installation de docker
+* Installation des paquets BIND.
+* Création d'un conteneur docker qui seras le serveur DNS et qui répondras à toutes les demandes sur le port 53.
+* Création des zones et enregistrement répondants aux besoins de l'entreprise.
+* Sécuriser le serveur
 
 ## Shéma de l'entreprise : 
-[https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#](https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#)
+
+https://lucid.app/lucidchart/invitations/accept/e89620fc-c251-4bbc-8f91-5f2529e1af0e?viewport_loc=-336.41859110621766%2C-21.58835878756477%2C2993.585751875648%2C1388.8510820000001%2CPBkiUup~0qcc
 
 </details>
 
