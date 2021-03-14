@@ -9,7 +9,7 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 ## Identification et comparaison des solutions possibles
 
 * Utilisation de nos propres serveurs(VPS) disposant d'un paquet BIND.
-* Utilisation de serveurs DNS publics.
+* Utilisation de serveurs DNS publics(Comme Google Public DNS : 8.8.8.8).
 
 ## Descriptif des solutions possibles
 
