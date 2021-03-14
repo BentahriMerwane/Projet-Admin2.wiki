@@ -40,11 +40,15 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 ## Choix, descriptif précis et justification de la solution
 
 Suite à l'analyse, nous préconisons la solution de notre VPS parce que nous somme maître du VPS, toutes ces ressources nous appartiennent pour configurer le DNS de l'entreprise. Ensuite mon VPS ne m'est pas limité que pour le DNS, je pourrais aussi l'utiliser pour tous les autres besoins de l'entreprise et de manière bien séparé. Enfin si l'entreprise évolue et bien nous avons la possibilité de faire améliorer les ressource du VPS.
-Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pour la majorité des services de l'entreprise.   
+Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pour la majorité des services de l'entreprise. De plus nous utiliserons Bind qui est l'un des services le plus utiliser pour la création de serveurs de noms de domaines avec des années utilisations dans le monde il fait partis des doyens du DNS ce qui nous offres un large choix de documentations.   
 
 
 ## Éléments de configuration
-* Installation des paquets BIND.
+*Installation de docker
+*Installation des paquets BIND.
+*Création d'un conteneur docker qui seras le serveur DNS et qui répondras à toutes les demandes sur le port 53.
+*Création des zones et enregistrement répondants aux besoins de l'entreprise.
+*Sécuriser le serveur
 
 ## Shéma de l'entreprise : 
 [https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#](https://lucid.app/lucidchart/4962a5ac-5b30-4428-a0ee-08029f194d84/edit?shared=true&page=PBkiUup~0qcc#)
