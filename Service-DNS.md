@@ -70,9 +70,14 @@ N'ayant pas accès au VPS pour le moment, nous n'avons pas eu droit à des erreu
 <details>
 <summary> Détail </summary>
 
-## Requêtes Clients ouvert à tous
+## Les données envoyées ne sont pas cryptées
 
-Ce qui veut dire que n'importe qui peut faire une requête à notre serveur.On va donc restreindre les requêtes aux utilisateurs connecté au réseau de l'entreprise. 
+Les réponses aux requêtes ne sont pas cryptées et donc envoyées en claire sur le réseau. 
+Pour résoudre ce problème il nous faut implémenter DNSSEC.
+
+## Requêtes Clients ouvertes à tous
+
+Ce qui veut dire que n'importe qui peut faire une requête à notre serveur. On va donc restreindre les requêtes aux utilisateurs connecté au réseau de l'entreprise. 
 
 Pour éviter le problème on rajoute des restrictions sur les requêtes reçues grâce à la commande ci-dessous dans le fichier **named.conf.options**.
 ```
