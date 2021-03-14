@@ -47,16 +47,20 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 <details>
 <summary> Détail </summary>
 
-## organisation des configurations : 
+## Organisation des configurations : 
 
 
 ## Modification du service : 
 
 ## Mise à jour du service : 
 
-## troubleshooting : 
+## Troubleshooting :
+ 
+Les logs se situe ici : /var/log/messages
 
 ## Erreurs fréquentes et solutions : 
+
+N'ayant pas accès au VPS pour le moment, nous n'avons pas eu droit à des erreurs lors de l'implémentation. (section à rédigée quand le VPS sera de nouveau up)
 
 </details>
 
