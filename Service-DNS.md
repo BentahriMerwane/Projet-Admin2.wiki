@@ -43,7 +43,7 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 </details>
 
-# Documentation :
+# Maintenance du service:
 <details>
 <summary> Détail </summary>
 
