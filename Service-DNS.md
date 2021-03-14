@@ -37,7 +37,7 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 </details>
 
-# État des configurations :
+#  État des configurations :
 <details>
 <summary> Détail </summary>
 
@@ -46,6 +46,17 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 # Maintenance du service:
 <details>
 <summary> Détail </summary>
+
+## organisation des configurations : 
+
+
+## Modification du service : 
+
+## Mise à jour du service : 
+
+## troubleshooting : 
+
+## Erreurs fréquentes et solutions : 
 
 </details>
 
