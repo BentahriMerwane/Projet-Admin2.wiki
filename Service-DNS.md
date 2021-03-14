@@ -16,26 +16,7 @@ Le client a besoin que ses postes  puissent bénéficier d’un accès aux servi
 * A. Serveurs personnels (VPS) BIND : Ne pas dépendre d'un fournisseur comme demander, pouvoir maintenir ses serveurs ex : en cas de problèmes directement y accéder, Confidentialité/Protection données : l'historique des résolutions de noms nous appartient et ne peut être vue ou utiliser par quiconque de l'extérieur, La vitesse : ma cache est local donc je peux ajouter les sites les plus demander de l'entreprise. 
 * B. Les serveurs publics sont gratuit, mais nous n'avons pas confiance dans l'utilisation de nos données et la sécurité.
 
-## Comparatif (non finalisé)
 
-<table>
-<tr>
-<td><b>Solution </b></td>
-<td><b>Prix </b></td>
-<td><b>Processeur</b></td>
-<td><b>Mémoire</b></td>
-<td><b>Stockage</b></td>
-<td><b>Bande passante publique</b></td>
-</tr>
-<tr>
-<td>A. VPS</td>
-<td> - </td>
-<td>1 vCore </td>
-<td>2 Go </td>
-<td>20 Go SSD SATA</td>
-<td>100 Mbit/s</td>
-</tr>
-</table>
 
 ## Choix, descriptif précis et justification de la solution
 
@@ -50,7 +31,7 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 * Création des zones et enregistrement répondants aux besoins de l'entreprise.
 * Sécuriser le serveur
 
-## Shéma de l'entreprise : 
+## Schéma de l'entreprise : 
 
 https://lucid.app/lucidchart/invitations/accept/e89620fc-c251-4bbc-8f91-5f2529e1af0e?viewport_loc=-336.41859110621766%2C-21.58835878756477%2C2993.585751875648%2C1388.8510820000001%2CPBkiUup~0qcc
 
