@@ -33,7 +33,7 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 ## Schéma de l'entreprise : 
 
-https://lucid.app/lucidchart/invitations/accept/e89620fc-c251-4bbc-8f91-5f2529e1af0e?viewport_loc=-336.41859110621766%2C-21.58835878756477%2C2993.585751875648%2C1388.8510820000001%2CPBkiUup~0qcc
+<img src="https://github.com/BentahriMerwane/Projet-Admin2/blob/main/Sh%C3%A9ma%20r%C3%A9seaux%20de%20l'entreprise%20(%20DNS%20).png">
 
 </details>
 
