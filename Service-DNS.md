@@ -48,9 +48,11 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 <summary> Détail </summary>
 
 ## Organisation des configurations : 
-
+Toute les configs sont situés dans : /etc/bind/
 
 ## Modification du service : 
+
+Il suffit d'aller modifier les fichiers de configurations et y rajouter, supprimer et modifier les sites renseignés  
 
 ## Mise à jour du service : 
 
