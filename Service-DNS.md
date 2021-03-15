@@ -56,10 +56,10 @@ Il suffit d'aller modifier les fichiers de configurations et y rajouter, supprim
 
 ## Mise à jour du service : 
 
-Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop`
-Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  (compare les versions et télécharge si nouvelle)
-Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` 
-Puis redemarrer le services : `service named start`
+* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop`
+* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  (compare les versions et télécharge si nouvelle)
+* Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` 
+* Puis redemarrer le services : `service named start`
 
 ## Troubleshooting :
  
