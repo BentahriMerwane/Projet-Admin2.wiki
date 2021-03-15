@@ -1,4 +1,5 @@
 # <a href="Home">Home</a>
+# <a href="Service-DNS">Service DNS</a>
 # DNS
 * <a href="Analyse-DNS">Analyse</a>
 * <a href="Configuration-DNS">Configuration</a>
