@@ -49,6 +49,19 @@ Un VPS n'a pas qu'un seul utiliser il est fort polyvalent et offre une place pou
 
 ## Organisation des configurations : 
 Toute les configs sont situés dans : /etc/bind/
+```
+/
+|
+--etc
+    |
+    --bind
+         |
+         --named.conf
+         --named.conf.local
+         --named.conf.options
+         --db.wtl1-3.ephec-ti.be
+         --db.135.125.101
+```
 
 ## Modification du service : 
 
