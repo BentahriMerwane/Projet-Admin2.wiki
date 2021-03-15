@@ -4,7 +4,7 @@
 
 ## Besoins techniques
 
-Le client a besoin que ses postes  puissent bénéficier d’un accès aux services internes et externes (résolution DNS). Des services qui seront gérés par notre équipe qualifiée pour la configuration du DNS, tout dois être sous contrôle de notre équipe. Le client souhaite de ne pas utiliser des services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. 
+Le client a besoin que ses postes  puissent bénéficier d’un accès aux services internes et(résolveur DNS) et SOA externe. Des services qui seront gérés par notre équipe qualifiée pour la configuration du DNS, tout dois être sous contrôle de notre équipe. Le client souhaite de ne pas utiliser des services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. 
 
 ## Identification et comparaison des solutions possibles
 
