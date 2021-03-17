@@ -17,21 +17,26 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <thead>
 <tr>
 <td><b>Solution </b></td>
-<td><b>Prix </b></td>
-<td><b>Processeur</b></td>
-<td><b>Mémoire</b></td>
-<td><b>Stockage</b></td>
-<td><b>Bande passante publique</b></td>
+<td><b>Avantage</b></td>
+<td><b>Inconvénient</b></td>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>A. VPS</td>
-<td> - </td>
-<td>1 vCore </td>
-<td>2 Go </td>
-<td>20 Go SSD SATA</td>
-<td>100 Mbit/s</td>
+<td>A. Bind9</td>
+<td> 
+* Le plus utilisé dans le monde
+* Documentation riche
+* multiplateforme 
+* Peut vérifier la source des requêtes
+* Extensions de sécurité DNS (DNSSEC)
+* Prend en charge IPV6
+* Fonction de limitation du taux de réponse (RRL) : Cela réduit considérablement les effets du déni de service distribué DNS (DDoS) sur les ordinateurs clients.
+
+
+ </td>
+<td> </td>
+
 </tr>
 </tbody>
 </table>
