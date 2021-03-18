@@ -48,21 +48,32 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 
 </tr>
 <tr>
-<td>C. PowerDNS</td>
-<td>* logiciel gratuit et OpenSource * Prend en charge IPv4 et IPv6, UDP / TCP *  Grâce à l'utilisation de techniques de programmation intelligentes, PowerDNS offre des performances de résolution de domaine très élevées. *  Sécurité: les fonctionnalités de la bibliothèque ont été utilisées pour atténuer les risques de dépassement de mémoire tampon </td>
+<td>C.PowerDNS</td>
+<td>* logiciel gratuit et OpenSource * Prend en charge IPv4 et IPv6, UDP / TCP *  Grâce à l'utilisation de techniques de programmation intelligentes, PowerDNS offre des performances de résolution de domaine très élevées. *  Sécurité : les fonctionnalités de la bibliothèque ont été utilisées pour atténuer les risques de dépassement de mémoire tampon </td>
 <td> - </td>
 
 </tr>
-
-
+<tr>
+<td>D.Dnsmasq </td>
+<td>* fournit un support IPv6 complet * Il est conçu pour être léger et avoir un faible encombrement * Peut aussi faire du DHCP *  Parfait pour petit réseau  </td>
+<td>Ne peut être utilisé que comme résolveur</td>
+</tr>
 
 </tbody>
 </table>
 
 
-
-
-
 # Choix, descriptif précis et justification de la solution
 
+Comme solution nous avons choisis <b>BIND9 : </b>
+* Le plus utilisé au monde avec une documentation très large
+* Gratuit et fournis avec notre matériel
+* Propose  à  la  fois  d’être  un résolveur DNS OU un SOA
+* Reconnue comme étant stable avec des nombreuses fonctionnalités
+* Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
+
 # Éléments de configuration
+* Création de conteneur Docker, un conteneur par services. Ici une image Bind qui prend le UDP et TCP au port 53.
+* Installation de bind dans le conteneur via son image.
+* Créations de zones. 
+* une délégation de nos configurations à la zone parent. 
