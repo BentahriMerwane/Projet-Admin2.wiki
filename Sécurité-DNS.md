@@ -28,3 +28,6 @@ allow-query { interne; };
 Ensuite, on rajouter la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'authorise pas le transfert des fichiers de zone.
 
 Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce qui camouflera la version de Bind installée sur le serveur.
+
+
+Source principale : <a href="https://www.it-connect.fr/securiser-dns-bind9-serveur-unique%ef%bb%bf/">IT Connect</a>
