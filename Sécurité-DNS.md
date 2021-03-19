@@ -1,4 +1,4 @@
-# Sécurisation :
+# Sécurisation
 
 ## Identification des risques
 
