@@ -26,4 +26,5 @@ acl "interne" { 192.168.0.0/24; };
 allow-query { interne; };
 ```
 Ensuite, on rajouter la commande `allow-transfer { none; };` dans le fichier **named.conf.options**. Cette commande n'authorise pas le transfert des fichiers de zone.
+
 Enfin, on ajoute `version "Unknown";` dans le fichier **named.conf.options** ce qui camouflera la version de Bind installée sur le serveur.
