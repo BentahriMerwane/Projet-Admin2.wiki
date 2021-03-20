@@ -6,7 +6,7 @@ La configuration de notre serveur DNS de la société WoodyToys permet bien de r
 
 La configuration de notre serveur DNS c'est effectuer grâce à 6 fichiers que nous avons configurés : 
 
-1. [lien vers named.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/named.conf) : Le fichier principal pour une configuration à l'aide de BIND9. 
+1. [named.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/named.conf) : Le fichier principal pour une configuration à l'aide de BIND9. 
 
 
 
