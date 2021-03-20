@@ -17,6 +17,15 @@ La configuration de notre serveur DNS c'est effectuer grâce à 5 fichiers que n
 5. [db.tl1-3.ephec-ti.be](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/db.tl1-3.ephec-ti.be) : mon fichier de zone contenant tous les enregistrements nécessaires.
 
 
+### Tests de ma configuration : 
+
+Pour effectuer des tests sur ma configuration, j'ai utilisé La commande** dig** : Elle permet d'interroger directement le serveur DNS de son choix et d'obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
+
+![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
+
+Comme vous pouvez constater sur l'image ci-dessus ma commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
+
+
 
 
 
