@@ -3,30 +3,23 @@
 La configuration de notre serveur DNS de la société WoodyToys permet bien de répondre aux requêtes a la zone : tl1-3.ephec-ti.be.
 
 ``## Procédure d'installation : ``
+#Notre image seras issu d'une image Ubuntu
+FROM ubuntu:bionic -> L’instruction FROM définit l’image de conteneur
 
-``Tout d'abord j'ai créé ma propre image docker via une dockerfile contenant les instructions nécessaires a la création de mon serveur DNS.``
+# vérification de MAJ, installation de MAj, installions bind9 sur notre image
+RUN apt update && apt upgrade -y && apt install bind9 bind9utils -y -> L’instruction RUN spécifie les commandes à exécuter
 
-``-> la création de mon dockerfile : ``
+#Copie les fichiers de configuration préconfigurer
 
-``#Notre image seras issus d'un image ubuntu``
-``FROM ubuntu:bionic``
+COPY named.conf /etc/bind/ -> permet de copier les déjà configurer
+COPY named.conf.options /etc/bind/
+COPY named.conf.default_zones /etc/bind/
+COPY named.conf.local /etc/bind/
 
-``# verification de MAJ,installation de MAj,installions bind9 sur notre image``
-``RUN apt update && apt upgrade -y && apt install bind9 bind9utils -y``
+COPY db.tl1-3.ephec-ti.be /etc/bind/zones/
 
-``#Copie les fichiers de configuration pré-configurer``
+#Ouverture du port 53 en UDP/TCP
+EXPOSE 53/udp 53/tcp
 
-``COPY named.conf /etc/bind/``
-``COPY named.conf.options /etc/bind/``
-``COPY named.conf.default_zones /etc/bind/``
-``COPY named.conf.local /etc/bind/``
-
-``COPY db.tl1-3.ephec-ti.be /etc/bind/zones/``
-
-``#Ouvertuer du port 53 en UDP/TCP``
-``EXPOSE 53/udp 53/tcp``
-
-``#commande qui permet au serveur la lecture de la configuration BINd9``
-``CMD named -g``
-
-
+#commande qui permet au serveur la lecture de la configuration BINd9
+CMD named -g
