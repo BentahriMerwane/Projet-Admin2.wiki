@@ -11,3 +11,15 @@ Dont voici la liste des fichiers :
 * named.conf.local (fichier de zone)
 * named.conf.default_zone (un fichier contenant les zones par défaut forward, reverse, et broadcast.)
 * db.tl1-3.ephec-ti.be. ( fichier contenant les machines site web et services autoriser sur le DNS)
+
+
+## Modification du service
+
+Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou juste modifier un site déjà présents, il suffit de se rendre dans le fichier : ```db.tl1-3.ephec-ti.be.```  qui se trouvent dans ```/etc/bind/```
+
+
+## Mise à jour du ou des services
+
+## Troubleshooting
+
+## Erreurs fréquents 
