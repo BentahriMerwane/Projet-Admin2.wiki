@@ -28,11 +28,7 @@ Pour effectuer des tests sur ma configuration, j'ai utilisé La commande** dig**
 Comme vous pouvez constater sur l'image ci-dessus ma commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
 
 
-
-
-
-
-
+Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
 
 
 Source : https://wiki.debian.org/fr/Bind9
