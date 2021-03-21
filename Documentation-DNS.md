@@ -22,4 +22,8 @@ Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou j
 
 ## Troubleshooting
 
+### LOGS
+
+Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
+
 ## Erreurs fréquents 
