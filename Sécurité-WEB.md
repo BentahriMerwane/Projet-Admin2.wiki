@@ -17,4 +17,14 @@ un site permettant de sauver les données utilisateurs est fort convoité par de
 modifier certain lien ou code du site pour que les hackers puissent rediriger un utilisateur vers un virus ou autre ...
 
 ### * **Intrusion sur le serveur web**: 
-Une   intrusion   web   désigne un accès non  autorisé à un serveur web.Les objectifs d’une intrusion web peuvent être multiples.En général,il  s’agit d’ypérenniser un    accès    discret    à    des    fins malveillantes.    (e.g:    fuites    de données, utilisation   du   serveur comme    vecteur    d’attaque, demande de rançon, défaçage...).
+Une   intrusion   web   désigne un accès non  autorisé à un serveur web.Les objectifs d’une intrusion web peuvent être multiples.En général,il  s’agit d’y pérenniser un    accès    discret    à    des    fins malveillantes.    (e.g:    fuites    de données, utilisation   du   serveur comme    vecteur    d’attaque, demande de rançon, défaçage...).
+
+## Les contre-mesures
+
+* Installation minimale et mot de passe sécurisé
+* Installer les mises à jour critiques
+*Protégez les attaques DDOS et durcissement
+* Activer la journalisation  (Log)
+*Sécurisation  avec des certificats SSL/TLS
+
+
