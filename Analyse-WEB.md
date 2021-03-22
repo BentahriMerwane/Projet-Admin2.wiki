@@ -38,15 +38,28 @@
 <tr>
 <td>B. IIS</td>
 
-<td> avantages </td>
+<td>
+* Permet d'héberger des sites web dynamiques développés en ASP/ASP.NET .
+*Serveur très flexible et facile à manager  
+</td>
 
-<td> inconvenient </td>
+<td> 
+* Logiciel propriétaire de Windows 
+* Fonctionne principalement sous Windows 
+* programation en C ++
+</td>
 
 </tr>
 <tr>
 <td>C. NGINX</td>
-<td> </td>
-<td> - </td>
+<td>
+* Gratuit et libre.
+* Fonctionne très bien sous Unix.
+* Documentation riche.
+* Fonctionne ne asynchrone. 
+* Très modulaire : un noyau minimal et de nombreux modules, venant compléter les fonctions de base.
+</td>
+<td>* Ne supporte pas les bibliothèques dynamiques partagées. </td>
 
 
 </tbody>
