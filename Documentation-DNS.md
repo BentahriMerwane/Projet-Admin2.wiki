@@ -20,26 +20,30 @@ Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou j
 
 ## Mise à jour du ou des services
 
-### Mise à jour de Bind
-* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop`
-* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  (compare les versions et télécharge si nouvelle)
-* Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` 
-* Puis redemarrer le services : `service named start`
+### Maj des zones, hôte, etc. 
+* Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` .
+* Pour rajouter, supprimer ou modifier un hôte cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` .
+
+### Maj de Bind.
+* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
+* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  .(compare les versions et télécharge si nouvelle)
+* Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` .
+* Puis redemarrer le services : `service named start` .
 
 ## Troubleshooting
 
 ### LOGS
 
 Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
-Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker logs conteneur
+Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker logs conteneur .
 
 ## Erreurs fréquentes 
 
-* Mon fichier de zone étais mal configuer : 
-Solution : named-checkconf -z
+* Mon fichier de zone étais mal configuré : 
+Solution : ```named-checkconf -z```
 
-* Lors de la commande dig qui tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
+* Lors de la commande ´´´dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
 
-**### Solution : REFUSED** -> j'avais mis les mauvais adresse IP dans le allow-query et le listen-on.
+**### Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
 
-**### Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de noms «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+**### Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de nom «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
