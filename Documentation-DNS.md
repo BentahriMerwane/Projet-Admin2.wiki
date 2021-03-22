@@ -33,5 +33,7 @@ Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker l
 Solution : named-checkconf -z
 
 * Lors de la commande dig qui tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
-solution : REFUSED : j'avais mis les mauvais adresse IP dans le allow-query et le listen-on.
-Solution : SERVERFAIL : j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de noms «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+
+**### Solution : REFUSED** -> j'avais mis les mauvais adresse IP dans le allow-query et le listen-on.
+
+**### Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de noms «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
