@@ -4,7 +4,9 @@
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-* Apache2 : 
+* Apache2 : Apache est un logiciel libre crée et maintenu par la fondation Apache. Il est l'un des server web les plus utilisés au monde. Il fonctionne principalement sous Unix et Windows. Apache est conçu pour prendre en charge de nombreux modules lui donnant des fonctionnalités supplémentaires.
+* IIS : Logiciel propriétaire de Windows. Fais aussi partit des serveurs les plus utilisés. Mauvaises réputation dans ces début en cause de nombreuses failles de sécurité. 
+* NGINX : 
 
 ## Comparatif 
 
@@ -29,7 +31,7 @@ incové
 
 </tr>
 <tr>
-<td>B.</td>
+<td>B. IIS</td>
 
 <td> avantages </td>
 
@@ -37,16 +39,10 @@ incové
 
 </tr>
 <tr>
-<td>C.</td>
+<td>C. NGINX</td>
 <td> </td>
 <td> - </td>
 
-</tr>
-<tr>
-<td>D. </td>
-<td>  </td>
-<td>incovenients</td>
-</tr>
 
 </tbody>
 </table>
