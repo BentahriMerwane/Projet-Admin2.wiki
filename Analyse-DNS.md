@@ -66,6 +66,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td> DNSSEC depuis V2.69 </td>
 <td> V </td>
 <td> LINUX</td>
+<td> documentation moindre </td>
 
 
 </tbody>
