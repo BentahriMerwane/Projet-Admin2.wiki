@@ -19,6 +19,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td><b>Solution </b></td>
 <td><b>Serveur autoritaire</b></td>
 <td><b> Serveur Récursif</b></td>
+<td> V </td>
 <td><b> Sécurité </b></td>
 <td><b> Supporte IPV6 </b></td>
 <td><b> Plateforme </b></td>
@@ -29,6 +30,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <tbody>
 <tr>
 <td>A. Bind9</td>
+<td> V </td>
 <td> V </td>
 <td> V </td>
 <td> Extensions de sécurité DNS (DNSSEC) </td>
