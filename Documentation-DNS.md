@@ -42,7 +42,7 @@ Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker l
 * Mon fichier de zone étais mal configuré : 
 Solution : ```named-checkconf -z```
 
-* Lors de la commande ´´´dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
+* Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
 
 **### Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
 
