@@ -25,3 +25,8 @@
 * <a href="Configuration-VOIP">Configuration</a>
 * <a href="Documentation-VOIP">Documentation</a>
 * <a href="Sécurité-VOIP">Sécurité</a>
+# PROTOTYPE
+* <a href="Analyse-PROTOTYPE">Analyse</a>
+* <a href="Configuration-PROTOTYPE">Configuration</a>
+* <a href="Documentation-PROTOTYPE">Documentation</a>
+* <a href="Sécurité-PROTOTYPE">Sécurité</a>
