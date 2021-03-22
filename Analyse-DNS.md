@@ -31,7 +31,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td>A. Bind9</td>
 <td> V </td>
 <td> V </td>
-<td> V </td>
+<td>  DNSSEC</td>
 <td> Extensions de sécurité DNS (DNSSEC) </td>
 <td> multiplateforme </td>
 <td> Documentation riche </td>
@@ -43,6 +43,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td> Partiel </td>
 <td>V </td>
 <td>Validation DNSSEC</td>
+<td>V </td>
 <td> multiplateforme </td>
 <td> Moindre </td>
 
