@@ -25,5 +25,6 @@ Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou j
 ### LOGS
 
 Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
+Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker logs conteneur
 
 ## Erreurs fréquents 
