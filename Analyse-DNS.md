@@ -17,34 +17,34 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <thead>
 <tr>
 <td><b>Solution </b></td>
-<td><b>Avantage</b></td>
-<td><b>Inconvénient</b></td>
+<td><b>Serveur autoritaire</b></td>
+<td><b> Serveur Récursif</b></td>
+<td><b> Sécurité </b></td>
+<td><b> Supporte IPV6 </b></td>
+<td><b> Plateforme </b></td>
+<td><b> Documentation </b></td>
 </tr>
 </thead>
 
 <tbody>
 <tr>
 <td>A. Bind9</td>
-<td> 
-* Le plus utilisé dans le monde
-* Documentation riche
-* multiplateforme 
-* Peut vérifier la source des requêtes
-* Extensions de sécurité DNS (DNSSEC)
-* Prend en charge IPV6
-* Fonction de limitation du taux de réponse (RRL) : Cela réduit considérablement les effets du déni de service distribué DNS (DDoS) sur les ordinateurs clients.
+<td> V </td>
+<td> V </td>
+<td> Extensions de sécurité DNS (DNSSEC) </td>
+<td> multiplateforme </td>
+<td> Documentation riche </td>
 
-<td>
-* Structure lourde donc pas possible sur machine avec peu de ressources
-</td>
 
 </tr>
 <tr>
 <td>B.Unbound </td>
+<td> Partiel </td>
+<td>V </td>
+<td>Validation DNSSEC</td>
+<td> multiplateforme </td>
+<td> Moindre </td>
 
-<td>* DNS-over-TLS qui permet aux clients de crypter leur communication. De plus, il prend en charge diverses normes modernes qui limitent la quantité de données échangées avec des serveurs faisant autorité. * Multiplateforme * un logiciel libre et open source *  la mise en cache et la résolution d'hôtes sur votre propre réseau local.  </td>
-
-<td> * Moins de documentations </td>
 
 </tr>
 <tr>
