@@ -1,7 +1,7 @@
 # <a href="Home">Home</a>
 
 # SCHÉMA ENTREPRISE
-* <a href="Shéma de l'enreprise">Schéma de l'entreprise</a>
+* <a href="Schéma de l'entreprise">Schéma de l'entreprise</a>
 # DNS
 * <a href="Analyse-DNS">Analyse</a>
 * <a href="Configuration-DNS">Configuration</a>
