@@ -1,6 +1,6 @@
 # Besoins techniques
 
-L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web internes et à leurs sites web en lignes. Pour ce faire nous allons devoir mettre en place un serveur DNS qui ai autorité sur le domaine l1-3.ephec-ti.be, ainsi qu'une base de données qui serviras à  l'hébergement des sites web.
+L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web internes et à leurs sites web en lignes. Pour ce faire nous allons devoir mettre en place un serveur DNS qui ai autorité sur le domaine l1-3.ephec-ti.be.
 
 # Identification et comparaison des solutions possibles
 
