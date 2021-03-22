@@ -56,6 +56,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td> Extensions de sécurité DNS (DNSSEC) </td>
 <td> V </td>
 <td> LINUX</td>
+<td> Documentation riche  </td>
 
 </tr>
 <tr>
