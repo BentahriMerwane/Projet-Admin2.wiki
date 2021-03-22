@@ -4,7 +4,7 @@
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-
+* Apache2 : 
 
 ## Comparatif 
 
@@ -19,7 +19,7 @@
 
 <tbody>
 <tr>
-<td>A.</td>
+<td>A. Apache2</td>
 <td> 
 avantages
 
