@@ -68,7 +68,12 @@
 
 # Choix, descriptif précis et justification de la solution
 
-Comme solution nous avons choisis <b> : </b>
+Comme solution nous avons choisis <b> Apache 2: </b>
 
+* L'un des web serveurs le plus ancien et le plus utilisés au monde possédant un documentation très large.
+* Gratuit et très facile à installer sur nos vps.
+* Prends en charge de nombreux modules qui peuvent nous fournir tout ce dont on a besoin. 
+* Facile à troubleshooter grâce à de nombreux scripts et logiciels libres qui peuvent analyser les logs.
+* Excellente stabilité.
 
 # Éléments de configuration
