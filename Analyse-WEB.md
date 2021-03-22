@@ -19,7 +19,7 @@
 
 <tbody>
 <tr>
-<td>A. Bind9</td>
+<td>A.</td>
 <td> 
 avantages
 
