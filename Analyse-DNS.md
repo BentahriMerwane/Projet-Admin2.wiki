@@ -32,7 +32,7 @@ L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web int
 <td> V </td>
 <td> V </td>
 <td>  DNSSEC</td>
-<td> Extensions de sécurité DNS (DNSSEC) </td>
+<td> V</td>
 <td> multiplateforme </td>
 <td> Documentation riche </td>
 
