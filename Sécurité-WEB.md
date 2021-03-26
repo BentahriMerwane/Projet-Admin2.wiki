@@ -7,6 +7,10 @@ Les attaques à l'encontre des applications web sont toujours nuisibles, car ell
 ### * **une attaque DDoS** : 
 attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web attaquée dans le but d'entraver la capacité du site Internet à gérer les requêtes et bloquer son fonctionnement. Ce qui est terrible pour un site d'entreprise ou un site de vente qui à son activité bloquée.
 
+![Exemple attaque DDos](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jeuxvideo-live.com%2Fnews-img%2F001-1424116822.jpg&f=1&nofb=1)
+
+
+
 ### * **Défacement de site web** ;
  Remplacer le contenu initial d’une page web par un message relayant l’idéologie. Ce type d’attaque vise plus à rendre un contenu indisponible plutôt qu’à le remplacer.
 
