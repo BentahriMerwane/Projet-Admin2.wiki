@@ -9,7 +9,7 @@ attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web atta
 
 ![Exemple attaque DDos](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jeuxvideo-live.com%2Fnews-img%2F001-1424116822.jpg&f=1&nofb=1)
 
-**Solution : **Pour notre part nous avons une couverture [ANTI-DDos](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
+Solution : Pour notre part nous avons une couverture [ANTI-DDos](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
 
 1. Le serveur est opérationnel : 
 Les services sont accessibles depuis Internet. Le trafic transite par le backbone de notre réseau, arrive dans nos datacenters, puis est traité par le serveur qui renvoie les réponses vers le Web. 
@@ -29,8 +29,8 @@ Et tous cela sans impact sur votre activité
 ### * **Défacement de site web** ;
  Remplacer le contenu initial d’une page web par un message relayant l’idéologie. Ce type d’attaque vise plus à rendre un contenu indisponible plutôt qu’à le remplacer.
 
-**Solution : **
-1. Rechercher une chaîne de caractère,Cette solution est la plus simple à comprendre et mettre en œuvre. À chaque contrôle d’un site web, vous profitez de la connexion pour vérifier dans la réponse du serveur la présence d’une chaîne de caractères qui vous semble unique ou représentative de votre contenu.
+Solution : 
+1. Rechercher une chaîne de caractère, Cette solution est la plus simple à comprendre et mettre en œuvre. À chaque contrôle d’un site web, vous profitez de la connexion pour vérifier dans la réponse du serveur la présence d’une chaîne de caractères qui vous semble unique ou représentative de votre contenu.
 
 2. Surveiller le poids de la page, Il est question de vérifier l’évolution du poids de la page à surveiller dans le temps pour détecter une variation soudaine de ce poids.
 
@@ -53,7 +53,7 @@ un site permettant de sauver les données utilisateurs est fort convoité par de
 ### * **Intrusion sur le serveur web**: 
 Une   intrusion   web   désigne un accès non  autorisé à un serveur web.Les objectifs d’une intrusion web peuvent être multiples.En général,il  s’agit d’y pérenniser un    accès    discret    à    des    fins malveillantes.    (e.g:    fuites    de données, utilisation   du   serveur comme    vecteur    d’attaque, demande de rançon, défaçage...).
 
-**SOLUTION :**
+SOLUTION :
 
 * Surveiller les systèmes de fichiers pour détecter de nouveaux fichiers suspects
 * Maîtrisez le réseau pour identifier adresses IP malveillantes qui serait responsable d'activités inhabituelles telles que des attaques par force brute ou, s'il est détecté qu'il y a trop de trafic à des moments non conventionnels
