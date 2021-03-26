@@ -32,12 +32,23 @@ Et tous cela sans impact sur votre activité
 Solution : 
 1. Rechercher une chaîne de caractère,Cette solution est la plus simple à comprendre et mettre en œuvre. À chaque contrôle d’un site web, vous profitez de la connexion pour vérifier dans la réponse du serveur la présence d’une chaîne de caractères qui vous semble unique ou représentative de votre contenu.
 
-2. Surveiller le poids de la page,Il est question de vérifier l’évolution du poids de la page à surveiller dans le temps pour détecter une variation soudaine de ce poids.
+2. Surveiller le poids de la page, Il est question de vérifier l’évolution du poids de la page à surveiller dans le temps pour détecter une variation soudaine de ce poids.
 
-3. Comparer des copies d’écran de la page,Elle consiste à prendre à intervalles réguliers une copie d’écran d’un site et de comparer la dernière prise avec la précédente.
+3. Comparer des copies d’écran de la page, Elle consiste à prendre à intervalles réguliers une copie d’écran d’un site et de comparer la dernière prise avec la précédente.
 
 ### * **Vol d'informations** ;
-un site permettant de sauver les données utilisateurs est fort convoité par des personnes mal attentionné.
+
+un site permettant de sauver les données utilisateurs est fort convoité par des personnes mal attentionné.*
+
+Solution : 
+
+1. Octroyer des droits d’accès différents
+2. Durcir la protection des informations
+3. Mettre en œuvre une gestion des droits d’information
+4. Enregistrer toute modification
+5. Identifier et classer les données sensibles
+6.  Comprendre la diversité des menaces ciblant les données
+
 
 ### * **Modification de données, notamment modification de données personnelles d'utilisateurs** ;
 modifier certain lien ou code du site pour que les hackers puissent rediriger un utilisateur vers un virus ou autre ...
