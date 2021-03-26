@@ -21,19 +21,20 @@ L'attaque est lancée depuis un ou plusieurs sites Internet et arrive dans notre
 La mitigation intervient en quelques secondes. Le trafic entrant sur le serveur est aspiré par notre solution VAC. Ces équipements ont une capacité totale de 4 Tbit/s. L’attaque est alors bloquée sans limite de taille ou de durée et quelle que soit sa nature. Le trafic légitime n’est pas bloqué et arrive sur le serveur. Ce processus est également appelé automitigation et est totalement géré par OVH.
 
 4. Fin de l'attaque DDoS
-
 Une attaque DDoS est onéreuse à lancer, surtout si elle se révèle inefficace. Au bout d’un certain temps, elle finit donc par s’interrompre. Notre solution anti-DDoS se désactive d’elle-même par la suite tout en restant prête à parer toute nouvelle attaque.
 
 Et tous cela sans impact sur votre activité 
 
 
-
-
-
-
-
 ### * **Défacement de site web** ;
  Remplacer le contenu initial d’une page web par un message relayant l’idéologie. Ce type d’attaque vise plus à rendre un contenu indisponible plutôt qu’à le remplacer.
+
+Solution : 
+1. Rechercher une chaîne de caractère,Cette solution est la plus simple à comprendre et mettre en œuvre. À chaque contrôle d’un site web, vous profitez de la connexion pour vérifier dans la réponse du serveur la présence d’une chaîne de caractères qui vous semble unique ou représentative de votre contenu.
+
+2. Surveiller le poids de la page,Il est question de vérifier l’évolution du poids de la page à surveiller dans le temps pour détecter une variation soudaine de ce poids.
+
+3. Comparer des copies d’écran de la page,Elle consiste à prendre à intervalles réguliers une copie d’écran d’un site et de comparer la dernière prise avec la précédente.
 
 ### * **Vol d'informations** ;
 un site permettant de sauver les données utilisateurs est fort convoité par des personnes mal attentionné.
