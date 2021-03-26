@@ -9,6 +9,27 @@ attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web atta
 
 ![Exemple attaque DDos](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jeuxvideo-live.com%2Fnews-img%2F001-1424116822.jpg&f=1&nofb=1)
 
+Solution : Pour notre part nous avons une couverture [ANTI-DDos](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
+
+1. Le serveur est opérationnel : 
+Les services sont accessibles depuis Internet. Le trafic transite par le backbone de notre réseau, arrive dans nos datacenters, puis est traité par le serveur qui renvoie les réponses vers le Web. 
+
+2. Début de l'attaque DDoS
+L'attaque est lancée depuis un ou plusieurs sites Internet et arrive dans notre backbone. Grâce à notre capacité excédentaire en bande passante, elle ne sature aucun lien. L'attaque atteint alors le serveur, qui commence à la traiter. En même temps, l'analyse du trafic détecte qu'un DDoS est en cours et déclenche la mitigation.
+
+3. Mitigation de l'attaque grâce au VAC
+La mitigation intervient en quelques secondes. Le trafic entrant sur le serveur est aspiré par notre solution VAC. Ces équipements ont une capacité totale de 4 Tbit/s. L’attaque est alors bloquée sans limite de taille ou de durée et quelle que soit sa nature. Le trafic légitime n’est pas bloqué et arrive sur le serveur. Ce processus est également appelé automitigation et est totalement géré par OVH.
+
+4. Fin de l'attaque DDoS
+
+Une attaque DDoS est onéreuse à lancer, surtout si elle se révèle inefficace. Au bout d’un certain temps, elle finit donc par s’interrompre. Notre solution anti-DDoS se désactive d’elle-même par la suite tout en restant prête à parer toute nouvelle attaque.
+
+Et tous cela sans impact sur votre activité 
+
+
+
+
+
 
 
 ### * **Défacement de site web** ;
