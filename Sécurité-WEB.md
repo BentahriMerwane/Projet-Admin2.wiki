@@ -53,11 +53,11 @@ Solution :
 ### * **Intrusion sur le serveur web**: 
 Une   intrusion   web   désigne un accès non  autorisé à un serveur web.Les objectifs d’une intrusion web peuvent être multiples.En général,il  s’agit d’y pérenniser un    accès    discret    à    des    fins malveillantes.    (e.g:    fuites    de données, utilisation   du   serveur comme    vecteur    d’attaque, demande de rançon, défaçage...).
 
-    * Surveiller les systèmes de fichiers pour détecter de nouveaux fichiers suspects
-    * Maîtrisez le réseau pour identifier adresses IP malveillantes qui serait responsable d'activités inhabituelles telles que des attaques par force brute ou, s'il est détecté qu'il y a trop de trafic à des moments non conventionnels
-    * Surveillez les connexions, ainsi que les tentatives de connexion. N'oubliez pas que si nous remarquons de nombreuses tentatives de connexion à des moments où il ne devrait pas y avoir de nouvelles, il peut s'agir d'une tentative d'intrusion.
-   *  Contrôlez quels fichiers sensibles ont subi un type de modification irrégulière.
-   *  Vérifiez la présence de processus dans le système susceptibles d'affecter les performances, la sécurité ou l'intégrité du serveur Web lui-même.
+* Surveiller les systèmes de fichiers pour détecter de nouveaux fichiers suspects
+* Maîtrisez le réseau pour identifier adresses IP malveillantes qui serait responsable d'activités inhabituelles telles que des attaques par force brute ou, s'il est détecté qu'il y a trop de trafic à des moments non conventionnels
+* Surveillez les connexions, ainsi que les tentatives de connexion. N'oubliez pas que si nous remarquons de nombreuses tentatives de connexion à des moments où il ne devrait pas y avoir de nouvelles, il peut s'agir d'une tentative d'intrusion.
+*  Contrôlez quels fichiers sensibles ont subi un type de modification irrégulière.
+*  Vérifiez la présence de processus dans le système susceptible d'affecter les performances, la sécurité ou l'intégrité du serveur Web lui-même.
 
 
 ## Les contre-mesures
