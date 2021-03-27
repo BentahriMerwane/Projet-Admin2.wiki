@@ -71,28 +71,27 @@ Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils 
 
 </tr>
 <tr>
-<td>C.</td>
-<td> </td>
-<td> </td>
-<td>  </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>C.MongoDB</td>
+<td> NO SQL </td>
+<td> V </td>
+<td> Horizontale </td>
+<td> Multiplateforme    </td>
+<td> 	Server Side Public License </td>
 
 </tr>
 <tr>
-<td>D.</td>
-<td>  	</td>
-<td></td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>D.MySQL</td>
+<td> SQL 	</td>
+<td> V </td>
+<td> Verticale Complexe</td>
+<td> Multiplateforme     </td>
+<td>  	Licence publique générale GNU version 2 et licence propriétaire </td>
+
 
 </tbody>
 </table>
 
-[Une petite comparaison des tendance Google](https://miro.medium.com/max/695/1*klaWsE_C3mZYEc_2Dz8tpQ.png)
+[Une petite comparaison des tendances Google](https://miro.medium.com/max/695/1*klaWsE_C3mZYEc_2Dz8tpQ.png)
 
 
 
