@@ -55,16 +55,6 @@
 <td> LINUX</td>
 <td> Documentation riche  </td>
 
-</tr>
-<tr>
-<td>D.Dnsmasq </td>
-<td>  	Partiel </td>
-<td> V </td>
-<td> DNSSEC depuis V2.69 </td>
-<td> V </td>
-<td> LINUX</td>
-<td> documentation moindre </td>
-
 
 </tbody>
 </table>
