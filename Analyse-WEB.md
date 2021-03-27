@@ -28,18 +28,18 @@
 <td>A. Apache 2</td>
 <td> V </td>
 <td> V </td>
-<td>  DNSSEC</td>
-<td> V</td>
-<td> multiplateforme </td>
-<td> Documentation riche </td>
+<td> V </td>
+<td> V </td>
+<td> V </td>
+<td> Documentation extrêmement riche  </td>
 
 
 </tr>
 <tr>
 <td>B. IIS </td>
 <td> V </td>
-<td>V </td>
-<td>Validation DNSSEC</td>
+<td> V </td>
+<td></td>
 <td>V </td>
 <td> multiplateforme </td>
 <td> Moindre </td>
