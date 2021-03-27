@@ -14,57 +14,60 @@
 <thead>
 <tr>
 <td><b>Solution </b></td>
-<td><b>Avantage</b></td>
-<td><b>Inconvénient</b></td>
+<td><b>Serveur autoritaire</b></td>
+<td><b> Serveur Récursif</b></td>
+<td><b> Sécurité </b></td>
+<td><b> Supporte IPV6 </b></td>
+<td><b> Plateforme </b></td>
+<td><b> Documentation </b></td>
 </tr>
 </thead>
 
 <tbody>
 <tr>
-<td>A. Apache2</td>
-<td> 
-* L'un des plus ancien encore largement utilisé aujourd'hui.
-* Documentation très importante. 
-* Gratuit et libre. 
-* Fonctionne très bien sous Unix.
-* Prends en charge de nombreux modules.
-* possibilités de configurations exceptionnelle grâce à une hiérarchie de fichiers pouvant être gérée indépendamment. 
+<td>A. Bind9</td>
+<td> V </td>
+<td> V </td>
+<td>  DNSSEC</td>
+<td> V</td>
+<td> multiplateforme </td>
+<td> Documentation riche </td>
 
-<td>
-* Sa prise en charge de nombreux module augmente grandement les risques de failles de sécurité ou les bugs.
-</td>
 
 </tr>
 <tr>
-<td>B. IIS</td>
+<td>B.Unbound </td>
+<td> Partiel </td>
+<td>V </td>
+<td>Validation DNSSEC</td>
+<td>V </td>
+<td> multiplateforme </td>
+<td> Moindre </td>
 
-<td>
-* Permet d'héberger des sites web dynamiques développés en ASP/ASP.NET .
-*Serveur très flexible et facile à manager  
-</td>
-
-<td> 
-* Logiciel propriétaire de Windows 
-* Fonctionne principalement sous Windows 
-* programation en C ++
-</td>
 
 </tr>
 <tr>
-<td>C. NGINX</td>
-<td>
-* Gratuit et libre.
-* Fonctionne très bien sous Unix.
-* Documentation riche.
-* Fonctionne ne asynchrone. 
-* Très modulaire : un noyau minimal et de nombreux modules, venant compléter les fonctions de base.
-</td>
-<td>* Ne supporte pas les bibliothèques dynamiques partagées. </td>
+<td>C.PowerDNS</td>
+<td> V </td>
+<td> V </td>
+<td> Extensions de sécurité DNS (DNSSEC) </td>
+<td> V </td>
+<td> LINUX</td>
+<td> Documentation riche  </td>
+
+</tr>
+<tr>
+<td>D.Dnsmasq </td>
+<td>  	Partiel </td>
+<td> V </td>
+<td> DNSSEC depuis V2.69 </td>
+<td> V </td>
+<td> LINUX</td>
+<td> documentation moindre </td>
 
 
 </tbody>
 </table>
-
 
 # Choix, descriptif précis et justification de la solution
 
