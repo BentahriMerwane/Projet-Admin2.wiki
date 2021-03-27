@@ -17,7 +17,7 @@ Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisque il 
 
 ## Descriptif des solutions 
 
-* **Bibus **: Bibus est une base de donnée bibliographique. Il a été conçu en gardant à l'esprit la compatibilité avec OpenOffice. L'objectif est d'avoir un logiciel de bibliographie qui permet de facilement formater l'index bibliographique de OpenOffice. Caractéristiques : utilise MySQL ou SQLite, accès online à PubMed, compatible EndNote, s'intègre à OpenOffice, s'adapte au multiserver..
+* **eSKUel** : Il est décrit de la façon suivante sur le site  : "eskuel est une administration de base de données MySQL écrite en PHP. Elle permet de gérer entièrement et simplement une ou plusieurs bases sans connaissances particulières en SQL." En bref, il s'agit d'un concurrent, de phpMyAdmin. 
 
 * **MariaDB** : MariaDB est un système de gestion de base de données facile à déployer. Il s'agit d'un fork communautaire de MySQL. C'est aujourd'hui,avec PostgreSQL, une réference dans le monde du logiciel libre. Facile à utiliser, très puissant. Gère les requêtes imbriquées, multi-threads, multi-utilisateurs. 
 
