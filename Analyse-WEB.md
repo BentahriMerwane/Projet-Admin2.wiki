@@ -16,7 +16,7 @@
 <td><b>Solution </b></td>
 <td><b>Authentification d'accès de base</b></td>
 <td><b>Authentification HTTP</b></td>
-<td><b> SSL/TLS </b></td>
+<td><b>    SSL/TLS </b></td>
 <td><b> Supporte IPV6 </b></td>
 <td><b> Virtual hosting </b></td>
 <td><b> Documentation </b></td>
