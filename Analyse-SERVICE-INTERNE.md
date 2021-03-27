@@ -11,19 +11,8 @@ Pour ce faire nous aurons besoins :
 * Pour [le serveur DNS](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS) nous partons sur un serveur utilisant le logiciel **BIND9**
 * Pour [le serveur Web](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-WEB) nous partons sur un serveur utilisant le logiciel  **Apache 2**
 
-Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisque il utilisent les même technologie que les services correspondant externe.
 
-* Pour le serveur de base de données 
 
-## Descriptif des solutions 
-
-* **eSKUel** : Il est décrit de la façon suivante sur le site  : "eskuel est une administration de base de données MySQL écrite en PHP. Elle permet de gérer entièrement et simplement une ou plusieurs bases sans connaissances particulières en SQL." En bref, il s'agit d'un concurrent, de phpMyAdmin. 
-
-* **MariaDB** : MariaDB est un système de gestion de base de données facile à déployer. Il s'agit d'un fork communautaire de MySQL. C'est aujourd'hui,avec PostgreSQL, une réference dans le monde du logiciel libre. Facile à utiliser, très puissant. Gère les requêtes imbriquées, multi-threads, multi-utilisateurs. 
-
-* **MongoDB** : Flexible et scalable, MongoDB est le système de gestion bases de données NoSQL le plus utilisé dans le monde.Une base de données NoSQL open-source qui offre des performances élevées. 
-
-* **MySQL** : Base de donnée la plus utilisée sur internet pendant des années et très populaire, propriétaire, gratuit, performant, très populaire, multi-threadé, multi-utilisateurs… 
 
 
 
@@ -32,7 +21,78 @@ Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisque il 
 Suite au différents analyses nécessaires à la mise en place de notre réseau interne : 
 
 * Nous utiliserons pour notre serveur DNS : BIND9 qui réponds parfaitement à notre besoin de résolution DNS.
-* Nous utiliserons pour notre serveur Web : Apache9 qui permet Lagestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible surle réseau interne comme demander. 
+* Nous utiliserons pour notre serveur Web : Apache9 qui permet La gestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible sur le réseau interne comme demander. 
+
+Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les services correspondant externe.
+
+* Pour le serveur de base de données 
+
+## Descriptif des solutions 
+
+* **PostgreSQL** : le système de gestion de base de données relationnelle (SGBDR) open source le plus avancé au monde, mettant l'accent sur l'extensibilité et la conformité SQL. 
+
+* **MariaDB** : MariaDB est un système de gestion de base de données facile à déployer. Il s'agit d'un fork communautaire de MySQL. C'est aujourd'hui, avec PostgreSQL, une référence dans le monde du logiciel libre. Facile à utiliser, très puissant. Gère les requêtes imbriquées, multi-threads, multi-utilisateurs. 
+
+* **MongoDB** : Flexible et scalable, MongoDB est le système de gestion bases de données NoSQL le plus utilisé dans le monde.Une base de données NoSQL open-source qui offre des performances élevées. 
+
+* **MySQL** : Base de donnée la plus utilisée sur internet pendant des années et très populaire, propriétaire, gratuit, performant, très populaire, multi-threadé, multi-utilisateurs… 
+
+## Comparatif
+<table>
+<thead>
+<tr>
+<td><b>Solution </b></td>
+<td><b>Structure de Données</b></td>
+<td><b>Relationnelle </b></td>
+<td><b> scalables  </b></td>
+<td><b> Plateforme </b></td>
+<td><b> licence  </b></td>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>A.PostgreSQL </td>
+<td> SQL</td>
+<td> V </td>
+<td> Verticale  </td>
+<td> Multiplateforme </td>
+<td> Open-Source </td>
+
+</tr>
+<tr>
+<td>B.MariaDB</td>
+<td> SQL </td>
+<td> V  </td>
+<td> Verticale </td>
+<td> Multiplateforme   </td>
+<td> GNU GENERALLY PUBLIC LICENSE </td>
+
+</tr>
+<tr>
+<td>C.</td>
+<td> </td>
+<td> </td>
+<td>  </td>
+<td> </td>
+<td> </td>
+<td> </td>
+
+</tr>
+<tr>
+<td>D.</td>
+<td>  	</td>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+
+</tbody>
+</table>
+
+[Une petite comparaison des tendance Google](https://miro.medium.com/max/695/1*klaWsE_C3mZYEc_2Dz8tpQ.png)
 
 
 
