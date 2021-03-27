@@ -14,18 +14,18 @@
 <thead>
 <tr>
 <td><b>Solution </b></td>
-<td><b>Serveur autoritaire</b></td>
-<td><b> Serveur Récursif</b></td>
-<td><b> Sécurité </b></td>
+<td><b>Basic access authentication</b></td>
+<td><b>test1</b></td>
+<td><b> test2 </b></td>
 <td><b> Supporte IPV6 </b></td>
-<td><b> Plateforme </b></td>
+<td><b> test3 </b></td>
 <td><b> Documentation </b></td>
 </tr>
 </thead>
 
 <tbody>
 <tr>
-<td>A. Bind9</td>
+<td>A. Apache 2</td>
 <td> V </td>
 <td> V </td>
 <td>  DNSSEC</td>
@@ -36,7 +36,7 @@
 
 </tr>
 <tr>
-<td>B.Unbound </td>
+<td>B. IIS </td>
 <td> Partiel </td>
 <td>V </td>
 <td>Validation DNSSEC</td>
@@ -47,7 +47,7 @@
 
 </tr>
 <tr>
-<td>C.PowerDNS</td>
+<td>C. NGINX</td>
 <td> V </td>
 <td> V </td>
 <td> Extensions de sécurité DNS (DNSSEC) </td>
