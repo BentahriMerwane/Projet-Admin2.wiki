@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td>B. IIS </td>
-<td> Partiel </td>
+<td> V </td>
 <td>V </td>
 <td>Validation DNSSEC</td>
 <td>V </td>
@@ -49,10 +49,10 @@
 <tr>
 <td>C. NGINX</td>
 <td> V </td>
-<td> V </td>
-<td> Extensions de sécurité DNS (DNSSEC) </td>
-<td> V </td>
-<td> LINUX</td>
+<td>  </td>
+<td>  </td>
+<td>  </td>
+<td> </td>
 <td> Documentation riche  </td>
 
 
