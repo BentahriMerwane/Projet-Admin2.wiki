@@ -39,9 +39,9 @@
 <td>B. IIS </td>
 <td> V </td>
 <td> V </td>
-<td></td>
-<td>V </td>
-<td> multiplateforme </td>
+<td> V </td>
+<td> V </td>
+<td> V </td>
 <td> Moindre </td>
 
 
@@ -49,10 +49,10 @@
 <tr>
 <td>C. NGINX</td>
 <td> V </td>
-<td>  </td>
-<td>  </td>
-<td>  </td>
-<td> </td>
+<td> V (avec module) </td>
+<td> V </td>
+<td> V </td>
+<td> V </td>
 <td> Documentation riche  </td>
 
 
