@@ -20,6 +20,7 @@
 <td><b> Supporte IPV6 </b></td>
 <td><b> Virtual hosting </b></td>
 <td><b> Documentation </b></td>
+<td><b> Système supporté </b></td>
 </tr>
 </thead>
 
@@ -32,6 +33,7 @@
 <td> V </td>
 <td> V </td>
 <td> Documentation extrêmement riche  </td>
+<td>Tous</td>
 
 
 </tr>
@@ -43,6 +45,7 @@
 <td> V </td>
 <td> V </td>
 <td> Moindre </td>
+<td>Windows</td>
 
 
 </tr>
@@ -54,6 +57,7 @@
 <td> V </td>
 <td> V </td>
 <td> Documentation riche  </td>
+<td>Windows, Linux, MacOS</td>
 
 
 </tbody>
