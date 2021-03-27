@@ -16,14 +16,6 @@ Pour ce faire nous aurons besoins :
 
 
 
-# Choix, descriptif précis et justification de la solution
-
-Suite au différents analyses nécessaires à la mise en place de notre réseau interne : 
-
-* Nous utiliserons pour notre serveur DNS : BIND9 qui réponds parfaitement à notre besoin de résolution DNS.
-* Nous utiliserons pour notre serveur Web : Apache9 qui permet La gestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible sur le réseau interne comme demander. 
-
-Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les services correspondant externe.
 
 * Pour le serveur de base de données 
 
@@ -92,6 +84,16 @@ Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils 
 </table>
 
 [Une petite comparaison des tendances Google](https://miro.medium.com/max/695/1*klaWsE_C3mZYEc_2Dz8tpQ.png)
+
+# Choix, descriptif précis et justification de la solution
+
+Suite au différents analyses nécessaires à la mise en place de notre réseau interne : 
+
+* Nous utiliserons pour notre serveur DNS : BIND9 qui réponds parfaitement à notre besoin de résolution DNS.
+* Nous utiliserons pour notre serveur Web : Apache9 qui permet La gestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible sur le réseau interne comme demander. 
+
+Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les services correspondant externe.
+
 
 
 
