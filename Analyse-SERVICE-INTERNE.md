@@ -91,6 +91,10 @@ Suite au différents analyses nécessaires à la mise en place de notre réseau 
 
 * Nous utiliserons pour notre serveur DNS : BIND9 qui réponds parfaitement à notre besoin de résolution DNS.
 * Nous utiliserons pour notre serveur Web : Apache9 qui permet La gestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible sur le réseau interne comme demander. 
+* Nous utiliserons pour notre serveur de base de données : Mysql ->
+- Peut parfaitement être couplé avec Apache comme LAMP (Linux, Apache, MySQL, PHP) sont omniprésentes parmi les offres d’hébergement.
+
+
 
 Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les services correspondant externe.
 
