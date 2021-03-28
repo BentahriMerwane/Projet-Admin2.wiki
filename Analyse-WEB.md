@@ -75,3 +75,6 @@ Comme solution nous avons choisis <b> Apache 2: </b>
 * Excellente stabilité.
 
 # Éléments de configuration
+
+Pour commencer: * Installer apache " ```sudo apt install apache2```
+
