@@ -1,7 +1,6 @@
 # Besoins techniques
 
-L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web internes et à leurs sites web en lignes. Pour ce faire nous allons devoir mettre en place un serveur DNS externe qui ai autorité sur le domaine l1-3.ephec-ti.be. et qui est le sous domaine du domaine ephec-ti.be.
-
+L'entreprise WoodyToys voudrait que ses postes puissent accéder au site web internes et à leurs sites web en lignes. Pour ce faire nous allons devoir mettre en place un serveur DNS externe (SOA) qui ai autorité sur  le sous-domaine de wtX-Ydu domaine ephec-ti.be
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
