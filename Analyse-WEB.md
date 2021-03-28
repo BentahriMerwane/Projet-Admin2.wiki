@@ -76,5 +76,5 @@ Comme solution nous avons choisis <b> Apache 2: </b>
 
 # Éléments de configuration
 
-Pour commencer: * Installer apache " ```sudo apt install apache2```
+* Installer apache " ```sudo apt install apache2```
 
