@@ -114,3 +114,9 @@ Comme solution nous avons choisis <b> Apache 2: </b>
 * magic : instructions pour déterminer le type MIME à partir des premiers octets d'un fichier.
 
 Enfin, d'autres paramétrages peuvent être ajoutés en utilisant la directive Include et des caractères jokers peuvent être utilisés pour inclure de multiples fichiers de configuration. Ces directives peuvent être placées dans n'importe lequel de ces fichiers de configuration. Les changements effectués dans les fichiers de configuration principaux ne sont pris en compte qu'au (re-)démarrage d'Apache2.
+
+## Commandes de lancement du serveur 👍 
+
+* Redémarrage : ```sudo systemctl restart apache2``` 
+* démarrage : ```sudo systemctl start apache2``` 
+* Arrêt : ```sudo systemctl stop apache2``` 
