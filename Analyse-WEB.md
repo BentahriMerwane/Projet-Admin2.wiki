@@ -76,5 +76,30 @@ Comme solution nous avons choisis <b> Apache 2: </b>
 
 # Éléments de configuration
 
-* Installer apache " ```sudo apt install apache2```
+* Installer apache : ```sudo apt install apache2```
 
+*Configuration d'apache : 
+
+> > apache2.conf : le fichier principal de configuration d'Apache2. Il contient des paramètres globaux d'Apache2.
+
+httpd.conf : historiquement le principal fichier de configuration d'Apache2, nommé d'après le démon httpd. Maintenant, le fichier n'existe plus. Dans les anciennes versions d'Ubuntu, le fichier peut être présent mais vide, toutes les options de configurations ayant été déplacées dans les répertoires référencés ci-dessous.
+
+conf-available : ce répertoire contient les fichiers de configuration disponibles. Tous les fichiers qui étaient auparavant dans /etc/apache2/conf.d peuvent être déplacés dans /etc/apache2/conf-available.
+
+conf-enabled : conserve les liens symboliques dans /etc/apache2/conf-available. Quand un fichier de configuration est pointé, il sera activé au prochain démarrage de apache2.
+
+envvars : fichier où les variables d'environnement d'Apache2 sont définies.
+
+mods-available : ce répertoire contient les fichiers de configuration qui permettent de charger les modules et de les paramétrer. Certains modules peuvent ne pas avoir de fichier de configuration.
+
+mods-enabled : contient les liens symboliques (symlinks) vers les fichiers de /etc/apache2/mods-available. Lorsqu'un lien symbolique vers un module de configuration est créé, il sera activé au prochain redémarrage d'Apache2.
+
+ports.conf : héberge les directives déterminant les ports TCP sur lesquels Apache2 est en écoute.
+
+sites-available : ce dossier contient des fichiers de configuration pour les serveurs virtuels d'Apache2. Les serveurs virtuels permettent de configurer Apache2 pour plusieurs sites ayant différentes configurations.
+
+sites-enabled : comme mods-enabled, sites-enabled contient des liens symboliques vers le dossier /etc/apache2/sites-available. De la même manière que lorsqu'un lien symbolique vers un fichier de configuration de sites-available est créé, le site ainsi configuré sera activé au prochain redémarrage d'Apache2.
+
+magic : instructions pour déterminer le type MIME à partir des premiers octets d'un fichier.
+
+Enfin, d'autres paramétrages peuvent être ajoutés en utilisant la directive Include et des caractères jokers peuvent être utilisés pour inclure de multiples fichiers de configuration. Ces directives peuvent être placées dans n'importe lequel de ces fichiers de configuration. Les changements effectués dans les fichiers de configuration principaux ne sont pris en compte qu'au (re-)démarrage d'Apache2.
