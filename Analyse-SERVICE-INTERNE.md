@@ -11,13 +11,9 @@ Pour ce faire nous aurons besoins :
 * Pour [le serveur DNS](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS) nous partons sur un serveur utilisant le logiciel **BIND9**
 * Pour [le serveur Web](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-WEB) nous partons sur un serveur utilisant le logiciel  **Apache 2**
 
-
-
-
-
-
-
 * Pour le serveur de base de données 
+
+Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les serveurs correspondant externe.
 
 ## Descriptif des solutions 
 
@@ -90,13 +86,23 @@ Pour ce faire nous aurons besoins :
 Suite au différents analyses nécessaires à la mise en place de notre réseau interne : 
 
 * Nous utiliserons pour notre serveur DNS : BIND9 qui réponds parfaitement à notre besoin de résolution DNS.
-* Nous utiliserons pour notre serveur Web : Apache9 qui permet La gestion des contacts clients, des commandes, des stocks et l’organisation dela production est gérée par un outil ERP Web uniquement accessible sur le réseau interne comme demander. 
-* Nous utiliserons pour notre serveur de base de données : Mysql ->
+* Nous utiliserons pour notre serveur Web : Apache qui permet la création d'une configuration LAMP.
+* Nous utiliserons pour notre serveur de base de données : Mysql ⇒
+
+- Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
 - Peut parfaitement être couplé avec Apache comme LAMP (Linux, Apache, MySQL, PHP) sont omniprésentes parmi les offres d’hébergement.
+- un système de gestion de bases de données relationnelles puissantes fonctionnant sous Linux (et gratuit)
+
+## Éléments de configuration
+
+* Création de conteneur Docker, un conteneur par services. 
+* DNS (image avec Bind9), Web (image avec Apache) et Base de donnée (image avec Mysql).
+* Configurations Résolutions de Noms.
+* Configuration d'un serveur Web.
+*Configuration serveur Base de donnée pour un accès externe pour le site de vente .
 
 
 
-Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les services correspondant externe.
 
 
 
