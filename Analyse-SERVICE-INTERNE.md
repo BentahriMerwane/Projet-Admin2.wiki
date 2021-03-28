@@ -13,7 +13,7 @@ Pour ce faire nous aurons besoins :
 
 * Pour le serveur de base de données 
 
-Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes que les serveurs correspondant externe.
+Nous ne ferons pas de comparaison pour le Service Web et DNS interne puisqu'ils vont utiliser les mêmes logiciels que les serveurs correspondant externe.
 
 ## Descriptif des solutions 
 
