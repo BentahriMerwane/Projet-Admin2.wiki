@@ -9,9 +9,9 @@ La configuration de notre serveur DNS de la société WoodyToys permet bien de r
 La configuration de notre serveur DNS est divisé en 4 fichiers : 
 
 1. [named.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/DNS-PUBLIC/SOA%E2%88%92EXTERNE/named.conf) : 
-Le fichier principal pour une configuration à l'aide de BIND9. Je pourrais mettre toute ma configuration dans ce seul fichier, mais pour avoir une configuration propre, j'ai préféré juste inclure le fichier qui contient les options de ma configuration, la configuration locale du serveur DNS et le fichier contenant les zones par défaut ainsi que notre zone. 
 
-***
+`Le fichier principal pour une configuration à l'aide de BIND9. Je pourrais mettre toute ma configuration dans ce seul fichier, mais pour avoir une configuration propre, j'ai préféré juste inclure le fichier qui contient les options de ma configuration, la configuration locale du serveur DNS et le fichier contenant les zones par défaut ainsi que notre zone. `
+
 
 2.  [named.conf.options](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/DNS-PUBLIC/SOA%E2%88%92EXTERNE/named.conf.options) : Ce fichier contient l'ensemble des options de configuration du serveur DNS. C'est sur ce fichier que je pourrais plus tard spécifier la sécurité, gérer les accès, contrôler les requêtes ... .
 
