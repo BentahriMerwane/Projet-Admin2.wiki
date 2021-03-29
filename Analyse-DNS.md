@@ -83,6 +83,6 @@ Comme solution nous avons choisis <b>BIND9 : </b>
 
 # Éléments de configuration
 
--[V]Création d'un réseau externe pour le DNS Public.
--[V] Configuration des fichiers nécessaire au SOA EXTERNE : 
+- [V] Création d'un réseau externe pour le DNS Public.
+- [V] Configuration des fichiers nécessaire au SOA EXTERNE : 
 > [] Création et configuration des fichiers de bases (named.conf,named.conf.option,named.conf.local)
