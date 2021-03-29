@@ -27,7 +27,7 @@ Mon fichier de zone contenant tous les enregistrements nécessaires pour le doma
 
 ## Organisation des fonctionnalités : 
 
-Pour l'état de d'avancement veuillez vous diriger vers les [Éléments de configuration](Éléments de configuration) accomplie ou non .
+Pour l'état de d'avancement veuillez vous diriger vers les [Éléments de configuration](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS#%C3%89l%C3%A9ments-de-configuration) accomplie ou non .
 
 
 
