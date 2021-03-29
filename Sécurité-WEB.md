@@ -61,7 +61,12 @@ SOLUTION :
 *  Vérifiez la présence de processus dans le système susceptible d'affecter les performances, la sécurité ou l'intégrité du serveur Web lui-même.
 
 
+LES CONTRES-MESURES GÉNÉRALE :
 
+- Mettre à jour le logiciel régulièrement
+- Installez un pare-feu fort
+- Utilisez des systèmes de détection d'intrusion pour identifier et même arrêter tout type d'activité illégale.
+- Chaque site auras un certificat SSL pour l'établissement d'une liaison cryptée.
 
 
 
