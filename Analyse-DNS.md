@@ -91,7 +91,8 @@ Comme solution nous avons choisis <b>BIND9 : </b>
 - [x] NS joignable au port 53 (TCP/UDP).
 - [X] NS répond aux requêtes DNS de la zone. 
 - [X] NS ne réponds pas à d'autre zones.
-- [X] Les RR fonctionnent .
+- [X] Les RR fonctionnent.
+- [] La délégation est configurée au niveau de la zone parent
 - [x] Création du SOA externe avec les dockerfile
 
 
