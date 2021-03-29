@@ -9,22 +9,21 @@ attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web atta
 
 ![Exemple attaque DDos](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jeuxvideo-live.com%2Fnews-img%2F001-1424116822.jpg&f=1&nofb=1)
 
-Solution : Pour notre part nous avons une couverture [ANTI-DDos](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
+Solution : 
 
-1. Le serveur est opérationnel : 
-Les services sont accessibles depuis Internet. Le trafic transite par le backbone de notre réseau, arrive dans nos datacenters, puis est traité par le serveur qui renvoie les réponses vers le Web. 
+1. Pour notre part, nous avons une couverture [ANTI-DDos](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
 
-2. Début de l'attaque DDoS
-L'attaque est lancée depuis un ou plusieurs sites Internet et arrive dans notre backbone. Grâce à notre capacité excédentaire en bande passante, elle ne sature aucun lien. L'attaque atteint alors le serveur, qui commence à la traiter. En même temps, l'analyse du trafic détecte qu'un DDoS est en cours et déclenche la mitigation.
+2. Réduction de la surface d'attaque
 
-3. Mitigation de l'attaque grâce au VAC
-La mitigation intervient en quelques secondes. Le trafic entrant sur le serveur est aspiré par notre solution VAC. Ces équipements ont une capacité totale de 4 Tbit/s. L’attaque est alors bloquée sans limite de taille ou de durée et quelle que soit sa nature. Le trafic légitime n’est pas bloqué et arrive sur le serveur. Ce processus est également appelé automitigation et est totalement géré par OVH.
+L'une des premières techniques d'atténuation des attaques DDoS est de minimiser la surface d'attaque pouvant être ciblée, limitant ainsi les options pour les attaquants et vous permettant de créer des protections dans un seul emplacement. Nous voulons nous assurer que nous n'exposons pas notre application ou nos ressources aux ports, protocoles ou applications où aucune communication n'est attendue. 
 
-4. Fin de l'attaque DDoS
-Une attaque DDoS est onéreuse à lancer, surtout si elle se révèle inefficace. Au bout d’un certain temps, elle finit donc par s’interrompre. Notre solution anti-DDoS se désactive d’elle-même par la suite tout en restant prête à parer toute nouvelle attaque.
+3. Déployer des pare-feux pour des attaques d'application sophistiquées
 
-Et tous cela sans impact sur votre activité 
+Une bonne pratique est d’utiliser un pare-feu d'application web (WAF) contre des attaques telles qu'une injection SQL ou une falsification de requête inter site, qui tentent d’exploiter une vulnérabilité dans votre application même
 
+4.Continuez à surveiller les niveaux de trafic
+
+Le meilleur moyen de détecter rapidement une attaque DDoS est de surveiller activement les niveaux de trafic et de rester à l’affût de toute augmentation inhabituelle du trafic.
 
 ### * **Défacement de site web** ;
  Remplacer le contenu initial d’une page web par un message relayant l’idéologie. Ce type d’attaque vise plus à rendre un contenu indisponible plutôt qu’à le remplacer.
