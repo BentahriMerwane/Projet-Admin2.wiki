@@ -22,7 +22,7 @@ Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou j
 
 ### Maj des zones, hôte, etc. 
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` .
-* Pour rajouter, supprimer ou modifier un hôte cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` .
+* Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` .
 
 ### Maj de Bind.
 * Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
