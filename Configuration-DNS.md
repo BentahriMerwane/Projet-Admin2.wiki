@@ -4,6 +4,7 @@ La configuration de notre serveur DNS de la société WoodyToys permet bien de r
 
 ### Installation pour notre serveur DNS : 
 
+
 ### Fichier de configuration : 
 
 La configuration de notre serveur DNS est divisé en 4 fichiers : 
@@ -24,20 +25,19 @@ La configuration de notre serveur DNS est divisé en 4 fichiers :
 
 `mon fichier de zone contenant tous les enregistrements nécessaires pour le domaine "tl1-3.ephec-ti.be". .`
 
+## Organisation des fonctionnalités : 
 
-### Tests de ma configuration : 
+- [x] Création d'un réseau externe pour le DNS Public.
+- [x] Configuration des fichiers nécessaire au SOA EXTERNE : 
+- [x] Création et configuration des fichiers de bases (named.conf, named.conf.option, named.conf.local)
+- [X] Création du fichier de zone pour le domaine tl1-3.ephec-ti.be. .
+- [X] les enregistrements sont tous présents.
+- [x] NS joignable au port 53 (TCP/UDP).
+- [X] NS répond aux requêtes DNS de la zone. 
+- [X] NS ne réponds pas à d'autre zones.
+- [X] Les RR fonctionnent.
+- [x] Création du SOA externe avec les dockerfile
 
-Pour effectuer des tests sur ma configuration, j'ai utilisé La commande** dig** : Elle permet d'interroger directement le serveur DNS de son choix et d'obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
-
-![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
-
-Comme vous pouvez constater sur l'image ci-dessus ma commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
-
-
-Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
-
-
-Source : https://wiki.debian.org/fr/Bind9
 
 
 
