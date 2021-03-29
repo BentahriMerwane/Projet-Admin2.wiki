@@ -62,12 +62,7 @@ SOLUTION :
 *  Vérifiez la présence de processus dans le système susceptible d'affecter les performances, la sécurité ou l'intégrité du serveur Web lui-même.
 
 
-## Les contre-mesures
 
-* Installation minimale et mot de passe sécurisé
-* Installer les mises à jour critiques
-*Protégez les attaques DDOS et durcissement
-* Activer la journalisation  (Log)
-*Sécurisation  avec des certificats SSL/TLS
+
 
 
