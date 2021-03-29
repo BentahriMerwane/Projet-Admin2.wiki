@@ -1,6 +1,6 @@
 # Configuration DNS :
 
-La configuration de notre serveur DNS de la société WoodyToys permet bien de répondre aux requêtes a la zone : tl1-3.ephec-ti.be.
+
 
 ### Installation pour notre serveur DNS : 
 
@@ -28,6 +28,8 @@ Mon fichier de zone contenant tous les enregistrements nécessaires pour le doma
 ## Organisation des fonctionnalités : 
 
 Pour l'état de d'avancement veuillez vous diriger vers les [Éléments de configuration](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS#%C3%89l%C3%A9ments-de-configuration) accomplie ou non .
+
+La configuration de notre serveur DNS de la société WoodyToys permet bien de répondre aux requêtes a la zone : tl1-3.ephec-ti.be.
 
 Pour l'instant ma configuration fonctionnent, mais les problèmes qui étais présent sont dans la [documentation](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Documentation-DNS).
 
