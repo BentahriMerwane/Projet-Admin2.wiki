@@ -85,6 +85,13 @@ Comme solution nous avons choisis <b>BIND9 : </b>
 
 - [x] Création d'un réseau externe pour le DNS Public.
 - [x] Configuration des fichiers nécessaire au SOA EXTERNE : 
-    [x] Création et configuration des fichiers de bases (named.conf,named.conf.option,named.conf.local)
-    [X] Création du fichier de zone pour le domaine tl1-3.ephec-ti.be .
+- [x] Création et configuration des fichiers de bases (named.conf, named.conf.option, named.conf.local)
+- [X] Création du fichier de zone pour le domaine tl1-3.ephec-ti.be. .
+- [] les enregistrements sont tous présents.
+- [x] NS joignable au port 53 (TCP/UDP).
+- [X] NS répond aux requêtes DNS de la zone. 
+- [X] NS ne réponds pas à d'autre zones.
+- [X] Les RR fonctionnent .
+- [x] Création du SOA externe avec les dockerfile
+
 
