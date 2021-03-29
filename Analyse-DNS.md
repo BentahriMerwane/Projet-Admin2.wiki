@@ -82,7 +82,7 @@ Comme solution nous avons choisis <b>BIND9 : </b>
 * Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
 
 # Éléments de configuration
-* Création de conteneur Docker, un conteneur par services. Ici une image Bind qui prend le UDP et TCP au port 53.
-* Installation de bind dans le conteneur via son image.
-* Créations de zones. 
-* une délégation de nos configurations à la zone parent. 
+
+-[V]Création d'un réseau externe pour le DNS Public.
+-[V] Configuration des fichiers nécessaire au SOA EXTERNE : 
+> [] Création et configuration des fichiers de bases (named.conf,named.conf.option,named.conf.local)
