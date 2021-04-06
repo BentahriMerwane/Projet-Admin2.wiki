@@ -1,6 +1,6 @@
 # Besoins techniques
 
-L'entreprise WoodyToys voudrait un outil de gestion de stock, d'organisation de la production et de point de vente, géré par l'outil ERP Web. Le service WEB contient 3 sites web, un portail web public qui présente les articles (www.woodytoys.be), un site web de vente en ligne réservé aux revendeurs (b2b.woodytoys.be) et le site de l'ERP. Le site en vitrine sera un site statique (HTML/CSS) et les deux autres points de ventes seront implémenté en dynamique (PHP/ MySQL). Basé de données nécessaires. 
+L'entreprise WoodyToys voudrait un outil de gestion de stock, d'organisation de la production et de point de vente. Le service WEB contient un portail web public qui présente les articles (www.woodytoys.be) et un site web de vente en ligne réservé aux revendeurs (b2b.woodytoys.be). Le site en vitrine sera un site statique (HTML/CSS) et les deux autres points de ventes seront implémenté en dynamique (PHP/ MySQL). Basé de données nécessaires. L'entreprise aura besoin d'un web serveur, type Apache ou IIS pour héberger le site. Ainsi qu'une base de données pour stocker les données de l'entreprise et de leurs clients.
 
 # Identification et comparaison des solutions possibles
 
