@@ -53,8 +53,8 @@ Source : https://wiki.debian.org/fr/Bind9
 
 ### LOGS
 
-Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
-Pour avoir un aperçu des erreurs lors de la création d'un conteneur : docker logs conteneur .
+* Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
+* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
 
 ## Erreurs fréquentes 
 
