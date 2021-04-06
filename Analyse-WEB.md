@@ -78,8 +78,8 @@ Comme solution nous avons choisis <b> Apache 2: </b>
 
 ## Installer apache :
 
- ```sudo apt install apache2```
-ou alors récupérer une image docker ```FROM httpd:2.4```
+* Soit utiliser la commande  ```sudo apt install apache2```
+* Ou alors récupérer une image docker ```FROM httpd:2.4```
 
 ## * Configuration d'apache : 
 
