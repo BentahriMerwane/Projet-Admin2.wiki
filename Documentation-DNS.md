@@ -15,7 +15,8 @@ Dont voici la liste des fichiers :
 
 ## Modification du service
 
-Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou juste modifier un site déjà présents, il suffit de se rendre dans le fichier : ```db.tl1-3.ephec-ti.be.```  qui se trouvent dans ```/etc/bind/```
+Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou juste modifier un site déjà présents, il suffit de se rendre dans le fichier : ```db.tl1-3.ephec-ti.be.```  qui se trouvent dans ```/etc/bind/```.
+Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre site web ou votre nouveau mail dans les sections correspondant.
 
 
 ## Mise à jour du ou des services
@@ -34,7 +35,7 @@ Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou j
 
 ### Tests de ma configuration : 
 
-Pour effectuer des tests sur ma configuration, j'ai utilisé La commande** dig** : Elle permet d'interroger directement le serveur DNS de son choix et d'obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
+Pour effectuer des tests sur ma configuration, j'ai utilisé la commande** dig** : Elle permet d'interroger directement le serveur DNS de son choix et d'obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
 
 ![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
 
