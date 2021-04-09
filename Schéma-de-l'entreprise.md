@@ -14,10 +14,19 @@ Dans cette zone nous avons :
 
 ## Réseau interne
 Le réseau interne est la zone la plus sécurisée du réseau. C'est donc là que se trouvent les postes clients qui devront pouvoir accéder aux services internes.<br>
+
 Dans le réseau interne : 
+
+`Un réseau dédiés aux postes utilisateurs : `
+
+Chaque section de l'entreprise possèdent son propre sous-réseau, chacun de ses sous réseau possède un lien vers le réseau 192.168.0.0/16 . Le réseau 192.168.0.0/16 donnée un accès vers l'internet via un pare-feu et donne un accès vers les serveurs internes de l'entreprise aussi protéger via un pare-feu
+
+`Un réseau dédiés aux serveurs :` 
+
+Ce réseau est spécialement dédié aux serveurs internes de l'entreprise permettant un accès exclusif aux postes utilisateurs de l'entreprise( Mise à part la base de données qui dois fournir les articles aux sites externe ) .
+
 * Résolveur
 * SOA interne
 * serveur Web
 * Base de données -> accessible par la DMZ via une autorisation spécifique.
 
-## Adressage
