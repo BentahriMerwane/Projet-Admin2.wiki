@@ -45,8 +45,12 @@ Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme t
 - [] Création d'un réseau interne pour mettre le serveur DNS,Web,Base de données
 
 Pour le DNS interne :
+-[] Installation du logiciel BIND9
 
 `Résolveur`
+
+-[] 
+
 
 
 
