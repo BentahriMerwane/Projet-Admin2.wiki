@@ -47,9 +47,24 @@ Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme t
 Pour le DNS interne :
 -[] Installation du logiciel BIND9
 
-`Résolveur`
+`Résolveur Interne`
 
--[] 
+-[] Configurer les fichiers nécessaires au résolveur interne
+-[] Configuration du fichier named.conf.options pour le résolveur interne (Adapter les options générales du résolveur)
+- []  Création du résolveur avec les dockerfile
+-[] Configurer les postes utilisateurs
+
+`Soa Interne`
+
+- [] Configuration des fichiers nécessaire au SOA INTERNE
+- [] Création et configuration des fichiers de bases (named.conf, named.conf.option, named.conf.local)
+- [] Création du fichier de zone pour la zone interne 
+- [] Création du fichier de zone reverse pour la zone interne
+- [] La zone interne n'est pas accessible de l'extérieur
+- []  Création du SOA interne avec les dockerfile
+
+
+
 
 
 
