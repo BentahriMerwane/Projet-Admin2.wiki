@@ -42,7 +42,11 @@ Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme t
 
 # Éléments de configuration
 
+[] Création d'un réseau interne pour mettre le serveur DNS,Web,Base de données
+
 Pour le DNS interne :
+
+
 
 
 
