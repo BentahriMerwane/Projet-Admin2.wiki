@@ -76,7 +76,8 @@ Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme t
 
 
 **Pour le serveur de base de données**
--[] installation du logiciel MySQL
+
+- [] installation du logiciel MySQL
 - [] Configuration de la base de données 
 
 
