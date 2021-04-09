@@ -3,8 +3,8 @@
 ## identification des risques
 
 L'entreprise WoodyToys dispose de plusieurs sites web : 
-* Un site de vente en ligne réservé aux revendeurs (b2b.woodytoys.be).
-* Un portail Web public présentant ses produits (www.woodytoys.be) . 
+* Un site de vente en ligne réservé aux revendeurs B2B.
+* Un portail Web public présentant ses produits WWW . 
 * Un site uniquement sur le réseau interne de 'entreprise permettant de gérer la gestion des contacts clients, des commandes, des stocks et l’organisation de la production.
 
 Deux  sites seront dans la DMZ et donc accessibles via internet et un sur le réseau interne de l'entreprise. Une base de données devras donc être accessible à partir du réseau interne vers le site de vente externe B2B.
