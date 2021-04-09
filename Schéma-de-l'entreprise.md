@@ -19,7 +19,7 @@ Dans le réseau interne :
 
 `Un réseau dédiés aux postes utilisateurs : `
 
-Chaque section de l'entreprise possèdent son propre sous-réseau, chacun de ses sous réseau possède un lien vers le réseau 192.168.0.0/16 . Le réseau 192.168.0.0/16 donnée un accès vers l'internet via un pare-feu et donne un accès vers les serveurs internes de l'entreprise aussi protéger via un pare-feu
+Chaque section de l'entreprise possèdent son propre sous-réseau, chacun de ses sous réseau possède un lien vers le réseau 192.168.0.0/16 . Le réseau 192.168.0.0/16 donne un accès vers l'internet via un pare-feu et donne un accès vers les serveurs internes de l'entreprise, ceux-ci également protéger via un pare-feu.
 
 `Un réseau dédiés aux serveurs :` 
 
