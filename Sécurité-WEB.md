@@ -44,11 +44,11 @@ Solution :
 
 * Pour les données échangées entre le navigateur de l’internaute et les sites web, nous utiliserons un certificat **SSL/TLS** . 
 
-LES CONTRES-MESURES GÉNÉRALE :
+## LES CONTRES-MESURES GÉNÉRALE :
 
 - Mettre à jour le logiciel régulièrement
 - Chaque site auras un certificat SSL/TLS pour l'établissement d'une liaison cryptée.
-- 
+
 
 
 
