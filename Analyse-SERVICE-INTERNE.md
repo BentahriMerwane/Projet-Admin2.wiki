@@ -44,13 +44,13 @@ Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme t
 
 - [] Création d'un réseau interne pour mettre le serveur DNS,Web,Base de données
 
-Pour le DNS interne :
+**Pour le DNS interne :**
+
 -[] Installation du logiciel BIND9
 
 `Résolveur Interne`
-
--[] Configurer les fichiers nécessaires au résolveur interne
--[] Configuration du fichier named.conf.options pour le résolveur interne (Adapter les options générales du résolveur)
+- [] Configurer les fichiers nécessaires au résolveur interne
+- [] Configuration du fichier named.conf.options pour le résolveur interne (Adapter les options générales du résolveur)
 - []  Création du résolveur avec les dockerfile
 -[] Configurer les postes utilisateurs
 
@@ -62,6 +62,38 @@ Pour le DNS interne :
 - [] Création du fichier de zone reverse pour la zone interne
 - [] La zone interne n'est pas accessible de l'extérieur
 - []  Création du SOA interne avec les dockerfile
+
+**Pour le serveur WEB**
+
+- [] Installation du logiciel Apache .
+- [] Configuration des fichiers nécessaire au Web Interne
+- [] Création et configuration des fichiers de bases
+- [] Configuration dans le répertoire /etc/httpd/conf/: Contient le fichier httpd.conf, qui est le fichier de config principal.
+- [] /etc/httpd/conf.d/ : Contient les fichiers de config secondaires, permet une hiérarchisation de la configuration
+- [] le site intranet est dynamique, fonctionne avec PHP/MySQL et permet l’ajout et l’affichage de données dans une base de données
+- [] Le site intranet est accessible depuis l’intérieur du réseau
+- [] Le site intranet est inaccessible depuis Internet
+
+
+**Pour le serveur de base de données**
+-[] installation du logiciel MySQL
+- [] Configuration de la base de données 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
 
 
 
