@@ -1,13 +1,15 @@
 # Sécurisation
 
-## identification des risques
-
 L'entreprise WoodyToys dispose de plusieurs sites web : 
 * Un site de vente en ligne réservé aux revendeurs B2B.
 * Un portail Web public présentant ses produits WWW . 
 * Un site uniquement sur le réseau interne de 'entreprise permettant de gérer la gestion des contacts clients, des commandes, des stocks et l’organisation de la production.
 
 Deux  sites seront dans la DMZ et donc accessibles via internet et un sur le réseau interne de l'entreprise. Une base de données devras donc être accessible à partir du réseau interne vers le site de vente externe B2B.
+
+## identification des risques
+
+
 
 ### * **une attaque DDoS** : 
 attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web attaquée dans le but d'entraver la capacité du site Internet à gérer les requêtes et bloquer son fonctionnement. Ce qui est terrible pour un site d'entreprise ou un site de vente qui à son activité bloquée.
