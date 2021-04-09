@@ -9,9 +9,43 @@ Pour ce faire nous aurons besoins :
 
 # Identification et comparaison des solutions possibles
 
-**### Serveur DNS (SOA INTERNE, RÉSOLVEUR)**
+# Identification des solutions. 
+* Pour [le serveur DNS](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS) nous partons sur un serveur utilisant le logiciel **BIND9**
+* Pour [le serveur Web](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-WEB) nous partons sur un serveur utilisant le logiciel  **Apache 2**
+* Pour le serveur de base de données nous utiliseront Mysql .
 
-Descriptif des solutions possibles
+# Choix, descriptif précis et justification de la solution
+
+Comme solution pour le serveur DNS interne nous avons choisis **BIND9**:
+
+* Le logiciel BIND9 propose à la fois d’être un résolveur DNS OU un SOA .
+* Reconnue comme étant stable avec des nombreuses fonctionnalités
+* Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
+* Le plus utilisé au monde avec une documentation très large
+
+Ce qui nous à fait choisir Bind9 est sa polyvalence , la faite de pouvoir être utiliser comme un résolveur et un soa nous convient parfaitement comme besoin pour l'entreprise.
+
+Comme solution pour le serveur WEB nous avons choisis **Apache 2** : 
+
+* L'un des web serveurs le plus ancien et le plus utilisés au monde possédant une documentation très large.
+* Gratuit et très facile à installer sur nos VPS.
+* Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
+* Nous conviens si nous créons un serveur Web LAMP.
+
+Ce qui nous à fait choisir Apache est la faite qu'il est grandement utilisée dans un monde et qu'il est utilisation pour créer un serveur LAMP .
+Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme tous les logiciels à notre disposition ce qui nous offre un accès avec une documentation précise sur ce type de serveur. 
+
+Comme solution pour le serveur de base de données nous avons choisis **MySQL** : 
+
+* il est demandé dans le cahier des charges
+* Nous est nécessaire au serveur LAMP pour le web.
+
+
+
+
+
+
+
 
 
 
