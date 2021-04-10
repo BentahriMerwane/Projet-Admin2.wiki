@@ -32,7 +32,7 @@ Ce qui nous à fait choisir Bind9 est sa polyvalence , la faite de pouvoir être
 * Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
 * Nous conviens si nous créons un serveur Web LAMP.
 
-Ce qui nous à fait choisir Apache est la faite qu'il est grandement utilisée dans un monde et qu'il est utilisation pour créer un serveur LAMP .
+Ce qui nous à fait choisir Apache est la faite qu'il est grandement utilisée dans un monde et son utilisation pour créer un serveur LAMP .
 Serveur Web - LAMP : LAMP est un acronyme pour Linux, Apache, MySQL, PHP comme tous les logiciels à notre disposition ce qui nous offre un accès avec une documentation précise sur ce type de serveur. 
 
 ### Comme solution pour le serveur de base de données nous avons choisis **MySQL** : 
