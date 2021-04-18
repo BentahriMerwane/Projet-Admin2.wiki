@@ -1,11 +1,9 @@
 # Maintenance du service
 
-## Organisation des configurations
-
 * Serveur DNS : [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Documentation-DNS)
 * Serveur Web : [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Documentation-WEB)
 
-* Base de données : 
+## Organisation des configurations
 
 
 ## Modification du service
