@@ -16,12 +16,11 @@ Dont voici la liste des fichiers :
 Pour modifier le service que ce soit pour ajouter un site web, le supprimer ou juste modifier un site déjà présents, il suffit de se rendre dans le fichier : ```db.tl1-3.ephec-ti.be.```  qui se trouvent dans ```/etc/bind/```.
 Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre site web ou votre nouveau mail dans les sections correspondant.
 
-
-## Mise à jour du ou des services
-
 ### Maj des zones, hôte, etc. 
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` .
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` .
+
+## Mise à jour du ou des services
 
 ### Maj de Bind.
 * Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
