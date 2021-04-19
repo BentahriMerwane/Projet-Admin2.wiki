@@ -1,4 +1,4 @@
-Plan de travail Théorique : 
+# Plan de travail Théorique : 
 
 J'ai actuellement 0* sur 5 au niveau théorique.
 
@@ -11,3 +11,19 @@ Au fur et à mesure des cours théoriques :
 Mois de mai : 
 
 - Je compte aussi effectuer une Interrogation orale sur la théorie pour gagner 2* sur 5.
+
+# Plan de travail Pratique : 
+
+## AVRIL :
+* Semaine du 19/04/2021
+- Sécurité Web
+- Analyse Services internes
+
+* Semaine du 26/04/2021
+- Documentation MAIL
+- Configuration VOIP
+
+## MAI 
+
+* semaine du 03/05/2021
+- Documentation gestion prototype
