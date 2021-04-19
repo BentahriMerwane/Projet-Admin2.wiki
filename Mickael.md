@@ -10,5 +10,5 @@
 
 Pour la partie projet: 
 
-Finir et validé les parties 1 à 4 du projet pour la date du 29 Avril.
-Commencer, finir et validé les 2 dernières parties pour le 13 Mai.
+* Finir et validé les parties 1 à 4 du projet pour la date du 29 Avril.
+* Commencer, finir et validé les 2 dernières parties pour le 13 Mai.
