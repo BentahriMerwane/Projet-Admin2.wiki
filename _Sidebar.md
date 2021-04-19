@@ -32,4 +32,8 @@
 * <a href="Configuration-PROTOTYPE">Configuration</a>
 * <a href="Documentation-PROTOTYPE">Documentation</a>
 * <a href="Sécurité-PROTOTYPE">Sécurité</a>
+# Plan de travail
+* <a href="Merwane">Merwane</a>
+* <a href="Mickael">Mickael</a>
+* <a href="Séverin">Séverin</a>
 
