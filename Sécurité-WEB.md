@@ -47,6 +47,7 @@ Solution :
 ## LES CONTRES-MESURES GÉNÉRALE :
 
 - Mettre à jour le logiciel régulièrement
+- Effectuer des sauvegardes
 - Chaque site auras un certificat SSL/TLS pour l'établissement d'une liaison cryptée.
 
 
