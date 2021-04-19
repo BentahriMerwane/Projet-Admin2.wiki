@@ -53,12 +53,16 @@ Source : https://wiki.debian.org/fr/Bind9
 * Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
 
 ## Erreurs fréquentes 
-
+### Première erreur
 * Mon fichier de zone étais mal configuré : 
 Solution : ```named-checkconf -z```
 
+### Deuxième erreur
 * Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
 
-**### Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
+* Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
 
-**### Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de nom «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+* Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de nom «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+
+### Troisième erreur
+
