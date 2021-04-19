@@ -35,7 +35,7 @@ On utilise la commande ```dig```
 
 ![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
 
-Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
+Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger le serveur afin d'obtenir une réponse qui ici est bien renvoyé.
 
 
 Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
