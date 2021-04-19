@@ -72,16 +72,10 @@ Comme solution nous avons choisis <b>Postfix : </b>
 
 # Éléments de configuration
 
-- [x] Création d'un réseau externe pour le DNS Public.
-- [x] Configuration des fichiers nécessaire au SOA EXTERNE : 
-- [x] Création et configuration des fichiers de bases (named.conf, named.conf.option, named.conf.local)
-- [X] Création du fichier de zone pour le domaine tl1-3.ephec-ti.be. .
-- [X] les enregistrements sont tous présents.
-- [x] NS joignable au port 53 (TCP/UDP).
-- [X] NS répond aux requêtes DNS de la zone. 
-- [X] NS ne réponds pas à d'autre zones.
-- [X] Les RR fonctionnent.
-- [] La délégation est configurée au niveau de la zone parent
-- [x] Création du SOA externe avec les dockerfile
+- [] Installer Postfix pour l'envoi de mail
+- [] Installer Dovecot pour la réception des mails (POP / IMAP)
+- [] Configurer le serveur
+- [] Créer les mails pour chaque employés
+- [] Créer le mail de contacte
 
 
