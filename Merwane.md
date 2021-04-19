@@ -16,14 +16,14 @@ Mois de mai :
 
 ## AVRIL :
 * Semaine du 19/04/2021
-- Sécurité Web
-- Analyse Services internes
+-Sécurité Web
+-Analyse Services internes
 
 * Semaine du 26/04/2021
-- Documentation MAIL
-- Configuration VOIP
+-Documentation MAIL
+-Configuration VOIP
 
 ## MAI 
 
 * semaine du 03/05/2021
-- Documentation gestion prototype
+-Documentation gestion prototype
