@@ -72,10 +72,10 @@ Comme solution nous avons choisis <b>Postfix : </b>
 
 # Éléments de configuration
 
-- [] Installer Postfix pour l'envoi de mail
-- [] Installer Dovecot pour la réception des mails (POP / IMAP)
-- [] Configurer le serveur
-- [] Créer les mails pour chaque employés
-- [] Créer le mail de contacte
+- [ ] Installer Postfix pour l'envoi de mail
+- [ ] Installer Dovecot pour la réception des mails (POP / IMAP)
+- [ ] Configurer le serveur
+- [ ] Créer les mails pour chaque employés
+- [ ] Créer le mail de contacte
 
 
