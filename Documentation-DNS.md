@@ -30,11 +30,12 @@ Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre
 
 ### Tests de ma configuration : 
 
-Pour effectuer des tests sur ma configuration, j'ai utilisé la commande** dig** : Elle permet d'interroger directement le serveur DNS de son choix et d'obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
+Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
+On utilise la commande ```dig```
 
 ![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
 
-Comme vous pouvez constater sur l'image ci-dessus ma commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
+Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
 
 
 Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
