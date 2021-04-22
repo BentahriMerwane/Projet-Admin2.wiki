@@ -1,6 +1,6 @@
 # Schéma de l'entreprise
 
-![SCHÉMA](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/Sch%C3%A9ma%20r%C3%A9seaux%20de%20l'entreprise%20final%20(%20DNS%20).png)
+![SCHÉMA](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/Sch%C3%A9ma%20r%C3%A9seaux%20de%20l'entreprise%20final%20V2%20(%20DNS%20).png).png)
 Cette section affiche le schéma WoodyToys global et présente les éléments globaux du schéma. Les détails de chaque service seront repris dans les sections des services concernés 
 
 
