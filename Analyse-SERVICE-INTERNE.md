@@ -32,12 +32,13 @@ Pour ce faire nous aurons besoins :
 
 ### Comme solution pour le serveur de base de données nous avons choisis **MySQL** : 
 
-* il est demandé dans le cahier des charges
-* Nous est nécessaire au serveur LAMP pour le web.
+
 
 # Éléments de configuration
 
 - [] Création d'un réseau interne pour mettre le serveur DNS,Web,Base de données
+- [] Ajout d'un autre réseau externe pour les postes utilisateurs
+- [] Création de postes utilisateurs et ajout dans leurs réseaux respective
 
 **Pour le DNS interne :**
 
