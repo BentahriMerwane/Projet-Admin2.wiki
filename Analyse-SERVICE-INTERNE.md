@@ -23,16 +23,16 @@ Pour ce faire nous aurons besoins :
 * Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
 * Le plus utilisé au monde avec une documentation très large
 
+Nous avons choisi **BIND9** pour être le serveur DNS dans notre réseau interne, car il peut être une résolveur et SOA à la fois, nous avons déjà une expérience sur ce logiciel et ses fonctionnalités pour une configuration interne . 
+
 ### Comme solution pour le serveur WEB nous avons choisis **Apache 2** : 
 
-* L'un des web serveurs le plus ancien et le plus utilisés au monde possédant une documentation très large.
+* L'un des web serveurs le plus ancien et le plus utilisé au monde possédant une documentation très large.
 * Gratuit et très facile à installer sur nos VPS.
 * Notre équipe à une bonne base de connaissance face à ce logiciel et ses fonctionnalités.
 * Nous conviens si nous créons un serveur Web LAMP.
 
-### Comme solution pour le serveur de base de données nous avons choisis **MySQL** : 
-
-
+Nous avons choisi **APACHE2** pour être le serveur WEB de notre réseau interne, car nous avons déjà une expérience dans les serveur web interne avec le logiciel apache et il permet exécuter du php comme demande pour ce site intranet dynamique qui auras besoin d'un base de données Mysql .
 
 # Éléments de configuration
 
