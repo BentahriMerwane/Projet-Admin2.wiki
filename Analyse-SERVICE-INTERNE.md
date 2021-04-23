@@ -9,6 +9,9 @@ Pour ce faire nous aurons besoins :
 
 # Identification et comparaison des solutions possibles
 
+Comparaison pour le serveur DNS [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS#comparatif).
+Comparaison pour le serveur Web [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-WEB#comparatif).
+
 # Identification des solutions. 
 * Pour le serveur DNS nous partons sur un serveur utilisant le logiciel **BIND9**
 * Pour le serveur Web nous partons sur un serveur utilisant le logiciel  **Apache 2**
