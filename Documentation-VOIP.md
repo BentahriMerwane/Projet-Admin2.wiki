@@ -104,7 +104,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
     Logs de conteneur docker : lorsque mon conteneur voip à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker log voip.
 
     Procédure de test  : Taper la commande "asterisk -rvvvv" pour vérifier le bon fonctionnement de votre serveur Asterisk  . 
-![asterisk serveur fonctionelle](http://denisrosenkranz.com/wp-content/themes/graphene/images/bg.jpg)
+![](https://i0.wp.com/blog.malandra.be/wp-content/uploads/2018/01/command-asterisk-rv.png?ssl=1)
 
 Erreurs fréquentes
 
