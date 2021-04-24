@@ -18,11 +18,11 @@ Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 ### Maj asteriks.
 - Pour mettre a jour asteriks,vous devez arrêter le service asteriks : **service asterisk stop**
-- Ensuite, vous devez vérifier s’il existe une nouvelle version de bind :** apt-get update asterisk** .(compare les versions et télécharge si nouvelle)
+- Ensuite, vous devez vérifier s’il existe une nouvelle version de bind : **apt-get update asterisk** .(compare les versions et télécharge si nouvelle)
 - Pour activer la mises à jour, il faut utiliser : **apt-get upgrade** .
 - Puis redemarrer le services : **service asterisk start** .
 
-Procédure en cas d'ajout d'un nouvel utilisateur vous devez 
+### Procédure en cas d'ajout d'un nouvel utilisateur vous devez 
 
 Pour ajouter un nouvel utilisateur, vous devez Modifier le fichier /etc/asterisk/users.conf .
 
@@ -60,6 +60,20 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 
 ⚠️ Vous devez effectuer un redémarrage du service après chaque modification de ses fichiers de configurations.
 
+### Procédure de modification de configuration
+
+* Chacun de nos serveurs est un conteneur docker donc nous devons accéder à son contenue via la commande: **docker exec -ti voip bash**.
+* Aller à l'endroit ou se trouve nos fichiers de configurations asterisk : **cd /etc/asterisk**
+vous avez 4 fichiers de configurations 
+
+
+- sip.conf : Configuration globale d'Asterisk
+- users.conf : Configuration des utilisateurs
+- extensions.conf : Configuration du Dialplan
+- voicemail.conf : Configuration des messageries
+
+* Lors de chaque modification le serveur dois la prendre en compte pour ce faire une redémarrage du service docker est nécessaire : **systemctl restart asterisk** .
+
 ## Troubleshooting
 Procédures et collecte d'information
 
@@ -67,17 +81,36 @@ Procédures et collecte d'information
 
 Durant l'installation d'asterisk plusieurs erreur ce sont produite : 
 
-A. lors de l'installation via le 
+**A**. lors de l'installation via le dockerfile il me mit une erreur qui ne trouvais pas le wget or le wget est très important lors de l'installation d'asterisk puisqu'il permet de télécharger des fichiers à partir du Web.
 
+![wget résolution](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/resolution-wget.png)
+
+Pour résoudre ce problème de j'ai dû installer la wget via son paquet à l'aide de la commande **apt-get install wget **.
+
+**B.** Lors de l'installation de asterisk nous avons une étape dans le dockerfile qui permet de vérifier le processus de compilation et  mettre en place les fichier de configuration.
+
+The command '/bin/sh -c ./configure' returned a non-zero code: 12
+The command '/bin/sh -c make' returned a non-zero code: 2
+
+Les erreurs se suivait puisque les étape se suivent dans mon dockerfile.
+
+Pour résoudre ce problème, j'ai dû mettre sur la même étape du dockerfile , le problème étais le processus de compilation devait directement être suivis par la configuration de fichier.
+![résolution ./configure et make erreur ](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/r%C3%A9solution%20configure.JPG)
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-    Logs : Fichiers /X/Y/logs.log
-    Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
-    Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
+    Logs : Fichiers  /var/log/asterisk mais vous pouvez les controler avec un fichier loggin.conf
+    
+    Logs de conteneur docker : lorsque mon conteneur voip à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker log voip.
+
+    Procédure de test  : Taper la commande "asterisk -rvvvv" pour vérifier le bon fonctionnement de votre serveur Asterisk  . 
+![asterisk serveur fonctionelle](http://denisrosenkranz.com/wp-content/themes/graphene/images/bg.jpg)
 
 Erreurs fréquentes
 
-    Oubli de la configuration des ports UDP => le service n'est pas joignable
-    Permissions incorrectes sur le fichier XXX => La page demandée ne s'affiche pas
-    ...
+* lors de la création d'un conteneur l'oublie des ports 5060 pour le voip.
+* un ; manquant ou devant une ligne de configuration .
+* ne pas laisser d'espace entre le numéro de sip et sa configuration ou sinon l'utilisateur ne seras pas pris en compte
+
+
+   
