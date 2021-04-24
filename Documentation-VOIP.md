@@ -1,5 +1,5 @@
 # Documentation VOIP
-# EN PHASE DE TESTS
+EN PHASE DE TESTS
 
 ## Organisation des configurations
 
@@ -7,10 +7,18 @@ Les fichiers de configuration du service VOIP se trouvent dans le répertoire /e
 
 Ils ont organisé de la manière suivante :
 
-- sip.conf : Configuration globale d'Asterisk
-- users.conf : Configuration des utilisateurs
-- extensions.conf : Configuration du Dialplan
+- sip.conf : Configuration globale d'Asterisk, les options telle la langue de du serveur,les fichiers audios (répondeur,boite à message ...),les informations réseaux (adresse, port, ..) ... .
+- users.conf : Configuration des utilisateurs,ce fichier sert à la définition des utilisateurs.
+  Je divise ce fichier en trois sections
+    [general] : Dans cette section, on retrouve les options qui s’appliquent à tous les utilisateurs.
+    [template] : créer un template pour  faciliter la maintenance et l’ajout de nouveau utilisateurs, car on y retrouve les options communes.
+    [user] : Dans cette dernière section, je rattache chaque utilisateur à un template et lui ajoute ces caractéristiques propres 
+
+- extensions.conf : Configuration du Dialplan,Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passe lorsque l’on essaie de joindre un numéro (une extension).
+
 - voicemail.conf : Configuration des messageries
+
+- rtp.conf : ce fichier permet globalement de l’utiliser à l’intérieur   de votre réseau.
 
     
 ## Maintenance
@@ -64,9 +72,10 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 
 * Chacun de nos serveurs est un conteneur docker donc nous devons accéder à son contenue via la commande: **docker exec -ti voip bash**.
 * Aller à l'endroit ou se trouve nos fichiers de configurations asterisk : **cd /etc/asterisk**
-vous avez 4 fichiers de configurations 
+vous avez 5 fichiers de configurations 
 
 `sip.conf : Configuration globale d'Asterisk`
+`rtp.conf : Configuration accès interne.`
 `users.conf : Configuration des utilisateurs`
 `extensions.conf : Configuration du Dialplan`
 `voicemail.conf : Configuration des messageries`
