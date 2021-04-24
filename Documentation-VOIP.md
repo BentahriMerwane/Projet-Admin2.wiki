@@ -17,10 +17,10 @@ Ils ont organisé de la manière suivante :
 Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 ### Maj asteriks.
-- Pour mettre a jour asteriks,vous devez arrêter le service asteriks : service asterisk stop
-- Ensuite, vous devez vérifier s’il existe une nouvelle version de bind : apt-get update asterisk .(compare les versions et télécharge si nouvelle)
-- Pour activer la mises à jour, il faut utiliser : apt-get upgrade .
-- Puis redemarrer le services : service asterisk start .
+- Pour mettre a jour asteriks,vous devez arrêter le service asteriks : **service asterisk stop**
+- Ensuite, vous devez vérifier s’il existe une nouvelle version de bind :** apt-get update asterisk** .(compare les versions et télécharge si nouvelle)
+- Pour activer la mises à jour, il faut utiliser : **apt-get upgrade** .
+- Puis redemarrer le services : **service asterisk start** .
 
 Procédure en cas d'ajout d'un nouvel utilisateur vous devez 
 
@@ -58,11 +58,17 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 `username = jdoe`
 `secret=secret`
 
-
 ⚠️ Vous devez effectuer un redémarrage du service après chaque modification de ses fichiers de configurations.
 
-Troubleshooting
+## Troubleshooting
 Procédures et collecte d'information
+
+## Installation 
+
+Durant l'installation d'asterisk plusieurs erreur ce sont produite : 
+
+A. lors de l'installation via le 
+
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
