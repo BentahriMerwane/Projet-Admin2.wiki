@@ -43,19 +43,19 @@ Ou la création d'utilisateur via template.
 Vous devez créer un template avec tous les paramètres que vous voulez donner au utilisateurs.
 
 `#creation de template pour une création plus facile user`
-`[template](!)`
-`type=friend`
-`host=dynamic`
-`dtmfmode=rfc2833`
-`disallow=all`
-`allow=ulaw`
-`context = work`
+`[template](!)`<br>
+`type=friend`<br>
+`host=dynamic`<br>
+`dtmfmode=rfc2833`<br>
+`disallow=all`<br>
+`allow=ulaw`<br>
+`context = work`<br>
 
 Et utiliser ce template pour la création d'un nouvel utilisateur.
 
-`[6003](template)`
-`fullname = John DOE`
-`username = jdoe`
+`[6003](template)`<br>
+`fullname = John DOE`<br>
+`username = jdoe`<br>
 `secret=secret`
 
 ⚠️ Vous devez effectuer un redémarrage du service après chaque modification de ses fichiers de configurations.
