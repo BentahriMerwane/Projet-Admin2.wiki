@@ -29,14 +29,14 @@ Pour ajouter un nouvel utilisateur, vous devez Modifier le fichier /etc/asterisk
 Soit l'ajouter en y insérant tous les paramètres : 
 
 `[6001]		;numéro SIP`
-`type=friend	;type d'objet SIP`
-`host=dynamic	;se connecter au compte à partir de n'importe quelle appareil`
-`dtmfmode=rfc2833;type de rfc utilisée`
-`disallow=all	;Désactivation de tous les codecs`
-`allow=ulaw	;Activation du codec µlaw`
-`fullname = Ben-Tahri Merwane`;nom et prénom
-`username = BlackBuu`;son surnom pour les connections sur clients
-`secret=voipmerwane`; mot de passe
+type=friend	;type d'objet SIP`
+host=dynamic	;se connecter au compte à partir de n'importe quelle appareil`
+dtmfmode=rfc2833;type de rfc utilisée`
+disallow=all	;Désactivation de tous les codecs`
+allow=ulaw	;Activation du codec µlaw`
+fullname = Ben-Tahri Merwane`;nom et prénom
+username = BlackBuu`;son surnom pour les connections sur clients
+secret=voipmerwane`; mot de passe
 `context = IT`; contexte utiliser pour le Dialplan
 
 Ou la création d'utilisateur via template.
