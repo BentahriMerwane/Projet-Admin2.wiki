@@ -38,13 +38,13 @@ Soit l'ajouter en y insérant tous les paramètres :
 
 `disallow=all	;Désactivation de tous les codecs`
 
-``'allow=ulaw	;Activation du codec µlaw`
+`allow=ulaw	;Activation du codec µlaw`
 
 `fullname = Ben-Tahri Merwane;nom et prénom`
 
-`username = BlackBuu`;son surnom pour les connections sur clients`
+`username = BlackBuu;son surnom pour les connections sur clients`
 
-`secret=voipmerwane`; mot de passe`
+`secret=voipmerwane; mot de passe`
 
 `context = IT; contexte utiliser pour le Dialplan`
 
