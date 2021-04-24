@@ -9,7 +9,7 @@ Pour ce faire nous aurons besoins :
 
 # Identification et comparaison des solutions possibles
 
-Comparaison pour le serveur DNS [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS#comparatif).
+Comparaison pour le serveur DNS [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-DNS#comparatif). <br>
 Comparaison pour le serveur Web [ici](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Analyse-WEB#comparatif).
 
 # Identification des solutions. 
