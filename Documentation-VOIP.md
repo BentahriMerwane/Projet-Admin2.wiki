@@ -66,11 +66,10 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 * Aller à l'endroit ou se trouve nos fichiers de configurations asterisk : **cd /etc/asterisk**
 vous avez 4 fichiers de configurations 
 
-
-- sip.conf : Configuration globale d'Asterisk
-- users.conf : Configuration des utilisateurs
-- extensions.conf : Configuration du Dialplan
-- voicemail.conf : Configuration des messageries
+`sip.conf : Configuration globale d'Asterisk`
+`users.conf : Configuration des utilisateurs`
+`extensions.conf : Configuration du Dialplan`
+`voicemail.conf : Configuration des messageries`
 
 * Lors de chaque modification le serveur dois la prendre en compte pour ce faire une redémarrage du service docker est nécessaire : **systemctl restart asterisk** .
 
