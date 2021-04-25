@@ -6,11 +6,11 @@ Pour ma part :
 
 Au fur et à mesure des cours théoriques : 
 
-- Je compte effectuer les quizz théoriques pour gagner 3 * sur 5.
+- Je compte effectuer les quizz théoriques pour gagner 2 * sur 5.
 
 Mois de mai : 
 
-- Je compte aussi effectuer un travail documentaires sur la théorie pour gagner 2* sur 5.
+- Je compte aussi effectuer un travail documentaire sur la théorie pour gagner 3* sur 5.
 
 # Plan de travail Pratique : 
 
