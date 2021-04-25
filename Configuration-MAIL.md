@@ -2,4 +2,5 @@
 
 **Installation du serveur SMTP.**
 
-* ** Fichier de configuration : **
+* Fichier de configuration : 
+
