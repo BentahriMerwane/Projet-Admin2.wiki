@@ -1,5 +1,5 @@
-# Configuration du Mail 
+# Configuration Mail 
 
-Installation du serveur SMTP.
+**Installation du serveur SMTP.**
 
-* Configuration des fichiers 
+* ** Fichier de configuration : **
