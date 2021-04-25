@@ -10,7 +10,7 @@ Au fur et à mesure des cours théoriques :
 
 Mois de mai : 
 
-- Je compte aussi effectuer une Interrogation orale sur la théorie pour gagner 2* sur 5.
+- Je compte aussi effectuer un travail documentaires sur la théorie pour gagner 2* sur 5.
 
 # Plan de travail Pratique : 
 
