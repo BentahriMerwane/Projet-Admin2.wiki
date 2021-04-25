@@ -107,11 +107,12 @@ Pour résoudre ce problème, j'ai dû mettre sur la même étape du dockerfile ,
 
 **C.** Lors de la création de mon conteneur pour le serveur VOIP une erreur de connectivitée s'affichait : 
 
-[Problème de connectivitée](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/proxy.JPG)
+![](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/proxy.JPG)
+
 
 Le problème venait des port rtp, lors de sa configuration dans le rtp.conf j'avais une marge de 50 ports entre les début et la fin.<br>
 Mais docker n'accepte pas un rangs de 50 ports directement mais des plages de 10.<br>
-Pour ce faire j'ai écrit la commande :<br> ** docker run -ti -p 135.125.101.215:5060:5060/udp -p 135.125.101.215:5060:5                                                                                                                                                             060/tcp -p 19950-19960 -p 19960-19970 -p 19970-19980 -p 19980-19990 -p 19990-200                                                                                                                                                             00  --name VOIP --network reseau-DMZ --ip 172.16.1.8 voip**
+Pour ce faire j'ai écrit la commande :<br> **docker run -ti -p 135.125.101.215:5060:5060/udp -p 135.125.101.215:5060:5                                                                                                                                                             060/tcp -p 19950-19960 -p 19960-19970 -p 19970-19980 -p 19980-19990 -p 19990-200                                                                                                                                                             00  --name VOIP --network reseau-DMZ --ip 172.16.1.8 voip**
 
 
 
