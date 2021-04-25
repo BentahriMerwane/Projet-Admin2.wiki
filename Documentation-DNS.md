@@ -54,11 +54,11 @@ Source : https://wiki.debian.org/fr/Bind9
 
 ## Erreurs fréquentes 
 ### Première erreur
-* Mon fichier de zone étais mal configuré : 
+* Le fichier de zone étais mal configuré : 
 Solution : ```named-checkconf -z```
 
 ### Deuxième erreur
-* Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
+* Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , nous recevions des error dans le status (refused , serverfail) : 
 
 * Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
 
@@ -66,3 +66,6 @@ Solution : ```named-checkconf -z```
 
 ### Troisième erreur
 
+* Lors de la création du conteneur docker, nous désirions mapper le port 53 pour bind. Malheureusement le port était déjà utiliser par un autre processus.
+
+* Solution : On utilise la commande ```netstat -tnaulp | grep :53``` pour savoir quel processus bloque( En mode root). Ensuite on kill le processus en question.
