@@ -11,11 +11,11 @@ Il faut donc :
 ## Descriptif des solutions possibles
 
 * Postfix : est un logiciel libre facile à configurer et assez sécuriser. Il est utilisé par 25% des serveurs mail publiques. Il supporte l'IPv6 dans sa dernière version.
-* Exim : est un logiciel libre. Il essaie d'être général et flexible. Il peut être configurer à un haut niveau.
+* Exim : est un logiciel libre. Il essaie d'être général et flexible. Il peut être configurer à un haut niveau. Sa sécurité est moins importante que pour postfix.
 * Apache James : est un logiciel libre. Pour IMAP il faut avoir une version de JAVA après 1.5. La configuration se fait donc en Java. Il peut gérer une base de données en interne.
 * Dovecot : logiciel libre souvent utilisé en combinaison avec Postfix. Son but premier est de stocker les mail.
 * Courier-IMAP : logiciel libre souvent utiliser avec Postfix ou Exim.
-* Cyrus : logiciel libre qui a été créer dans un but de fiabilité. Il est tout fois assez peu utilisé et est difficile à appréhender car il a une structure pas standard.
+* Cyrus : logiciel libre qui a été créer dans un but de fiabilité. Il est tout fois assez peu utilisé et est difficile à appréhender car il a une structure pas standard. Il est plus couteux en ressources système que dovecot.
 
 ## Comparatif 
 
