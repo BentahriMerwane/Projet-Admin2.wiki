@@ -32,6 +32,8 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 `* master.cf : définit les démons à lancer, leur nombre et les “ transports ”`
 
+* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : systemctl restart postfix.
+
 
 
 
