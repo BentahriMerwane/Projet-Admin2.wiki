@@ -26,9 +26,9 @@ Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 ### Maj asteriks.
 - Pour mettre a jour asteriks,vous devez arrêter le service asteriks : **service asterisk stop**
-- Ensuite, vous devez vérifier s’il existe une nouvelle version de bind : **apt-get update asterisk** .(compare les versions et télécharge si nouvelle)
-- Pour activer la mises à jour, il faut utiliser : **apt-get upgrade** .
-- Puis redemarrer le services : **service asterisk start** .
+- Ensuite, vous devez vérifier s’il existe une nouvelle version d'asterisk: **apt-get update asterisk** .(compare les versions et télécharge si nouvelle)
+- Pour activer les mises à jour, il faut utiliser : **apt-get upgrade** .
+- Puis redémarrer le service : **service asterisk start** .
 
 ### Procédure en cas d'ajout d'un nouvel utilisateur vous devez 
 
