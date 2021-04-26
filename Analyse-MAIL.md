@@ -9,23 +9,21 @@ Il faut donc :
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-
+### Solutions SMTP
 * Postfix : est un logiciel libre facile à configurer et assez sécuriser. Il est utilisé par 25% des serveurs mail publiques. Il supporte l'IPv6 dans sa dernière version.
 * Exim : est un logiciel libre. Il essaie d'être général et flexible. Il peut être configurer à un haut niveau. Sa sécurité est moins importante que pour postfix.
 * Apache James : est un logiciel libre. Pour IMAP il faut avoir une version de JAVA après 1.5. La configuration se fait donc en Java. Il peut gérer une base de données en interne.
+### Solutions POP/IMAP
 * Dovecot : logiciel libre souvent utilisé en combinaison avec Postfix. Son but premier est de stocker les mail.
 * Courier-IMAP : logiciel libre souvent utiliser avec Postfix ou Exim.
 * Cyrus : logiciel libre qui a été créer dans un but de fiabilité. Il est tout fois assez peu utilisé et est difficile à appréhender car il a une structure pas standard. Il est plus couteux en ressources système que dovecot.
 
 ## Comparatif 
-
+### Solutions SMTP
 <table>
 <thead>
 <tr>
 <td><b>Solution </b></td>
-<td><b> SMTP </b></td>
-<td><b> POP </b></td>
-<td><b> IMAP </b></td>
 <td><b> Supporte IPV6 </b></td>
 <td><b> Plateforme </b></td>
 <td><b> Documentation </b></td>
@@ -37,9 +35,6 @@ Il faut donc :
 <tr>
 <td> Postfix</td>
 <td> V </td>
-<td> X </td>
-<td> X </td>
-<td> V </td>
 <td> Linux/Mac </td>
 <td> Documentation riche </td>
 <td> V </td>
@@ -47,9 +42,6 @@ Il faut donc :
 
 <tr>
 <td> Exim </td>
-<td> V </td>
-<td> X </td>
-<td> X </td>
 <td> V </td>
 <td> multiplateforme </td>
 <td> Moindre </td>
@@ -59,19 +51,29 @@ Il faut donc :
 <tr>
 <td> Apache James </td>
 <td> V </td>
-<td> V </td>
-<td> V </td>
-<td> V </td>
 <td> multiplateforme </td>
 <td> Documentation riche  </td>
 <td> V </td>
 </tr>
+</tbody>
+</table>
 
+### Solutions POP/IMAP
+
+<table>
+<thead>
+<tr>
+<td><b>Solution </b></td>
+<td><b> Supporte IPV6 </b></td>
+<td><b> Plateforme </b></td>
+<td><b> Documentation </b></td>
+<td><b> Sécurité (SSL) </b></td>
+</tr>
+</thead>
+
+<tbody>
 <tr>
 <td> Dovecot </td>
-<td> V </td>
-<td> V </td>
-<td> V </td>
 <td> V </td>
 <td> Linux/Mac </td>
 <td> Documentation riche  </td>
@@ -81,9 +83,6 @@ Il faut donc :
 <tr>
 <td> Courier-IMAP </td>
 <td> V </td>
-<td> V </td>
-<td> V </td>
-<td> V </td>
 <td> Linux/Mac </td>
 <td> Documentation légère </td>
 <td> V </td>
@@ -92,11 +91,8 @@ Il faut donc :
 <tr>
 <td> Cyrus </td>
 <td> V </td>
-<td> V </td>
-<td> V </td>
-<td> V </td>
 <td> Linux/Mac </td>
-<td> Peu conseiller car ne respecte pas les standards </td>
+<td> Peu conseillée car ne respecte pas les standards </td>
 <td> V </td>
 </tr>
 
