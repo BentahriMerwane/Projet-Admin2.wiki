@@ -26,12 +26,11 @@ Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter
 
 ### Maj de Postfix
 
-
-    * Pour mettre a jour Postfix,vous devez arrêter le service Postfix: service postfix stop
-    * Ensuite, vous devez vérifier s’il existe une nouvelle version de 
+* Pour mettre a jour Postfix,vous devez arrêter le service Postfix: service postfix stop
+* Ensuite, vous devez vérifier s’il existe une nouvelle version de 
 postfix : apt-get update postfix .(compare les versions et télécharge si nouvelle)
-    * Pour activer les mises à jour, il faut utiliser : apt-get*  upgrade .
-*     Puis redémarrer le service : service postfix start .
+* Pour activer les mises à jour, il faut utiliser : apt-get*  upgrade .
+* Puis redémarrer le service : service postfix start .
 
 
 
