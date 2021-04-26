@@ -74,20 +74,20 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 * Aller à l'endroit ou se trouve nos fichiers de configurations asterisk : **cd /etc/asterisk**
 vous avez 5 fichiers de configurations 
 
-`sip.conf : Configuration globale d'Asterisk`
-`rtp.conf : Configuration accès interne.`
-`users.conf : Configuration des utilisateurs`
-`extensions.conf : Configuration du Dialplan`
+`sip.conf : Configuration globale d'Asterisk`<br>
+`rtp.conf : Configuration accès interne.`<br>
+`users.conf : Configuration des utilisateurs`<br>
+`extensions.conf : Configuration du Dialplan`<br>
 `voicemail.conf : Configuration des messageries`
 
-* Lors de chaque modification le serveur dois la prendre en compte pour ce faire une redémarrage du service docker est nécessaire : **systemctl restart asterisk** .
+* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** .
 
 ## Troubleshooting
 Procédures et collecte d'information
 
 ## Installation 
 
-Durant l'installation d'asterisk plusieurs erreur ce sont produite : 
+Durant l'installation d'asterisk plusieurs erreurs ce sont produite : 
 
 **A**. lors de l'installation via le dockerfile il me mit une erreur qui ne trouvais pas le wget or le wget est très important lors de l'installation d'asterisk puisqu'il permet de télécharger des fichiers à partir du Web.
 
@@ -95,7 +95,7 @@ Durant l'installation d'asterisk plusieurs erreur ce sont produite :
 
 Pour résoudre ce problème de j'ai dû installer la wget via son paquet à l'aide de la commande **apt-get install wget **.
 
-**B.** Lors de l'installation de asterisk nous avons une étape dans le dockerfile qui permet de vérifier le processus de compilation et  mettre en place les fichier de configuration.
+**B.** Lors de l'installation de asterisk nous avons une étape dans le dockerfile qui permet de vérifier le processus de compilation et  mettre en place les fichiers de configuration.
 
 The command '/bin/sh -c ./configure' returned a non-zero code: 12
 The command '/bin/sh -c make' returned a non-zero code: 2
@@ -111,10 +111,8 @@ Pour résoudre ce problème, j'ai dû mettre sur la même étape du dockerfile ,
 
 
 Le problème venait des port rtp, lors de sa configuration dans le rtp.conf j'avais une marge de 50 ports entre les début et la fin.<br>
-Mais docker n'accepte pas un rangs de 50 ports directement mais des plages de 10.<br>
-Pour ce faire j'ai écrit la commande :<br> **docker run -ti -p 135.125.101.215:5060:5060/udp -p 135.125.101.215:5060:5                                                                                                                                                             060/tcp -p 19950-19960 -p 19960-19970 -p 19970-19980 -p 19980-19990 -p 19990-200                                                                                                                                                             00  --name VOIP --network reseau-DMZ --ip 172.16.1.8 voip**
-
-
+Mais docker n'accepte pas des rangs de 50 ports directement, mais des plages de 10.<br>
+Pour ce faire j'ai écrit la commande :<br> **docker run -ti -p 135.125.101.215:5060:5060/udp -p 135.125.101.215:5060:5                                                                                                                                                             060/tcp -p 19990-20000   --name VOIP --network reseau-DMZ --ip 172.16.1.8 voip**
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
