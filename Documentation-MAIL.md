@@ -34,12 +34,6 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 * Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : systemctl restart postfix.
 
-
-
-
-
- 
-
 ## Mise à jour du ou des services
 
 ### Maj de Postfix
@@ -51,3 +45,15 @@ postfix : apt-get update postfix .(compare les versions et télécharge si nouve
 * Puis redémarrer le service : service postfix start .
 
 ## Troubleshooting
+
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
+
+`Logs : Fichier /var/log/postfix.log, mais vous pouvez les contrôler avec le fichier master.cf`
+
+`Logs de conteneur docker : lorsque mon conteneur MAIL à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker logs MAIL.`
+
+Procédure de test  : 
+- A la fin de la création du service vous pouvez vous s’il est lancer avec la commande : **postfix status**
+- Si vous trouve cotre configuration fonctionnelle vous devez utiliser la commande :  mail -s “Local Outbound SMTP Test” chris@chrisbinnie.tld < /dev/null qui permet d' envoyer un e-mail de test
+
+### Erreur fréquente : 
