@@ -12,8 +12,7 @@ Les configurations du serveur Mail se trouve dans le répertoire /etc/postfix
 
 
 ## Maintenance des services
-
-Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter 
+ 
 
 ### Modification du service
 
