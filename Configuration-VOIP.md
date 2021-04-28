@@ -9,7 +9,6 @@
 ### Plan adressage
 
 <table border="1">
-<caption>Voici le plan adressage de l'entreprise WoodyToys</caption>
 <thead>
 <tr>
 <th>Département</th>
