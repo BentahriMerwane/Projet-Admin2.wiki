@@ -83,7 +83,10 @@ Il propose une solution globale comprenant une distribution Debian, le logiciel 
 # Choix, descriptif précis et justification de la solution 
 Comme solution nous avons choisis Asterisk : 
 
- * Gratuit et assez simple à installer sur nos vps 
- * 
+ * Logiciel libre donc gratuit. 
+ * L'un des logiciels de VOIP le plus utilisés au monde.
+ * Extensible par des scripts ou des modules en langage Perl, C, Python, PHP, et Ruby. 
+ * Documentation extrêmement riche.
+ * Excellente stabilité.
 
 # Éléments de configuration
