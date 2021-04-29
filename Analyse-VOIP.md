@@ -96,11 +96,10 @@ https://github.com/BentahriMerwane/Projet-Admin2/wiki/Configuration-VOIP#plan-ad
 
 Pour le serveur VOIP : 
 
--[]
--[]
--[]
--[]
--[]
--[]
--[]
--[]
+-[] Ajout du serveur VOIP dans le réseau externe
+-[] installation des dépendances asterisk
+-[] téléchargement et installation du logiciel asterisk
+-[] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
+-[] Attributions d'un identifiant SIP à chaque poste
+-[] Mise en liens de chaque département pour une communication interne
+
