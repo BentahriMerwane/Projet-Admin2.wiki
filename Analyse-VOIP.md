@@ -3,7 +3,12 @@
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-* Asterisk
+* Asterisk : C'est un autocommutateur téléphonique privé (**PABX**) libre et propriétaire (publié sous double licence GPLv2 ou commerciale6) pour systèmes GNU/Linux. Il permet la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente et les mises en garde d'appels, la distribution des appels. Il est possible également d'ajouter l'utilisation des conférences par le biais de l'installation de modules supplémentaires.
+
+* Elastix : C'est un logiciel d'autocommutateur téléphonique privé (PBX) ou IPBX, basé sur le logiciel libre Asterisk basé sur le logiciel 3CX (en).
+Il propose une solution globale comprenant une distribution Debian, le logiciel IPBX 3CX et une interface web de gestion.
+
+* Mumble : C'est un logiciel libre de voix sur IP (VoIP), dont le principal usage est la communication. Mumble fonctionne sur Windows, Mac OS X, GNU/Linux, iOS et Android. Le serveur mumble peut potentiellement fonctionner sur tout système précédemment cité.
 
 ## Comparatif
 
