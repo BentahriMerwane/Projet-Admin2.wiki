@@ -51,8 +51,17 @@ Source : https://wiki.debian.org/fr/Bind9
 
 ### LOGS
 
-* Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
+* Pour avoir un aperçu de tous les messages, hormis les connexions des utilisateurs. Aller consulter le fichier ```var/log/syslog```.
+* Pour avoir un aperçu des échecs de connexion. Aller consulter le fichier ```var/log/faillog```
+* Pour avoir un aperçu des informations de connexion récente de tous les utilisateurs. Aller consulter le fichier ```var/log/lastlog```. Vous devez 
+  utiliser la commande ```lastlog``` pour afficher le contenu de ce fichier.
 * Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
+
+Commande : 
+* Pour voir "en direct" les logs (tail -f) ```tail -f /var/log/nom_fichier_log```
+* Rechercher un paquet en particulier ```grep -R "nom_du_paquet" /var/log/*```
+* Avoir les 20 dernières lignes d'un fichier log ```tail -n 20 /var/log/messages |less```
+
 
 ## Erreurs fréquentes 
 ### Première erreur
