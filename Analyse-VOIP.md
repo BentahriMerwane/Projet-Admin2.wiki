@@ -90,3 +90,14 @@ Comme solution nous avons choisis Asterisk :
  * Excellente stabilité.
 
 # Éléments de configuration
+
+Pour le serveur VOIP : 
+
+-[]
+-[]
+-[]
+-[]
+-[]
+-[]
+-[]
+-[]
