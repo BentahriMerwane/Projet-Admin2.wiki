@@ -90,6 +90,9 @@ Comme solution nous avons choisis Asterisk :
  * Excellente stabilité.
 
 # Éléments de configuration
+## Plan d'adressage 
+
+[https://github.com/BentahriMerwane/Projet-Admin2/wiki/Configuration-VOIP#plan-adressage](Plan d'adressage)
 
 Pour le serveur VOIP : 
 
