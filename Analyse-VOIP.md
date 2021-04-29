@@ -81,5 +81,9 @@ Il propose une solution globale comprenant une distribution Debian, le logiciel 
 </table>
 
 # Choix, descriptif précis et justification de la solution 
+Comme solution nous avons choisis Asterisk : 
+
+ * Gratuit et assez simple à installer sur nos vps 
+ * 
 
 # Éléments de configuration
