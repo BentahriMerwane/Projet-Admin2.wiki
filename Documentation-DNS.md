@@ -18,7 +18,7 @@ Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre
 * Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
 * Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/zones/```.
 
-![Image du fichier de zone ](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/dig-www.png)
+![Image du fichier de zone ](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/fichierdezone.PNG)
 
 ## Mise à jour du ou des services
 
