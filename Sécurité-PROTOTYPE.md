@@ -43,7 +43,7 @@ Renforcer le mot de passe ou la clé :
 * Générer un mot de passe de manière aléatoire
 * Limitation temporelle des connexions
 
-**Attaque sur un port non-utiliser : **
+**Attaque sur un port non-utiliser :**
 
 Sur nos VPS nous utilisons différents services, mais laissons des services non-utiliser ce qui laisse un port non-utiliser ouvert.
 
