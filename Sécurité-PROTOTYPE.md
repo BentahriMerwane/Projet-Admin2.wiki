@@ -68,7 +68,9 @@ Solution :
 
 * Désactivation de l'authentification par root
 * connexion SSH!
-* Mise a jours des VPS
+* Utiliser un FailBan
+* Consulter régulièrement les logs 
+* Mises à jour des VPS
 
 
 
