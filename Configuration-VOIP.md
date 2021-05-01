@@ -28,11 +28,11 @@
 <td>500</td>
 </tr>
 <tr>
-<td>COMPTABLE</td>
+<td>COMPTABLE 2</td>
 <td>FIXE</td>
 <td>310</td>
 <tr>
-<td>COMPTABLE</td>
+<td>COMPTABLE 1</td>
 <td>FIXE</td>
 <td>300</td>
 </tr>
