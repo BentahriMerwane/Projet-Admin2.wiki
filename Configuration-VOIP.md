@@ -28,11 +28,6 @@
 <td>500</td>
 </tr>
 <tr>
-<td>Secrétaire</td>
-<td>PC-SOFTFONE</td>
-<td>400</td>
-</tr>
-<tr>
 <td>COMPTABLE</td>
 <td>FIXE</td>
 <td>310</td>
@@ -45,6 +40,11 @@
 <td>COMMERCIAUX</td>
 <td>smartphone</td>
 <td>200</td>
+</tr>
+<tr>
+<td>Secrétaire</td>
+<td>PC-SOFTFONE</td>
+<td>110</td>
 </tr>
 <tr>
 <td>Directeur</td>
