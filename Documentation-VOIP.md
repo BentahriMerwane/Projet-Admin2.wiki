@@ -9,16 +9,16 @@ Ils ont organisé de la manière suivante :
 
 - sip.conf : Configuration globale d'Asterisk, les options telle la langue de du serveur,les fichiers audios (répondeur,boite à message ...),les informations réseaux (adresse, port, ..) ... .
 - users.conf : Configuration des utilisateurs,ce fichier sert à la définition des utilisateurs.
-  Je divise ce fichier en trois sections
-    [general] : Dans cette section, on retrouve les options qui s’appliquent à tous les utilisateurs.
-    [template] : créer un template pour  faciliter la maintenance et l’ajout de nouveau utilisateurs, car on y retrouve les options communes.
-    [user] : Dans cette dernière section, je rattache chaque utilisateur à un template et lui ajoute ces caractéristiques propres 
+  Je divise ce fichier en trois sections<br>
+    [general] : Dans cette section, on retrouve les options qui s’appliquent à tous les utilisateurs.<br>
+    [template] : créer un template pour  faciliter la maintenance et l’ajout de nouveau utilisateurs, car on y retrouve les options communes.<br>
+    [user] : Dans cette dernière section, je rattache chaque utilisateur à un template et lui ajoute ces caractéristiques propres <br>
 
-- extensions.conf : Configuration du Dialplan,Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passe lorsque l’on essaie de joindre un numéro (une extension).
+- extensions.conf : Configuration du Dialplan,Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
 
-- voicemail.conf : Configuration des messageries
+- voicemail.conf : Ce fichier est la configuration des messageries
 
-- rtp.conf : ce fichier permet globalement de l’utiliser à l’intérieur   de votre réseau.
+- rtp.conf : Ce fichier dicte à Asterisk quel range de ports « rtp » il doit utiliser pour les communication audio.
 
     
 ## Maintenance
@@ -68,6 +68,12 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 
 ⚠️ Vous devez effectuer un redémarrage du service après chaque modification de ses fichiers de configurations.
 
+Pour vérifier votre nouvel utilisateur , aller dans le CLI du serveur asterisk : **asterisk -rvvvv**
+et taper la commande : **sip show users**,qui permet la visualisation des utilisateurs de ce serveur VOIP
+
+[Visualisation des utilisateurs](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/show_users.PNG)
+
+
 ### Procédure de modification de configuration
 
 * Chacun de nos serveurs est un conteneur docker donc nous devons accéder à son contenue via la commande: **docker exec -ti voip bash**.
@@ -80,7 +86,7 @@ vous avez 5 fichiers de configurations
 `extensions.conf : Configuration du Dialplan`<br>
 `voicemail.conf : Configuration des messageries`
 
-* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** .
+* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** . Ou redémarrer le conteneur **docker restart VOIP** . 
 
 ## Troubleshooting
 Procédures et collecte d'information
@@ -118,7 +124,14 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
     Logs : Fichiers  /var/log/asterisk mais vous pouvez les contrôler avec un fichier loggin.conf
     
-    Logs de conteneur docker : lorsque mon conteneur voip à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker log voip.
+    Logs de conteneur docker : lorsque mon conteneur voip à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker logs voip.
+
+Commande :
+
+    * Pour voir "en direct" les logs (tail -f) tail -f /var/log/nom_fichier_log
+    * Rechercher un paquet en particulier grep -R "nom_du_paquet" /var/log/*
+    * Avoir les 20 dernières lignes d'un fichier log tail -n 20 /var/log/messages |less
+
 
     Procédure de test  : Taper la commande "asterisk -rvvvv" pour vérifier le bon fonctionnement de votre serveur Asterisk  . 
 ![](https://i0.wp.com/blog.malandra.be/wp-content/uploads/2018/01/command-asterisk-rv.png?ssl=1)
