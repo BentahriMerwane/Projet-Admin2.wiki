@@ -69,7 +69,7 @@ Et utiliser ce template pour la création d'un nouvel utilisateur.
 ⚠️ Vous devez effectuer un redémarrage du service après chaque modification de ses fichiers de configurations.
 
 Pour vérifier votre nouvel utilisateur , aller dans le CLI du serveur asterisk : **asterisk -rvvvv** <br>
-et taper la commande : **sip show users**,qui permet la visualisation des utilisateurs de ce serveur VOIP
+et taper la commande : **sip show users ou sip show peers**,qui permet la visualisation des utilisateurs de ce serveur VOIP
 
 ![Visualisation des utilisateurs](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/show_users.PNG)
 
