@@ -20,10 +20,7 @@ _2. Pour notre part, nous avons une couverture [ANTI-DDoS](https://www.ovh.com/f
 ### Une attaque (Brute Force) sur le mot de passe :
 
 Les attaques par brute force consistent à trouver un mot de passe ou une clé en testant successivement toutes les combinaisons possibles.
-
-L’attaque peut se faire par ordre alphabétique. Cependant, l’ordre du test peut être optimisé par la consultation d’un dictionnaire de mot de passe les plus souvent utilisée, par exemple.
-
-Plus le mot de passe est long et complexe, plus il est difficile de casser le mot de passe. Cependant, des optimisations heuristiques une méthode de calcul qui fournit rapidement une solution réalisable peuvent donner des résultats dans des délais beaucoup plus courts.
+Cette méthode est en général considérée comme la plus simple concevable. Elle permet de casser tout mot de passe en un temps fini indépendamment de la protection utilisée, mais le temps augmente avec la longueur du mot de passe. 
 
 **Solution :** 
 
@@ -35,17 +32,17 @@ _5. Limitation temporelle des connexions_
 
 ### Attaque sur un port non-utiliser :
 
-Durant la configuration de nos VPS nous utilisons différents services et certains nécessites des ports spécifiques pour leurs utilisations, mais d'autre port ne sont pas nécessaires et devrons être fermée afin d'éviter des attaque sur ces port utiliser
+Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisations de ports spécifiques pour leurs utilisations.
+Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
 
 **Solution :**
 
 _1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_ <br>
-_2. N'utiliser que les ports nécessaires au services (exemple dans mon cas DNS et VOIP ce sont les ports 53 et 5060 qui sont ouvert)_
+_2. N'utiliser que les ports nécessaires aux services (exemple dans mon cas DNS et VOIP ce sont les ports 53 et 5060 qui sont ouverts)_
 
-**Usurpation d'identité du serveur**
+### Usurpation d'identité  :
 
-Le spoofing consiste à déguiser une communication provenant d’une source inconnue en communication provenant d’une source connue et fiable.
-Ce faire passer pour moi et accéder au information du serveur.
+L'usurpation d'identité Il est un type de cyberattaque qui emploie de diverses manières la falsification d'identité (spoof).
 C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notre confidentialité,intégrité et authentification.
 
 **Solution :**
@@ -56,11 +53,41 @@ _3. Protéger votre clé privée par une passphrase._
 
 ## LES CONTRES-MESURES GÉNÉRALE :
 
-* Désactivation de l'authentification par root
-* connexion SSH!
-* Utiliser un FailBan
-* Consulter régulièrement les logs 
-* Mises à jour des VPS
+_1. Désactivation de l'authentification par root :_ <br>
+
+- Root est la cible la plus géante, un utilisateur capable de tout contrôler est une cible prioritaire pour une attaque.<br>
+
+<br>
+_2. Connexion SSH ! : _ <br>
+
+- Le SSH est obligatoire pour une  connexion à distance sécurisée entre moi et la VPS.
+
+
+<br>
+_3. Utiliser un FailBan :_ <br>
+
+- Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine). 
+- Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source. 
+
+- Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service. 
+
+<br>
+_4. Consulter régulièrement les logs _ <br>
+
+Les fichiers journaux d’un serveur  sont des fichiers qui contiennent l’ensemble des événements qui se sont produit au niveau d’un serveur. C’est un historique des requêtes qui ont été adressées au serveur.
+Ceux-ci me permettraient de vérifier : 
+
+- les essaies intrusions.
+- les attaques DDOS
+- les erreurs et me permettre de les débugger
+
+<br>
+
+_5. Mises à jour des VPS_
+
+- Les développeurs des distributions effectuent de nombreuses mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser votre VPS.
+
+
 
 
 
