@@ -59,7 +59,7 @@ _1. Désactivation de l'authentification par root :_ <br>
 
 <br>
 
-_2. Connexion SSH !_ <br>
+_2. Connexion SSH_ <br>
 
 - Le SSH est obligatoire pour une  connexion à distance sécurisée entre moi et la VPS.
 
