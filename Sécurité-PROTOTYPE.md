@@ -1,31 +1,23 @@
-# Sécurisation
+L'entreprise WoodyToys dispose de différents Services,les services tournes sur 3 VPS : 
 
-L'entreprise WoodyToys dispose de différents Services : 
-
-4 de ses services tourne dans la DMZ sous 3 VPS Différents .
-
-VPS Merwane : VOIP,DNS PUBLIC
-VPS Séverin : WEB PUBLIC
-VPS MICKAEL : MAIL,
-
-1 de ses services tourne sur un réseau interne.
+* VPS Merwane : VOIP,DNS PUBLIC
+* VPS Séverin : WEB PUBLIC
+* VPS MICKAEL : MAIL
 
 ## identification des risques : 
 
-Nos différents services tournes sur des VPS OVH en ligne.
-
-**Une attaque DDoS :**
+### Une attaque DDoS :
 
 Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. L'attaque peut prendre différentes formes : une saturation de la bande passante du serveur pour le rendre injoignable, un épuisement des ressources système de la machine, l'empêchant ainsi de répondre au trafic légitime.
 
 ![Une représentation de l'attaque DDoS](https://www.ovh.com/fr/files/IlluZombie.png)
 
-Solution : 
+**Solution : **
 
-1. Mise en place de  pare-feux pour des attaques d'application sophistiquée
-2. Pour notre part, nous avons une couverture [ANTI-DDoS](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer.
+_1. Mise en place de  pare-feux pour des attaques d'application sophistiquée_
+_2. Pour notre part, nous avons une couverture [ANTI-DDoS](https://www.ovh.com/fr/anti-ddos/gestion-attaque-ddos.xml) déjà préparer._
 
-**Une attaque (Brute Force) sur le mot de passe de notre VPS:**
+### Une attaque (Brute Force) sur le mot de passe :
 
 Les attaques par brute force consistent à trouver un mot de passe ou une clé en testant successivement toutes les combinaisons possibles.
 
@@ -33,24 +25,22 @@ L’attaque peut se faire par ordre alphabétique. Cependant, l’ordre du test 
 
 Plus le mot de passe est long et complexe, plus il est difficile de casser le mot de passe. Cependant, des optimisations heuristiques une méthode de calcul qui fournit rapidement une solution réalisable peuvent donner des résultats dans des délais beaucoup plus courts.
 
-Solution : 
+**Solution :** 
 
-Renforcer le mot de passe ou la clé :
+_1. La meilleur des solutions est de ne plus utiliser de mot de passe, mais l'authentification par clé_
+_2. Utilisation de mots de passe robustes_
+_3. Utiliser la plus grande gamme de symboles et de caractères possibles_
+_4. Éviter l’emploi de mots communs_
+_5. Limitation temporelle des connexions_
 
-* Utilisation de mots de passe robustes
-* Utiliser la plus grande gamme de symboles et de caractères possibles
-* Éviter l’emploi de mots communs
-* Générer un mot de passe de manière aléatoire
-* Limitation temporelle des connexions
+### Attaque sur un port non-utiliser :
 
-**Attaque sur un port non-utiliser :**
+Durant la configuration de nos VPS nous utilisons différents services et certains nécessites des ports spécifiques pour leurs utilisations, mais d'autre port ne sont pas nécessaires et devrons être fermée afin d'éviter des attaque sur ces port utiliser
 
-Sur nos VPS nous utilisons différents services, mais laissons des services non-utiliser ce qui laisse un port non-utiliser ouvert.
+**Solution : **
 
-Solution : 
-
-* Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)
-* N'utiliser que les ports nécessaires au services (exemple dans mon cas DNS et VOIP ce sont les ports 53 et 5060 qui sont ouvert)
+_1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_
+_2. N'utiliser que les ports nécessaires au services (exemple dans mon cas DNS et VOIP ce sont les ports 53 et 5060 qui sont ouvert)_
 
 **Usurpation d'identité du serveur**
 
@@ -58,11 +48,11 @@ Le spoofing consiste à déguiser une communication provenant d’une source inc
 Ce faire passer pour moi et accéder au information du serveur.
 C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notre confidentialité,intégrité et authentification.
 
-Solution : 
+**Solution : **
 
-* Connexion SSH au VPS (Obligatoire)
-* Désactiver l’authentification par mot de passe
-* Protéger votre clé privée par une passphrase. 
+_1. Connexion SSH au VPS (Obligatoire)_
+_2. Désactiver l’authentification par mot de passe_
+_3. Protéger votre clé privée par une passphrase. _
 
 ## LES CONTRES-MESURES GÉNÉRALE :
 
