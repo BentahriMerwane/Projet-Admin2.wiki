@@ -17,13 +17,9 @@
 </tr>
 </thead>
 <tbody>
+
 <tr>
-<td>HANGAR (Atelier)</td>
-<td>FIXE</td>
-<td>505</td>
-</tr>
-<tr>
-<td>HANGAR</td>
+<td>HANGAR ouvrier</td>
 <td>FIXE</td>
 <td>500</td>
 </tr>
