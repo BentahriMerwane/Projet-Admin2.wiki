@@ -58,7 +58,8 @@ _1. Désactivation de l'authentification par root :_ <br>
 - Root est la cible la plus géante, un utilisateur capable de tout contrôler est une cible prioritaire pour une attaque.<br>
 
 <br>
-_2. Connexion SSH ! : _ <br>
+
+_2. Connexion SSH !_ <br>
 
 - Le SSH est obligatoire pour une  connexion à distance sécurisée entre moi et la VPS.
 
@@ -72,7 +73,7 @@ _3. Utiliser un FailBan :_ <br>
 - Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service. 
 
 <br>
-_4. Consulter régulièrement les logs _ <br>
+_4. Consulter régulièrement les logs_ <br>
 
 Les fichiers journaux d’un serveur  sont des fichiers qui contiennent l’ensemble des événements qui se sont produit au niveau d’un serveur. C’est un historique des requêtes qui ont été adressées au serveur.
 Ceux-ci me permettraient de vérifier : 
