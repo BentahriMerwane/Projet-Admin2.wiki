@@ -53,22 +53,22 @@ _3. Protéger votre clé privée par une passphrase._
 
 ## LES CONTRES-MESURES GÉNÉRALE :
 
-1. Désactivation de l'authentification par root :<br>
+### 1. Désactivation de l'authentification par root :<br>
 
 - Root est la cible la plus géante, un utilisateur capable de tout contrôler est une cible prioritaire pour une attaque.<br>
 
-2. Connexion SSH <br>
+### 2. Connexion SSH <br>
 
 - Le SSH est obligatoire pour une  connexion à distance sécurisée entre moi et la VPS.
 
-3. Utiliser un FailBan<br>
+### 3. Utiliser un FailBan<br>
 
 - Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine). 
 - Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source. 
 
 - Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service. 
 
-4. Consulter régulièrement les logs<br>
+### 4. Consulter régulièrement les logs<br>
 
 Les fichiers journaux d’un serveur  sont des fichiers qui contiennent l’ensemble des événements qui se sont produit au niveau d’un serveur. C’est un historique des requêtes qui ont été adressées au serveur.
 Ceux-ci me permettraient de vérifier : 
@@ -77,7 +77,7 @@ Ceux-ci me permettraient de vérifier :
 - les attaques DDOS
 - les erreurs et me permettre de les débugger
 
-5. Mises à jour des VPS
+### 5. Mises à jour des VPS
 
 - Les développeurs des distributions effectuent de nombreuses mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser votre VPS.
 
