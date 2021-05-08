@@ -39,7 +39,7 @@ Durant la configuration de nos VPS nous utilisons différents services et certai
 
 **Solution :**
 
-_1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_
+_1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_ <br>
 _2. N'utiliser que les ports nécessaires au services (exemple dans mon cas DNS et VOIP ce sont les ports 53 et 5060 qui sont ouvert)_
 
 **Usurpation d'identité du serveur**
@@ -52,7 +52,7 @@ C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notr
 
 _1. Connexion SSH au VPS (Obligatoire)_ <br>
 _2. Désactiver l’authentification par mot de passe_ <br>
-_3. Protéger votre clé privée par une passphrase. _
+_3. Protéger votre clé privée par une passphrase._
 
 ## LES CONTRES-MESURES GÉNÉRALE :
 
