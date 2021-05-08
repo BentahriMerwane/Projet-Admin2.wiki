@@ -65,7 +65,7 @@ _2. Connexion SSH !_ <br>
 
 
 <br>
-_3. Utiliser un FailBan :_ <br>
+_3. Utiliser un FailBan_ <br>
 
 - Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine). 
 - Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source. 
