@@ -89,7 +89,7 @@ Ce fichier contient différentes fonctionnalités dans notre cas nous l'utilison
 
 
 
-## Organisation des fonctionnalités :
+
 
 
 
