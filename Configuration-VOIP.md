@@ -13,7 +13,7 @@ Ce fichier contiendra les options générales de votre configuration comme la la
 
 Ce fichier contient la Configuration des utilisateurs,crée via un template ou non.
 
-3. [extensions.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/extensions.conf
+3. [extensions.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/extensions.conf)
 
 Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
 
