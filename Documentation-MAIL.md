@@ -6,19 +6,13 @@ Les configurations du serveur Mail se trouve dans le répertoire /etc/postfix
 
 * main.cf : Le fichier de configuration main.cf de Postfix renseigne un petit sous-ensemble des paramètres qui contrôlent les opérations du système de messagerie Postfix. Les paramètres non explicitement renseignés sont initialisés avec leur valeur par défaut.
 
-* aliases : Il sert à la création des aliases, par exemple jean.dudognon sera l'alias du compte système jddgn.
-
-* master.cf : définit les démons à lancer, leur nombre et les “ transports ”
-
-
 ## Maintenance des services
  
-
 ### Modification du service
 
 Lors d'une modification dans les fichiers de configurations du service vous devez redémarrer le service pour qu'il puisse prendre les changements
 
-⚠️ À la fin de chaque modification d'un fichier de configuration , vous devez redemarrez le service pour qu'il puisse prendre les changements en compte : **/etc/init.d/postfix reload**
+⚠️ À la fin de chaque modification d'un fichier de configuration , vous devez redémarrez le service pour qu'il puisse prendre les changements en compte : **/etc/init.d/postfix reload**
 
 **Procédure de modification de configuration**
 
@@ -53,6 +47,6 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 Procédure de test  : 
 - A la fin de la création du service vous pouvez vous s’il est lancer avec la commande : **postfix status**
-- Si vous trouve cotre configuration fonctionnelle vous devez utiliser la commande :  mail -s “Local Outbound SMTP Test” chris@chrisbinnie.tld < /dev/null qui permet d' envoyer un e-mail de test
+- Si vous trouve cotre configuration fonctionnelle vous devez utiliser la commande :  mail -s “Local Outbound SMTP Test” chris@chrisbinnie.tld < /dev/null qui permet d'envoyer un e-mail de test
 
 ### Erreur fréquente : 
