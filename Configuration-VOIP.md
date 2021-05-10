@@ -3,8 +3,34 @@
 ## Installation pour notre serveur VOIP :
 ## Fichier de configuration :
 
+La configuration de notre serveur VOIP est divisé en 6 fichiers:
 
-## DIAPLAN
+1. [sip.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/sip.conf):
+
+Ce fichier contiendra les options générales de votre configuration comme la langue,les informations réseaux (adresse, port, ..),les options pour gérer le NAT.
+
+2. [users.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/users.conf):
+
+Ce fichier contient la Configuration des utilisateurs,crée via un template ou non.
+
+3. [extensions.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/extensions.conf
+
+Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
+
+4. [voicemail.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/voicemail.conf)
+
+Ce fichier contient les Configurations des messageries des utilisateurs.
+
+5. [https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/rtp.conf](rtp.conf)
+
+Ce fichier contrôle les ports RTP (Real-time Transport Protocol) qu'Asterisk utilise pour générer et recevoir le trafic RTP.
+ 
+6. [features.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/features.conf)
+
+Ce fichier contient différentes fonctionnalités dans notre cas nous l'utilisons pour le transfert appels
+
+
+## DIALPLAN
 
 ### Plan adressage
 
@@ -36,11 +62,11 @@
 <tr>
 <td>COMPTABLE 2</td>
 <td>FIXE</td>
-<td>300</td>
+<td>302</td>
 <tr>
 <td>COMPTABLE 1</td>
 <td>FIXE</td>
-<td>300</td>
+<td>301</td>
 </tr>
 
 <tr>
@@ -55,10 +81,7 @@
 <td>100</td>
 </tr>
 
-<td>BOITE-VOCAL</td>
-<td>--</td>
-<td>numéro sip</td>
-</tr>
+
 
 </tbody>
 
