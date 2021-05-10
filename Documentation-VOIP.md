@@ -9,17 +9,14 @@ Ils ont organisé de la manière suivante :
 
 - sip.conf : Configuration globale d'Asterisk, les options telle la langue de du serveur,les fichiers audios (répondeur,boite à message ...),les informations réseaux (adresse, port, ..) ... .
 - users.conf : Configuration des utilisateurs,ce fichier sert à la définition des utilisateurs.
-  Je divise ce fichier en trois sections<br>
-    [general] : Dans cette section, on retrouve les options qui s’appliquent à tous les utilisateurs.<br>
-    [template] : créer un template pour  faciliter la maintenance et l’ajout de nouveau utilisateurs, car on y retrouve les options communes.<br>
-    [user] : Dans cette dernière section, je rattache chaque utilisateur à un template et lui ajoute ces caractéristiques propres <br>
-
+ 
 - extensions.conf : Configuration du Dialplan,Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
 
 - voicemail.conf : Ce fichier est la configuration des messageries
 
-- rtp.conf : Ce fichier dicte à Asterisk quel range de ports « rtp » il doit utiliser pour les communication audio.
+- rtp.conf : Ce fichier dicte à Asterisk quel range de ports « rtp » il doit utiliser pour les communications audio.
 
+- features.conf : ce fichier contient des fonctionnalités spécifiques pour le parking d'appel.
     
 ## Maintenance
 Procédure pour mettre à jour le(s) logiciel(s) serveur
@@ -38,7 +35,7 @@ Soit l'ajouter en y insérant tous les paramètres :
 
 `[6001]		;numéro SIP`<br>
 `type=friend	;type d'objet SIP`<br>
-`host=dynamic	;se connecter au compte à partir de n'importe quelle appareil`<br>
+`host=dynamic	;se connecter au compte à partir de n'importe quel appareil`<br>
 `dtmfmode=rfc2833;type de rfc utilisée`<br>
 `disallow=all	;Désactivation de tous les codecs`<br>
 `allow=ulaw	;Activation du codec µlaw`<br>
@@ -48,7 +45,7 @@ Soit l'ajouter en y insérant tous les paramètres :
 `context = IT; contexte utiliser pour le Dialplan`
 
 Ou la création d'utilisateur via template.
-Vous devez créer un template avec tous les paramètres que vous voulez donner au utilisateurs.
+Vous devez créer un template avec tous les paramètres que vous voulez donner aux utilisateurs.
 
 `#creation de template pour une création plus facile user`
 `[template](!)`<br>
@@ -116,7 +113,7 @@ Pour résoudre ce problème, j'ai dû mettre sur la même étape du dockerfile ,
 ![](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/proxy.JPG)
 
 
-Le problème venait des port rtp, lors de sa configuration dans le rtp.conf j'avais une marge de 50 ports entre les début et la fin.<br>
+Le problème venait des ports rtp, lors de sa configuration dans le rtp.conf j'avais une marge de 50 ports entre le début et la fin.<br>
 Mais docker n'accepte pas des rangs de 50 ports directement, mais des plages de 10.<br>
 Pour ce faire j'ai écrit la commande :<br> **docker run -ti -p 135.125.101.215:5060:5060/udp -p 135.125.101.215:5060:5                                                                                                                                                             060/tcp -p 19990-20000   --name VOIP --network reseau-DMZ --ip 172.16.1.8 voip**
 
