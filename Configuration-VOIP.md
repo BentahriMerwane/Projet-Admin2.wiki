@@ -21,7 +21,7 @@ Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’act
 
 Ce fichier contient les Configurations des messageries des utilisateurs.
 
-5. [https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/rtp.conf](rtp.conf)
+5. [rtp.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/rtp.conf
 
 Ce fichier contrôle les ports RTP (Real-time Transport Protocol) qu'Asterisk utilise pour générer et recevoir le trafic RTP.
  
