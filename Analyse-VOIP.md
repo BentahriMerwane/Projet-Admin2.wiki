@@ -94,6 +94,7 @@ Comme solution nous avons choisis Asterisk :
 
 https://github.com/BentahriMerwane/Projet-Admin2/wiki/Configuration-VOIP#plan-adressage
 
+## Etapes de configuration 
 Pour le serveur VOIP : 
 
 - [X] Ajout du serveur VOIP dans le réseau externe
