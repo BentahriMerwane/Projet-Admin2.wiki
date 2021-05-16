@@ -72,13 +72,13 @@ Ce fichier contient différentes fonctionnalités dans notre cas nous l'utilison
 <tr>
 <td>Directeur</td>
 <td>FIXE</td>
-<td>105</td>
+<td>110</td>
 </tr>
 <tr>
 <tr>
 <td>Secrétaire</td>
 <td>PC-SOFTFONE</td>
-<td>100</td>
+<td>120</td>
 </tr>
 
 
