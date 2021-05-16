@@ -99,7 +99,8 @@ vous avez 5 fichiers de configurations
 `rtp.conf : Configuration accès interne.`<br>
 `users.conf : Configuration des utilisateurs`<br>
 `extensions.conf : Configuration du Dialplan`<br>
-`voicemail.conf : Configuration des messageries`
+`voicemail.conf : Configuration des messageries`<br>
+`features.conf : Configuration des transferts`
 
 * Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** . Ou redémarrer le conteneur **docker restart VOIP** . 
 
