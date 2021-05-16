@@ -80,6 +80,11 @@ Ce fichier contient différentes fonctionnalités dans notre cas nous l'utilison
 <td>PC-SOFTFONE</td>
 <td>120</td>
 </tr>
+<tr>
+<td>Boîte-Vocale</td>
+<td>-</td>
+<td>centaine  + 99</td>
+</tr>
 
 
 
