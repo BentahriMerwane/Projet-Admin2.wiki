@@ -7,16 +7,34 @@ Les fichiers de configuration du service VOIP se trouvent dans le répertoire /e
 
 Ils ont organisé de la manière suivante :
 
-- sip.conf : Configuration globale d'Asterisk, les options telle la langue de du serveur,les fichiers audios (répondeur,boite à message ...),les informations réseaux (adresse, port, ..) ... .
-- users.conf : Configuration des utilisateurs,ce fichier sert à la définition des utilisateurs.
+
+La configuration de notre serveur VOIP est divisé en 6 fichiers:
+
+- [sip.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/sip.conf):
+
+Ce fichier contiendra les options générales de votre configuration comme la langue,les informations réseaux (adresse, port, ..),les options pour gérer le NAT.
+
+- [users.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/users.conf):
+
+Ce fichier contient la Configuration des utilisateurs,crée via un template ou non.
+
+- [extensions.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/extensions.conf)
+
+Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
+
+- [voicemail.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/voicemail.conf)
+
+Ce fichier contient les Configurations des messageries des utilisateurs.
+
+- [rtp.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/rtp.conf)
+
+Ce fichier contrôle les ports RTP (Real-time Transport Protocol) qu'Asterisk utilise pour générer et recevoir le trafic RTP.
  
-- extensions.conf : Configuration du Dialplan,Ce fichier que l’on appelle aussi le dialplan (plan d’appel) décrit l’action ou la suite d’actions qui se passent lorsque l’on essaie de joindre un numéro (une extension).
+- [features.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/features.conf)
 
-- voicemail.conf : Ce fichier est la configuration des messageries
+Ce fichier contient différentes fonctionnalités dans notre cas nous l'utilisons pour le transfert appels
 
-- rtp.conf : Ce fichier dicte à Asterisk quel range de ports « rtp » il doit utiliser pour les communications audio.
 
-- features.conf : ce fichier contient des fonctionnalités spécifiques pour le parking d'appel.
     
 ## Maintenance
 Procédure pour mettre à jour le(s) logiciel(s) serveur
