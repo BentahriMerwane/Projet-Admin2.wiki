@@ -1,14 +1,10 @@
 # Documentation VOIP
-EN PHASE DE TESTS
 
 ## Organisation des configurations
 
 Les fichiers de configuration du service VOIP se trouvent dans le répertoire /etc/asterisk .
 
-Ils ont organisé de la manière suivante :
-
-
-La configuration de notre serveur VOIP est divisé en 6 fichiers:
+La configuration de notre serveur VOIP est divisé en 6 fichiers :
 
 - [sip.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/VOIP/sip.conf):
 
