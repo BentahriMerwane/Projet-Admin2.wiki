@@ -21,10 +21,6 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 `* main.cf : Le fichier de configuration main.cf de Postfix renseigne un petit sous-ensemble des paramètres qui contrôlent les opérations du système de messagerie Postfix. Les paramètres non explicitement renseignés sont initialisés avec leur valeur par défaut.`<br>
 
-`* aliases : Il sert à la création des aliases, par exemple jean.dudognon sera l'alias du compte système jddgn.`<br>
-
-`* master.cf : définit les démons à lancer, leur nombre et les “ transports ”`
-
 * Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : systemctl restart postfix.
 
 ## Mise à jour du ou des services
