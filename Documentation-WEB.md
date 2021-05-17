@@ -3,39 +3,23 @@
 
 ## Organisation des configurations 
 
-Les configurations du serveur se trouvent dans le répertoire ```/usr/local/apache2/conf ```
-Dont voici la liste des fichiers :
-* apache2.conf(ce fichier contient )
+La configuration du serveur se trouve dans le fichier ```/usr/local/apache2/conf/httpd.conf ```
 
 
-## Modification du service
+## Modification du service / ajout de sites
 
-Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre site web ou votre nouveau mail dans les sections correspondant.
+Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter les paramètres voulu.
 
-* Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
-* Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/zones/```.
+Pour ajouter un site il suffit, dans le même fichier qu'avant ajouter une section <VirtualHost> à la fin du fichier. Puis ajouter le site dans le répertoire ```/usr/local/apache2/htdocs``` de préférence mettre le site dans un fichier.
+
 
 ## Mise à jour du ou des services
-
-### Maj de Bind.
-* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
-* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  .(compare les versions et télécharge si nouvelle)
-* Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` .
-* Puis redemarrer le services : `service named start` .
 
 ## Troubleshooting
 
 ### Tests de ma configuration : 
 
-Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
-On utilise la commande ```dig```
 
-![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
-
-Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger mon serveur afin d'obtenir une réponse qui ici est bien renvoyé.
-
-
-Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
 
 
 Source : https://wiki.debian.org/fr/Bind9
