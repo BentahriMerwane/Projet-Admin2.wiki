@@ -98,7 +98,7 @@ vous avez 5 fichiers de configurations
 `voicemail.conf : Configuration des messageries`<br>
 `features.conf : Configuration des transferts`
 
-* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** . Ou redémarrer le conteneur **docker restart VOIP** . 
+* Lors de chaque modification le serveur dois la prendre en compte pour ce faire un redémarrage du service docker est nécessaire : **systemctl restart asterisk** . Ou si utilisation docker redémarrer le conteneur **docker restart VOIP** . 
 
 ## Troubleshooting
 Procédures et collecte d'information
