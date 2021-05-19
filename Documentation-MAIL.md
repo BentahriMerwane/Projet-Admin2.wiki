@@ -39,15 +39,15 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 Pour vérifier que le nouvel utilisateur est bien la , vous devez disposer du paquet mailx.
 
- * aptitude install mailx
+ * **aptitude install mailx**
 
 On envoie le mail :
 
-* echo "Le contenu du mail" | mail -s "ceci est le sujet" utilisateur @ domaine
+* **echo "Le contenu du mail" | mail -s "ceci est le sujet" utilisateur @ domaine**
 
 Le mail sera automatiquement déposé dans le répertoire Maildir situé dans le home de user. S'il n'existe pas, le répertoire Maildir sera automatiquement créé.
 
-* ls /home/user
+* **ls /home/user**
 Maildir
 
 **Procédure en cas de suppression utilisateur**
