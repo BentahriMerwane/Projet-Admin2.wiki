@@ -74,7 +74,43 @@ Commande :
 
 Procédure de test  : 
 - A la fin de la création du service vous pouvez vous s’il est lancer avec la commande : **postfix status**
-- Si vous trouve cotre configuration fonctionnelle vous devez utiliser la commande :  mail -s “Local Outbound SMTP Test” chris@chrisbinnie.tld < /dev/null qui permet d'envoyer un e-mail de test
+- Si vous trouve cotre configuration fonctionnelle vous devez utiliser la commande :  mail -s “Local Outbound SMTP Test” user@domaine < /dev/null qui permet d'envoyer un e-mail de test
 
 ### Erreur fréquente : 
+
+1. postfix/sendmail[30775] : fatal : ... : Message file too big
+
+Cette erreur apparait lorsque le message reçu est trop gros par rapport à la limite de taille fixée dans la configuration ou par défaut. Cette erreur est visible dans les logs de postfix (/var/log/mail.log).
+
+Solution : 
+
+* Ouvrir le fichier de configuration pour l’éditer :
+
+    **sudo nano /etc/postfix/main.cf**
+
+* Et modifier la directive ou le cas échéant l’ajouter :
+
+    **message_size_limit = 10240000**
+
+
+* Il est ensuite nécessaire de redémarrer le serveur de mail :
+
+    **sudo /etc/init.d/postfix restart**
+
+2. je n'arrive pas à envoyer d'e-mail depuis un client mail
+
+May 23 19:58:16 www postfix/smtpd[30983]: NOQUEUE: reject: RCPT from unknown[78.250.209.10]: 454 4.7.1 <web-u80e@mail-tester.com>: Relay access denied; from=<frenchtechnews@frenchtech-news.xxx> to=<web-u80e@mail-tester.com> proto=ESMTP helo=<SRVSTATION94>
+
+Solution : Vous devez ajouter le réseau de ta machine ( ou son ip ) dans mynetwork, pour le moment seul ton serveur est autorisé à envoyer des mails dans main.cf
+
+3.  Relay Access Denied 
+
+Cette erreur peut intervenir quand le Fournisseur d’Accès Internet bloque le port 25 utilisé pour les emails « sortants » (serveur SMTP).
+
+Solution : 
+Dans ce cas essayez de changer vos paramètres de serveur sortant et d’utiliser le port 587 ou le port 465 avec SSL activé.
+
+
+
+
 
