@@ -57,11 +57,11 @@ Solution :
 
 Il est toujours préférable de donner le moins d’informations possibles sur son système à de potentiels attaquants. Or, par défaut, Apache renvoie des entêtes HTTP contenant le nom et la version du serveur web ainsi que le nom du système d’exploitation : autant d’informations qui peuvent intéresser une personne mal intentionnée 
 
-Pour éviter cela nous avons configuré des directives pour la protection d'informations dans le fichier /etc/apache2/conf-available/security.conf.
+Pour éviter cela nous avons configuré des directives pour la protection d'informations dans le fichier** /etc/apache2/conf-available/security.conf**.
 Voici les lignes permettant de cacher le nom et la version du serveur web dans les requêtes HTTP.
 
-**ServerTokens Prod**
-**ServerSignature Off**
+* **ServerTokens Prod**
+* **ServerSignature Off**
 
 
 
