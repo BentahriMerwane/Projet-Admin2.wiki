@@ -51,6 +51,9 @@ Solution :
 - Chaque site auras un certificat SSL/TLS pour l'établissement d'une liaison cryptée.
 
 
+# Mise en place de la sécurité sur le VPS
+
+
 
 
 
