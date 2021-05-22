@@ -52,14 +52,16 @@ Solution :
 
 ## Configuration serveur WEB
 
-Il est toujours préférable de donner le moins d’informations possibles sur son système à de potentiels attaquants. Or, par défaut, Apache renvoie des entêtes HTTP contenant le nom et la version du serveur web ainsi que le nom du système d’exploitation : autant d’informations qui peuvent intéresser une personne mal intentionnée 
 
-* Supprimer la bannière de version du serveur ** /etc/apache2/conf-available/security.conf**.
+* Supprimer la bannière de version du serveur **/etc/apache2/conf-available/security.conf** .
+
+
+Il est toujours préférable de donner le moins d’informations possibles sur son système à de potentiels attaquants. Or, par défaut, Apache renvoie des entêtes HTTP contenant le nom et la version du serveur web ainsi que le nom du système d’exploitation : autant d’informations qui peuvent intéresser une personne mal intentionnée 
 
 Voici les lignes permettant de cacher le nom et la version du serveur web dans les requêtes HTTP.
 
-1.  **ServerTokens Prod ->  les informations sur la version et le système d'exploitation sont caché **
-2. **ServerSignature Off -> supprimera les informations de version de la page générée par Apache.**
+1.ServerTokens Prod ->  les informations sur la version et le système d'exploitation sont caché .
+2.ServerSignature Off -> supprimera les informations de version de la page générée par Apache .
 
 * Éviter les Attaques de type "Déni de service" (Denial of Service - DoS)
 
@@ -74,11 +76,3 @@ Dans **/etc/apache2/apache.conf** ajouter les lignes suivantes :
 4. KeepAliveTimeout 5 -> le nombre de secondes à attendre une autre demande du même client utilisant la même connexion. La valeur par défaut est de «5» secondes.
 
 ## HTTPS
-
-
-
-
-
-
-
-
