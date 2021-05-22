@@ -60,8 +60,8 @@ Il est toujours préférable de donner le moins d’informations possibles sur s
 
 Voici les lignes permettant de cacher le nom et la version du serveur web dans les requêtes HTTP.
 
-```1. ServerTokens Prod ->  les informations sur la version et le système d'exploitation sont caché .```
-```2. ServerSignature Off -> supprimera les informations de version de la page générée par Apache .```
+1. ServerTokens Prod ->  les informations sur la version et le système d'exploitation sont caché .
+2. ServerSignature Off -> supprimera les informations de version de la page générée par Apache .
 
 * Éviter les Attaques de type "Déni de service" (Denial of Service - DoS)
 
@@ -70,9 +70,9 @@ De façon à limiter la portée des attaques de type Denial of Service, il est c
 Dans **/etc/apache2/apache.conf** ajouter les lignes suivantes : 
 
 
-````1. MaxClients 150 -> limiter le nombre de connexions simultanées à 150````
-````2. KeepAlive On ->  Apache autorisera les connexions persistantes. Cela signifie que plus d'une connexion sera autorisée par demande.````
-````3. MaxKeepAliveRequests 100 -> nombre de connexions persistantes````
-````4. KeepAliveTimeout 5 -> le nombre de secondes à attendre une autre demande du même client utilisant la même connexion. La valeur par défaut est de «5» secondes.````
+1. MaxClients 150 -> limiter le nombre de connexions simultanées à 150 .
+2. KeepAlive On ->  Apache autorisera les connexions persistantes. Cela signifie que plus d'une connexion sera autorisée par demande .
+3. MaxKeepAliveRequests 100 -> nombre de connexions persistantes .
+4. KeepAliveTimeout 5 -> le nombre de secondes à attendre une autre demande du même client utilisant la même connexion. La valeur par défaut est de «5» secondes .
 
 ## HTTPS
