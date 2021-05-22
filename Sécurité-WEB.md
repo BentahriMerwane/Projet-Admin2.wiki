@@ -8,10 +8,7 @@ L'entreprise WoodyToys dispose de plusieurs sites web :
 Deux  sites seront dans la DMZ et donc accessibles via internet et un sur le réseau interne de l'entreprise. Une base de données devras donc être accessible à partir du réseau interne vers le site de vente externe B2B.
 
 ## identification des risques
-
-
-
-### * **Une attaque DDoS** : 
+### * Une attaque DDoS : 
 
 Une attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web attaquée dans le but d'entraver la capacité du site Internet à gérer les requêtes et bloquer son fonctionnement. Cela serais catastrophique pour notre site de vente B2B qui bloquerais l'activité de ventes en ligne de l'entreprise.
 
@@ -21,9 +18,9 @@ Solution :
 
 2. Déployer des pare-feux pour des attaques d'application sophistiquées
 
-Nous avons mis en place en pare-feu entre l'interne et la zone DMZ dans laquelle se trouve nos serveurs Web, Ce pare-feu auras une option spécifiquement pour protéger les applications Web. Un pare-feu applicatif Web (WAF) . Un WAF permettras de filtrer, surveiller et bloquer tout trafics HTTP/S  malveillant circulant vers l’application Web, et empêche toute donnée non autorisée de quitter l’application.
+Nous avons mis en place en pare-feu entre l'interne et la zone DMZ dans laquelle se trouve nos serveurs Web, Ce pare-feu auras une option spécifiquement pour protéger les applications Web. Un pare-feu applicatif Web (WAF) . Un WAF permettras de filtrer, surveiller et bloquer tous trafics HTTP/S  malveillant circulant vers l’application Web, et empêche toute donnée non autorisée de quitter l’application.
 
-### * **Vol et modification d'informations** ;
+### * Vol et modification d'informations ;
 
 Nous avons une base de données qui sauvegarde les articles à vendre , une personne pourrait venir et modifier les prix des articles.
 
@@ -36,7 +33,7 @@ Solution :
 > 5. Identifier et classer les données sensibles
 > 6.  Comprendre la diversité des menaces ciblant les données
 
-### * **La communication entre le client et serveur** ;
+### * La communication entre le client et serveur ;
 
 La consultation de pages sur nos sites web est un moment ou les informations échangée peuvent être espionnées (confidentialité) ou modifiées (intégrité).
 
@@ -57,12 +54,26 @@ Solution :
 
 Il est toujours préférable de donner le moins d’informations possibles sur son système à de potentiels attaquants. Or, par défaut, Apache renvoie des entêtes HTTP contenant le nom et la version du serveur web ainsi que le nom du système d’exploitation : autant d’informations qui peuvent intéresser une personne mal intentionnée 
 
-Pour éviter cela nous avons configuré des directives pour la protection d'informations dans le fichier** /etc/apache2/conf-available/security.conf**.
+* Supprimer la bannière de version du serveur ** /etc/apache2/conf-available/security.conf**.
+
 Voici les lignes permettant de cacher le nom et la version du serveur web dans les requêtes HTTP.
 
-* **ServerTokens Prod**
-* **ServerSignature Off**
+1.  **ServerTokens Prod ->  les informations sur la version et le système d'exploitation sont caché **
+2. **ServerSignature Off -> supprimera les informations de version de la page générée par Apache.**
 
+* Éviter les Attaques de type "Déni de service" (Denial of Service - DoS)
+
+De façon à limiter la portée des attaques de type Denial of Service, il est conseillé de limiter le nombre de connexions simultanées MaxClients et en particulier le nombre de connexions persistantes MaxKeepAliveRequests. Celles-ci sont apparues avec la norme HTTP 1.1. Elles permettent d'effectuer des requêtes successives lors de la même connexion, ce qui augmente les performances du serveur. L'utilisation d'un timeout empêche les connexions sans fin.
+
+Dans **/etc/apache2/apache.conf** ajouter les lignes suivantes : 
+
+
+1. MaxClients 150 -> limiter le nombre de connexions simultanées à 150
+2. KeepAlive On ->  Apache autorisera les connexions persistantes. Cela signifie que plus d'une connexion sera autorisée par demande.
+3. MaxKeepAliveRequests 100 -> nombre de connexions persistantes
+4. KeepAliveTimeout 5 -> le nombre de secondes à attendre une autre demande du même client utilisant la même connexion. La valeur par défaut est de «5» secondes.
+
+## HTTPS
 
 
 
