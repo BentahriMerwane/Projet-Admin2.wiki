@@ -80,4 +80,8 @@ De façon à avoir une communication sécuriser entre le client et notre serveur
 
 Et notre serveurs WEB écouteras sur le port 443 au lieu du 80 pour répondre au requêtes .
 
+* Configuration de certbot
+
+
+
 
