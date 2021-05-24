@@ -96,8 +96,21 @@ Et notre serveur WEB écouteras sur le port 443 au lieu du 80 pour répondre aux
 
 5. Confirmation d’installation du certificat.
 
-6. Vérifier si le site web www ou b2b est munis d'un cadenas qui signifie que le HTTPS est mis en place.
+6. Vérifier si le site web www ou b2b est munis d'un cadenas qui signifie que le HTTPS est mis en place. Ou 
+Si vous souhaitez tester la bonne sécurisation de votre installation, des sites telle que [Qualys](https://www.ssllabs.com/ssltest/index.html) qui va vérifier point par point votre sécurisation ssl.
+
+## Injection SQL
+
+La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité. 
+
+* Pour éviter que des injections SQL ne s'effectue via notre formulaire avec du PHP  :  
+
+1. Désinfecter les entrées de l'utilisateur, la fonction **mysql_real_escape_string()** permet de supprimer  tous les caractères spéciaux d'une chaîne afin qu'ils perdent leur signification lorsqu'ils sont utilisés par la base de données.
 
 
+2. Utilisez des déclarations préparées, L'idée est qu'au lieu d'envoyer la requête brute à la base de données, nous indiquons d'abord à la base de données la structure de la requête que nous enverrons.
+ C'est ce que nous entendons par «préparer» une déclaration. Une fois qu'une déclaration est préparée, nous transmettons les informations en tant qu'entrées paramétrées afin que la base de données puisse «combler les lacunes» en branchant les entrées dans la structure de requête que nous avons envoyée auparavant. 
+
+La fonction **bind_param()** Associe une variable PHP à un paramètre d'une requête SQL .
 
 
