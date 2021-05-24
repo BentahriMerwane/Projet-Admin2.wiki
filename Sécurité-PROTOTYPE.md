@@ -228,6 +228,11 @@ DNS :
 > logpath = /var/log/nsd.log
 
 
+### Vérifier le bon fonctionnement de votre configuration Fail2Ban
+
+* **sudo fail2ban-client status sshd** : permet de voir qui est en prise , combien de tentatives ...
+* **tail -f /var/log/fail2ban.log** : les logs de fail2ban pour voir les actions effectuées
+
 
 
 
