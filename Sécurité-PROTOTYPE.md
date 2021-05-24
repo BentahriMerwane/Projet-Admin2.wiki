@@ -126,8 +126,11 @@ _Le VPS de Merwane doit autoriser les trafics entrants pour le DNS et VOIP:_
 
 > VOIP :  
 
+> PORT SIP
 > - **sudo ufw allow 5060/tcp**
 > - **sudo ufw allow 5060/udp**
+
+> PORT IAX
 > - **sudo ufw allow 4569/tcp**
 > - **sudo ufw allow 4569/udp**
 
@@ -138,6 +141,26 @@ _Le VPS de Séverin doit autoriser les trafics entrants pour le WEB:_
 apache Full ouvre à la fois le port 80 (trafic Web normal, non chiffré) et le port 443 (trafic chiffré TLS / SSL)
 
 _Le VPS de Mickaël doit autoriser les trafics entrants pour MAIL:_
+
+> MAIL:
+
+> SMTP(S)
+
+> sudo ufw allow 25
+> sudo ufw allow 587
+
+> POP3(S)
+
+> sudo ufw allow 143
+> sudo ufw allow 993
+
+> IMAP(S)
+
+> sudo ufw allow 110
+> sudo ufw allow 995
+
+
+
 
 
 
