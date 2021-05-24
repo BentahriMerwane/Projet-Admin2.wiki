@@ -145,19 +145,16 @@ _Le VPS de Mickaël doit autoriser les trafics entrants pour MAIL:_
 > MAIL:
 
 > SMTP(S)
-
-> sudo ufw allow 25
-> sudo ufw allow 587
+> - **sudo ufw allow 25**
+> - **sudo ufw allow 587**
 
 > POP3(S)
-
-> sudo ufw allow 143
-> sudo ufw allow 993
+> - **sudo ufw allow 143**
+> - **sudo ufw allow 993**
 
 > IMAP(S)
-
-> sudo ufw allow 110
-> sudo ufw allow 995
+> - **sudo ufw allow 110**
+> - **sudo ufw allow 995**
 
 
 
