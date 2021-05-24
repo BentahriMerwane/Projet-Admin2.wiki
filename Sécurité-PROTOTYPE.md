@@ -88,9 +88,7 @@ Ceux-ci me permettraient de vérifier :
 
 UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
 
-
-
-L'outil UFW n'est pas activé par défaut, il vous faut donc avoir les droits administrateur en ligne de commande.
+L'outil UFW n'est pas activé par défaut, il vous faut donc avoir les droits administrateur en ligne de commande. Ou de l'installer  **sudo apt-get install ufw**
 
 1. Vérifier le statut actuel :
 
@@ -105,6 +103,37 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 3. Désactiver UFW : (c’est-à-dire ne plus appliquer les règles définies)
 
 > sudo ufw disable
+
+4. Afficher l'état actuel des règles
+
+> sudo ufw status verbose
+
+5. Activer la journalisation 
+
+>  sudo ufw logging on
+
+## Configuration du Pare-Feu
+
+L'entreprise WoodyToys dispose de différents Services,les services tournes sur 3 VPS : 
+
+* VPS Merwane : VOIP,DNS PUBLIC
+* VPS Séverin : WEB PUBLIC
+* VPS MICKAEL : MAIL
+
+* Le VPS de Merwane doit autoriser les trafics entrants pour le DNS et VOIP:
+
+> DNS : **sudo ufw allow 53 (Ouverture du port 53 en TCP et UDP)**
+
+> VOIP :  
+
+> - **sudo ufw allow 5060/tcp**
+> - **sudo ufw allow 5060/udp**
+> - **sudo ufw allow 4569/tcp**
+> - **sudo ufw allow 4569/udp**
+
+
+
+
 
 
 
