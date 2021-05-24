@@ -171,13 +171,64 @@ fail2ban est une application qui analyse les logs de divers services (SSH, Apach
 
 Les fichiers de configuration de fail2ban se trouve dans **/etc/fail2ban**, 2 fichiers me seront utiles : 
 
-> * fail2ban.conf ->  fichier de configuration de fail2ban
-> * jail.conf -> ce fichier contient tous les services à monitorer
+> * fail2ban.conf : C’est le fichier de configuration principal avec les options par défaut pour le service fail2ban.<br>
+
+> * jail.conf : Dans ce fichier, vous trouverez les choses que vous voulez surveiller (fail2ban appelle cela “jails »). Vous définissez ici la configuration principale pour un futur test, comme le port de service et le fichier log concerné<br>
+
+> * Dossier jail.d : Vous allez créer ici un nouveau fichier pour chaque fichier log à surveiller, avec des options spécifiques comme la liste blanche des IP et la durée du bannissement. <br>
+>   
+> * Dossier filter.d : Enfin, dans ce dossier, vous pouvez créer ou modifier un filtre pour chaque service à surveiller. Un filtre est la définition de ce que vous recherchez dans le fichier journal correspondant
 
 
-* Configuration du fichier fail2ban.conf
+_Sur nos VPS nous travaillerons principalement sur les fichiers fail2ban.conf et jail.conf._
 
-* Configuration du fichier jail.conf
+_Configuration du fichier fail2ban.conf_
+
+Le fichier fail2ban.conf n'a pas été modifié,ces directives nous conviennent parfaitement.
+
+_Configuration du fichier jail.conf_
+
+Ce fichier est beaucoup plus intéressant, il contient tous les services à monitorer
+
+1. Vérifiez l'adresse d'envoi des mails d'avertissement : 
+
+> [DEFAULT]
+> destemail = he201794@students.ephec.be
+
+2. Pour activer la surveillance d'un service, il suffit de placer la variable « enabled » à « true »
+Par défaut la protection du service SSH est activée, pas les autres : Si votre SSH n'écoute pas sur le port 22, pensez à le changer… (port = N° de port) 
+
+> [ssh]
+> enabled = true
+> port    = ssh
+> filter  = sshd
+> logpath  = /var/log/auth.log
+> maxretry = 6
+
+Dans mon cas j'utilise le VOIP et DNS : 
+
+VOIP : 
+
+> [asterisk]
+
+> port     = 5060,5061
+> action   = %(banaction)s[name=%(__name__)s-tcp, port="%(port)s", protocol="tcp", chain="%(chain)s", actname=%(banaction)s-tcp]
+>            %(banaction)s[name=%(__name__)s-udp, port="%(port)s", protocol="udp", chain="%(chain)s", actname=%(banaction)s-udp]
+>            %(mta)s-whois[name=%(__name__)s, dest="%(destemail)s"]
+> logpath  = /var/log/asterisk/messages
+> maxretry = 10
+
+DNS : 
+
+> [nsd]
+
+> port     = 53
+> action   = %(banaction)s[name=%(__name__)s-tcp, port="%(port)s", protocol="tcp", chain="%(chain)s", actname=%(banaction)s-tcp]
+>            %(banaction)s[name=%(__name__)s-udp, port="%(port)s", protocol="udp", chain="%(chain)s", actname=%(banaction)s-udp]
+> logpath = /var/log/nsd.log
+
+
+
 
 
 
