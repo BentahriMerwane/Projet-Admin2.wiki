@@ -84,6 +84,29 @@ Ceux-ci me permettraient de vérifier :
 
 # Mise en place de la sécurité sur le VPS
 
+### UFW 
+
+UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
+
+
+
+L'outil UFW n'est pas activé par défaut, il vous faut donc avoir les droits administrateur en ligne de commande.
+
+1. Vérifier le statut actuel :
+
+> sudo ufw status
+
+2. État : actif ou inactif
+
+Activer UFW : ( c’est-à-dire appliquer les règles définies)
+
+> sudo ufw enable
+
+3. Désactiver UFW : (c’est-à-dire ne plus appliquer les règles définies)
+
+> sudo ufw disable
+
+
 
 
 
