@@ -161,7 +161,23 @@ _Le VPS de Mickaël doit autoriser les trafics entrants pour MAIL:_
 
 fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
 
-> Installer fail2ban **sudo apt-get install fail2ban**
+1. Installation de Fail2Ban : 
+> **sudo apt-get install fail2ban**
+
+2.  Contrôler si l'installation, c'est bien déroulé :
+> systemctl status fail2ban
+
+### Configuration de Fail2Ban 
+
+Les fichiers de configuration de fail2ban se trouve dans **/etc/fail2ban**, 2 fichiers me seront utiles : 
+
+> * fail2ban.conf ->  fichier de configuration de fail2ban
+> * jail.conf -> ce fichier contient tous les services à monitorer
+
+
+* Configuration du fichier fail2ban.conf
+
+* Configuration du fichier jail.conf
 
 
 
