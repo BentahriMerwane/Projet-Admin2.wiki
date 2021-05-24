@@ -76,11 +76,17 @@ Dans **/etc/apache2/apache.conf** ajouter les lignes suivantes :
 
 ## HTTPS
 
-De façon à avoir une communication sécuriser entre le client et notre serveur , nous devons obligatoirement avoir une communications dite HTTPS,HTTPS (Hypertext Transfer Protocol Secure ou protocole de transfert hypertexte sécurisé) est un protocole de communication Internet qui protège l'intégrité ainsi que la confidentialité des données lors du transfert d'informations. Pour cela nous devons avoir un certificats de sécurité par des autorités supérieurs , nous utiliserons Let’s Encrypt  qui est une autorité de certification libre, automatisée et ouverte qui fournit des certificats gratuits X.509 pour le protocole cryptographique SSL/TLS au moyen d’un processus automatisé (via l’outil certbot).
+De façon à avoir une communication sécuriser entre le client et notre serveur , nous devons obligatoirement avoir une communication dite HTTPS,HTTPS (Hypertext Transfer Protocol Secure ou protocole de transfert hypertexte sécurisé) est un protocole de communication Internet qui protège l'intégrité ainsi que la confidentialité des données lors du transfert d'informations. Pour cela nous devons avoir un certificat de sécurité par des autorités supérieures , nous utiliserons Let’s Encrypt  qui est une autorité de certification libre, automatisée et ouverte qui fournit des certificats gratuits X.509 pour le protocole cryptographique SSL/TLS au moyen d’un processus automatisé (via l’outil certbot).
 
-Et notre serveurs WEB écouteras sur le port 443 au lieu du 80 pour répondre au requêtes .
+Et notre serveur WEB écouteras sur le port 443 au lieu du 80 pour répondre aux requêtes .
 
 * Configuration de certbot
+
+Installation de certbot sur apache : **apt install certbot python-certbot-apache** .
+***
+ 
+
+Demander un certificat à Let’s Encryt.
 
 
 
