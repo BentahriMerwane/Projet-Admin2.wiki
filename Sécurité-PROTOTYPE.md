@@ -84,7 +84,7 @@ Ceux-ci me permettraient de vérifier :
 
 # Mise en place de la sécurité sur le VPS
 
-### UFW 
+## UFW 
 
 UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
 
@@ -112,7 +112,7 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 
 >  sudo ufw logging on
 
-## Configuration du Pare-Feu
+### Configuration du Pare-Feu
 
 L'entreprise WoodyToys dispose de différents Services,les services tournes sur 3 VPS : 
 
@@ -157,8 +157,11 @@ _Le VPS de Mickaël doit autoriser les trafics entrants pour MAIL:_
 > - **sudo ufw allow 995**
 
 
+## fail2ban
 
+fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
 
+> Installer fail2ban **sudo apt-get install fail2ban**
 
 
 
