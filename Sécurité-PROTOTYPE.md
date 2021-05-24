@@ -32,7 +32,7 @@ _5. Limitation temporelle des connexions_
 
 ### Attaque sur un port non-utiliser :
 
-Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisations de ports spécifiques pour leurs utilisations.
+Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
 Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
 
 **Solution :**
@@ -75,11 +75,14 @@ Ceux-ci me permettraient de vérifier :
 
 - les essaies intrusions.
 - les attaques DDOS
-- les erreurs et me permettre de les débugger
+- les erreurs et me permettre de les déboguer
 
 ### 5. Mises à jour des VPS
 
 - Les développeurs des distributions effectuent de nombreuses mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser votre VPS.
+
+
+# Mise en place de la sécurité sur le VPS
 
 
 
