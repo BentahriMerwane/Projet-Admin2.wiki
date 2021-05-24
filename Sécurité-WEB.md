@@ -82,7 +82,7 @@ Et notre serveur WEB écouteras sur le port 443 au lieu du 80 pour répondre aux
 
 * Configuration de certbot
 
-`Installation de certbot sur apache : **apt install certbot python-certbot-apache** .`
+> Installation de certbot sur apache : **apt install certbot python-certbot-apache** .
 
  
 
