@@ -120,7 +120,7 @@ L'entreprise WoodyToys dispose de différents Services,les services tournes sur 
 * VPS Séverin : WEB PUBLIC
 * VPS MICKAEL : MAIL
 
-* Le VPS de Merwane doit autoriser les trafics entrants pour le DNS et VOIP:
+_Le VPS de Merwane doit autoriser les trafics entrants pour le DNS et VOIP:_
 
 > DNS : **sudo ufw allow 53 (Ouverture du port 53 en TCP et UDP)**
 
@@ -131,6 +131,13 @@ L'entreprise WoodyToys dispose de différents Services,les services tournes sur 
 > - **sudo ufw allow 4569/tcp**
 > - **sudo ufw allow 4569/udp**
 
+_Le VPS de Séverin doit autoriser les trafics entrants pour le WEB:_
+
+> WEB : **sudo ufw allow 'Apache Full'**
+
+apache Full ouvre à la fois le port 80 (trafic Web normal, non chiffré) et le port 443 (trafic chiffré TLS / SSL)
+
+_Le VPS de Mickaël doit autoriser les trafics entrants pour MAIL:_
 
 
 
