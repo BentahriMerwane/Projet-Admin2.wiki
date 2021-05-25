@@ -92,8 +92,8 @@ _Exemple demander un certificat pour le site www.l1-3.ephec-ti.be._
 
 _Explication de la commande : _
 
-> Obtenir un certificat en incluant certonly et --webroot
-> --webroot-path ou -w avec le répertoire de premier niveau («racine Web») contenant les fichiers servis par votre serveur Web. 
+> Obtenir un certificat en incluant certonly et --webroot <br>
+> --webroot-path ou -w avec le répertoire de premier niveau («racine Web») contenant les fichiers servis par votre serveur Web. <br>
 > -d est le domaine
 
 1. La première question que vous posera le Bot, c'est votre mail. Cette information est nécessaire notamment si ce certificat arrivait à expiration.
