@@ -1,10 +1,17 @@
 # Documentation MAIL
 
-### Organisation  des configurations
+## Organisation  des configurations
 
-Les configurations du serveur Mail se trouve dans le répertoire /etc/postfix
+### SMTP(S)
+
+Les configurations du serveur Mail SMTP(S) se trouve dans le répertoire **/etc/postfix** : 
 
 * [main.cf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/Mail/Postfix/main.cf) : Le fichier de configuration principale de Postfix , il renseigne un petit sous-ensemble des paramètres qui contrôlent les opérations du système de messagerie Postfix. Les paramètres non explicitement renseignés sont initialisés avec leur valeur par défaut.
+
+### POP3(s)/IMAP4(S)
+
+Les configurations du serveur MAIL POP3(s)/IMAP4(S) se trouve dans le répertoire  **/etc/dovecot**
+
 
 ## Maintenance des services
  
