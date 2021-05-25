@@ -39,13 +39,13 @@ dovecot : **apt-get update dovecot-imapd dovecot-pop3d** .(compare les versions 
 
 ### Modification du service
 
-## Postfix
+`Postfix`
 
 Lors d'une modification dans les fichiers de configurations du service vous devez redémarrer le service pour qu'il puisse prendre les changements
 
 ⚠️ À la fin de chaque modification d'un fichier de configuration , vous devez redémarrer le service pour qu'il puisse prendre les changements en compte : **/etc/init.d/postfix reload**
 
-## Dovecot
+`Dovecot`
 
 Lors d'une modification dans les fichiers de configurations du service vous devez redémarrer le service pour qu'il puisse prendre les changements
 
@@ -53,7 +53,7 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 **Procédure de modification de configuration**
 
-## Postfix
+`Postfix`
 
 * Aller à l'endroit ou se trouve nos fichiers de configurations postfix: cd /etc/postfix vous avez 1 fichier de configuration
 
@@ -61,15 +61,14 @@ Lors d'une modification dans les fichiers de configurations du service vous deve
 
 * Lors de chaque modification le serveur dois la prendre en compte  : **systemctl restart postfix ou /etc/init.d/postfix reload .**
 
-## Dovecot
+`Dovecot`
 
 * Aller à l'endroit ou se trouve nos fichiers de configurations dovecot: cd /etc/dovecot/conf.d et éditer vos fichiers de configurations.
 
 * Lors de chaque modification le serveur dois la prendre en compte  : **systemctl restart dovecot ou /etc/init.d/dovecot reload .**
 
 
-
-## Postfix
+`Postfix`
 
 **Procédure en cas d'ajout d'un nouvel utilisateur**
 
@@ -97,7 +96,7 @@ Maildir
 
 Pour vérifier que l'utilisateur est bien supprimé allez voir  dans le fichier /home si l'utilisateur n'y est plus.
 
-##Dovecot 
+`Dovecot` 
 
 **Procédure en cas d'ajout d'un nouvel utilisateur**
 
@@ -110,9 +109,15 @@ le fichier auth.conf dans conf.d pour ajouter le mécanisme d'authentification �
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
+`Postfix`
+
 `Logs : Fichier /var/log/postfix.log, mais vous pouvez les contrôler avec le fichier master.cf`
 
-`Logs de conteneur docker : lorsque mon conteneur MAIL à un problème (erreur de création ou ne veut pas démarrer),je tape la commande docker logs MAIL.`
+`Dovecot`
+
+`Logs : Fichier /var/log/dovecot.log`
+
+
 
 Commande :
 * Pour voir "en direct" les logs (tail -f) tail -f /var/log/nom_fichier_log
