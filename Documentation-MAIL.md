@@ -12,11 +12,15 @@ Les configurations du serveur Mail SMTP(S) se trouve dans le répertoire **/etc/
 
 Les configurations du serveur MAIL POP3(s)/IMAP4(S) se trouve dans le répertoire  **/etc/dovecot**
 
+* dovecot.conf : le fichier de configuration principale de dovecot que dovecot va lire , il inclut de nombreux fichiers séparés dans /etc/dovecot/conf.d/*.conf.
+
+* conf.d : le cond.d est un répertoire qui contient Les fichiers de configuration de Dovecot . Tous les fichiers qu'il contient seront chargés par Dovecot. C'est la ligne magique suivante dans le fichier dovecot.conf qui permet cela : **!include conf.d/*.conf** , des fichiers telle auth.conf pour l'authentification et mail.conf pour la localisation des mail nous seront utile.
 
 ## Maintenance des services
  
 Procédure pour mettre à jour le(s) logiciel(s) serveur
 ## Mise à jour du ou des services
+
 ### Maj de Postfix
 
 * Pour mettre a jour Postfix,vous devez arrêter le service Postfix: **service postfix stop**
@@ -25,19 +29,47 @@ postfix : **apt-get update postfix** .(compare les versions et télécharge si n
 * Pour activer les mises à jour, il faut utiliser : **apt-get  upgrade** .
 * Puis redémarrer le service : **service postfix start** .
 
+### Maj de Dovecot 
+
+* Pour mettre a jour Dovecot ,vous devez arrêter le service dovecot: **service dovecot stop**
+* Ensuite, vous devez vérifier s’il existe une nouvelle version de 
+dovecot : **apt-get update dovecot-imapd dovecot-pop3d** .(compare les versions et télécharge si nouvelle)
+* Pour activer les mises à jour, il faut utiliser : **apt-get  upgrade** .
+* Puis redémarrer le service : **service dovecot start** .
+
 ### Modification du service
+
+## Postfix
 
 Lors d'une modification dans les fichiers de configurations du service vous devez redémarrer le service pour qu'il puisse prendre les changements
 
 ⚠️ À la fin de chaque modification d'un fichier de configuration , vous devez redémarrer le service pour qu'il puisse prendre les changements en compte : **/etc/init.d/postfix reload**
 
+## Dovecot
+
+Lors d'une modification dans les fichiers de configurations du service vous devez redémarrer le service pour qu'il puisse prendre les changements
+
+⚠️ À la fin de chaque modification d'un fichier de configuration , vous devez redémarrer le service pour qu'il puisse prendre les changements en compte : **/etc/init.d/dovecot reload**
+
 **Procédure de modification de configuration**
+
+## Postfix
 
 * Aller à l'endroit ou se trouve nos fichiers de configurations postfix: cd /etc/postfix vous avez 1 fichier de configuration
 
 ``` main.cf : Le fichier de configuration main.cf de Postfix renseigne un petit sous-ensemble des paramètres qui contrôlent les opérations du système de messagerie Postfix. Les paramètres non explicitement renseignés sont initialisés avec leur valeur par défaut.```
 
 * Lors de chaque modification le serveur dois la prendre en compte  : **systemctl restart postfix ou /etc/init.d/postfix reload .**
+
+## Dovecot
+
+* Aller à l'endroit ou se trouve nos fichiers de configurations dovecot: cd /etc/dovecot/conf.d et éditer vos fichiers de configurations.
+
+* Lors de chaque modification le serveur dois la prendre en compte  : **systemctl restart dovecot ou /etc/init.d/dovecot reload .**
+
+
+
+## Postfix
 
 **Procédure en cas d'ajout d'un nouvel utilisateur**
 
@@ -65,6 +97,14 @@ Maildir
 
 Pour vérifier que l'utilisateur est bien supprimé allez voir  dans le fichier /home si l'utilisateur n'y est plus.
 
+##Dovecot 
+
+**Procédure en cas d'ajout d'un nouvel utilisateur**
+
+Lorsque l'utilisateur est ajouté sur le serveur postfix (smtp), vous devez simplement modifier 
+le fichier auth.conf dans conf.d pour ajouter le mécanisme d'authentification « LOGIN ».
+
+* La ligne  auth_mechanisms = plain login.
 
 ## Troubleshooting
 
