@@ -84,7 +84,10 @@ Et notre serveur WEB écouteras sur le port 443 au lieu du 80 pour répondre aux
 
 > Installation de certbot sur apache : **apt install certbot python-certbot-apache** .
 
-* Demander un certificat à Let’s Encryt.
+* Demander un certificat à Let’s Encryt. : 
+Exemple demander un certificat pour le site www.l1-3.ephec-ti.be.
+
+> **certbot certonly --webroot -w /usr/local/apache2/htdocs/ -d www.l1-3.ephec-ti.be -d l1-3.ephec-ti.be**
 
 1. La première question que vous posera le Bot, c'est votre mail. Cette information est nécessaire notamment si ce certificat arrivait à expiration.
 
