@@ -14,7 +14,7 @@ Les configurations du serveur MAIL POP3(s)/IMAP4(S) se trouve dans le répertoir
 
 * dovecot.conf : le fichier de configuration principale de dovecot que dovecot va lire , il inclut de nombreux fichiers séparés dans /etc/dovecot/conf.d/*.conf.
 
-* conf.d : le cond.d est un répertoire qui contient Les fichiers de configuration de Dovecot . Tous les fichiers qu'il contient seront chargés par Dovecot. C'est la ligne magique suivante dans le fichier dovecot.conf qui permet cela : **!include conf.d/*.conf** , des fichiers telle auth.conf pour l'authentification et mail.conf pour la localisation des mail nous seront utile.
+* conf.d : le conf.d est un répertoire qui contient Les fichiers de configuration de Dovecot . Tous les fichiers qu'il contient seront chargés par Dovecot. C'est la ligne magique suivante dans le fichier dovecot.conf qui permet cela : **!include conf.d/*.conf** , des fichiers telle auth.conf pour l'authentification et mail.conf pour la localisation des mail nous seront utile.
 
 ## Maintenance des services
  
