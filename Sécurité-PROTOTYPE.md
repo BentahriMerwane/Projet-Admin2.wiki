@@ -120,6 +120,8 @@ L'entreprise WoodyToys dispose de différents Services,les services tournes sur 
 * VPS Séverin : WEB PUBLIC
 * VPS MICKAEL : MAIL
 
+> Pour les 3 VPS une autorisation du port ssh : **sudo ufw allow ssh ou sudo ufw allow 22**
+
 _Le VPS de Merwane doit autoriser les trafics entrants pour le DNS et VOIP:_
 
 > DNS : **sudo ufw allow 53 (Ouverture du port 53 en TCP et UDP)**
