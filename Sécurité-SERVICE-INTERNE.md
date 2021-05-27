@@ -108,7 +108,7 @@ Pour masquer la version de bind rajouter l'option ``` version "inconnu";``` dans
 Lorsque l'on possède un serveur DNS unique, il est également important de n'autoriser aucun transfert de zone de façon à ce qu'aucun autre serveur inconnu puisse lire nos fichiers de zones. On modifie également le fichier named.conf.options :  ```allow-transfer {none; };
 
 Pour empecher le cache poisoning et protéger les données du DNS. On met en place deux options dans le fichiers ```named.conf``` : 
-     * ``` dnssec-enable yes; ```
-     * ``` dnssec-validation auto; ```
+    `    dnssec-enable yes; `
+    ` dnssec-validation auto; `
 
 * Site web ERP
