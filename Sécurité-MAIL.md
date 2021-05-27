@@ -9,15 +9,9 @@ une boite mail.
 tromper les clients et non clients en les dirigeants vers un formulaire dans
 le but de leurs soutirer des informations.
 
+ * Vol de mots de passes : Les personnes se connectant à une borne WiFi publique, ne sont pas protégé par une clé d’accès. Leurs données ne sont donc pas cryptées et celles-ci circulent en clair, y compris les mots de passe de comptes e-mail. Une personne disposant d’un logiciel de « reniflage » de trafic réseau peut donc récupèrer ces informations très facilement.
 
-Les abus de scripts automatisés
-peuvent atteindre n’importe quel service qui est connecté à internet.
-Le service mail est donc exposé à des risques, si la configuration est mal
-faite, il y a des risques qu’un envoi de mail n’est pas envoyé à une seule
-personne, mais à tout le monde, c’est ce qu’on appelle plus communément
-un relais ouvert. Le système se retrouvera sur plusieurs listes noires : si
-c’est le cas, il y a peu de chance que des mails importants arrivent à leur
-destination, cela posera problème pour les clients.
+* SMTP non chiffré : Le protocole responsable de la transmission ou de l'envoi de courrier électronique est SMTP. Les serveurs et les clients SMTP communiquent normalement en clair sur Internet. Dans de nombreux cas, cette communication passe par un ou plusieurs routeurs qui ne sont pas contrôlés ou auxquels aucune des parties ne fait confiance. Un tel routeur non fiable peut permettre à un tiers de surveiller ou de modifier les communications entre le serveur et le client.
 
 ## Contre-mesures
 
