@@ -3,47 +3,50 @@
 
 ## Organisation des configurations 
 
-La configuration du serveur se trouve dans le fichier ```/usr/local/apache2/conf/httpd.conf ```
+Le fichier de configuration est `/usr/local/apache2/conf/httpd.conf`
+Les fichier des sites se trouvent dans `/usr/local/apache2/htdocs/`
 
 
-## Modification du service / ajout de sites
+## Modification du service
 
-Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter les paramètres voulu.
-
-Pour ajouter un site il suffit, dans le même fichier qu'avant ajouter une section <VirtualHost> à la fin du fichier. Puis ajouter le site dans le répertoire ```/usr/local/apache2/htdocs``` de préférence mettre le site dans un fichier.
+Une fois dans le fichier, il suffit d'aller supprimer/ajouter/modifier le VirtualHost de votre site en bas du fichier. Et ajouter/modifier/supprimer des fichier de votre site dans le répertoire de votre site.
 
 
-## Mise à jour du ou des services
+## Mise à jour d'Apache
+
+Pour voir l'état d'apache : ```sudo systemctl status apache2``` <br>
+Pour mettre à jour Apache : ```sudo apt-get update && sudo apt-get upgrade && sudo apt install apache2```
 
 ## Troubleshooting
 
-### Tests de ma configuration : 
+### Tests de la configuration
 
+Pour tester la syntax des fichiers de configurations : `# httpd -t`
 
-
-
-Source : https://wiki.debian.org/fr/Bind9
-
-
+Pour lancer/relancer/stopper le server : `httpd -k [start/restart/stop]`
 
 
 
 ### LOGS
 
-* Pour avoir un aperçu des erreurs commises aller consulter le fichier ```var/log/syslog```.
-* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
+* Pour tout types d'erreurs : ```/usr/local/apache2/error/error.log```.
+* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs [conteneur]``` .
+
+Commande : 
+* Pour voir "en direct" les logs (tail -f) ```tail -f /usr/local/apache2/error/error.log```
+
 
 ## Erreurs fréquentes 
 ### Première erreur
-* Mon fichier de zone étais mal configuré : 
-Solution : ```named-checkconf -z```
+* Un fichier de configuration mal configurer.
+* Solution : ```httpd -t```
 
 ### Deuxième erreur
-* Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , je recevais des error dans le status (refused , serverfail) : 
-
-* Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
-
-* Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de nom «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+* La page PHP n'affiche aucun contenu.
+* Solution : Le PHP contient une erreur, aller voir error.log pour plus d'informations.
 
 ### Troisième erreur
 
+* Erreur lors de la création d'un container docker, il se crée mais ne peut être allumer.
+
+* Solution : Utiliser la commande `docker run -ti -p [container-port]:[host-machine-port] --name [container-name] [image-name]` permet de créer un container tout en voyant les potentiels erreurs s'afficher sur le terminal.
