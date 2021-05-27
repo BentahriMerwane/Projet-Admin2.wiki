@@ -52,6 +52,63 @@
 
      * Stockage sécurisé des données sensibles (par exemple avec hachage des mots de passe) afin de limiter l’impact en cas de fuite de données.
 
+* Pour contrer le Cross-site scripting : 
+
+     * Pour protéger vos applications Web d’attaques XSS, il vous faut considérer que tous les éléments Internet ne sont pas sécurisés. Il faut les 
+       vérifier avant que le serveur Web ne puisse les recevoir. La méthode la plus sûre est de l’insérer sur une liste blanche (comme dans le module de 
+       navigateur NoScript). Le fait de scanner les ressources arrivant sur votre site Internet et d’autoriser l’accès seulement aux contenus fiables 
+       constitue un excellent moyen de protection contre le type de faille de sécurité cross-site scripting.
+
+     * En plus de ces données entrantes, il faut penser à sécuriser les données sortantes. Il est pour cela nécessaire de remplacer les caractères 
+       spéciaux HTML qui posent problème par leurs référents. Ainsi, ces éléments sont interprétés comme normaux et les scripts malveillants ne peuvent 
+       démarrer.  La plupart des langages de programmation et de script tels que Perl, JavaScript ou PFP disposent de fonctions déjà prédéfinies pour 
+       substituer ou masquer ces caractères que vous utilisez sans le savoir. Vous pouvez également vous défendre contre ces attaques XSS aussi en 
+       utilisant des pare-feu.
+
+* Pour contrer le CyberSquattage : 
+     * Les recherches d'antériorité se font au minimum pour les marques enregistrées sur votre zone géographique. Pensez également à regarder ce qui se 
+       fait à l’international afin de ne pas être lésé lors d’un projet de développement à l’international. Dans le domaine du dépôt des marques, c’est 
+       au premier arrivé qui sera le premier servi ! Pensez surtout à procéder à vos recherches tant sur le nom, son orthographe, mais aussi aux visuels 
+       qui sont attachés à votre identité.
+
+     * La réservation de nom de domaine et la protection de votre marque par son dépôt auprès de l’administration compétente sont des procédures 
+       courantes. Cependant, dans la rédaction des contrats qui vous lient à des partenaires sur l’usage de votre marque, ou encore pour vous assurer que 
+       vous avez évalué tous les périmètres à risques pour votre image, le conseil d’un avocat spécialisé est indispensable.
+* HTTPS : 
+
+    L'HyperText Transfer Protocol Secure (HTTPS, littéralement « protocole de transfert hypertextuel sécurisé ») est la combinaison du HTTP avec une 
+    couche de chiffrement comme SSL ou TLS.
+    HTTPS permet au visiteur de vérifier l'identité du site web auquel il accède, grâce à un certificat d'authentification émis par une autorité tierce, 
+    réputée fiable (et faisant généralement partie de la liste blanche des navigateurs internet). Il garantit théoriquement la confidentialité et 
+    l'intégrité des données envoyées par l'utilisateur (notamment des informations entrées dans les formulaires) et reçues du serveur. Il peut permettre 
+    de valider l'identité du visiteur, si celui-ci utilise également un certificat d'authentification client.
 
 ## Configurations des contre-mesures
 
+* DNS interne
+
+Pour éviter des grands risques, nous avons décidé de séparer la répartition des serveurs en deux zones. Une zone INTERNE contenant tous les 
+services qui ne doivent être accessible que depuis "l'intérieur" et cela nous permet de paramétrer des restrictions/autorisations des requêtes. 
+Ceci nous évitera d'avoir des requêtes de n'importe quel client venant de n'importe quel réseau.
+
+La sécurisation de ce service passera aussi par l'utilisation de DNSSec, qui est une signature électronique qui authentifie la source des réponses.
+
+Pour sécuriser notre DNS INTERNE, il est nécessaire d'utiliser la dernière version de BIND.
+
+De plus et comme indiqué dans les Contre-mesures possibles, il est nécessaire de mettre en place DNSSec nous permettant ainsi de pouvoir gérer la 
+protection des données et des enregistrements DNS. Il sera donc indispensable d'activer ```dnssec-validation``` qui permet de signer les paquets 
+afin d'éviter l'usurpation d'identité.
+
+Nous avons mis en place l'autorisation des requêtes venant d'une liste de réseaux/sous-réseaux afin de n'accepter que les requêtes propres à la 
+zone interne. Nous avons modifié le fichier named.conf.options en ajoutant:
+      ``` allow-querry { }; ```
+
+Pour masquer la version de bind rajouter l'option ``` version "inconnu";``` dans le fichiers ```named.conf.option ```
+
+Lorsque l'on possède un serveur DNS unique, il est également important de n'autoriser aucun transfert de zone de façon à ce qu'aucun autre serveur inconnu puisse lire nos fichiers de zones. On modifie également le fichier named.conf.options :  ```allow-transfer {none; };
+
+Pour empecher le cache poisoning et protéger les données du DNS. On met en place deux options dans le fichiers ```named.conf``` : 
+     * ``` dnssec-enable yes; ```
+     * ``` dnssec-validation auto; ```
+
+* Site web ERP
