@@ -3,80 +3,50 @@
 
 ## Organisation des configurations 
 
-Les configurations du DNS se trouvent dans le répertoire ```/etc/bind/ ```
-Dont voici la liste des fichiers :
-* named.conf.options (ce fichier contient l'ensemble des options de configuration du serveur DNS.)
-* named.conf (le fichier de configuration principal du serveur DNS, contient le pathname des autres fichiers.)
-* named.conf.local (fichier de zone)
-* db.tl1-3.ephec-ti.be. ( fichier contenant les machines site web et services autoriser sur le DNS)
+Le fichier de configuration est `/usr/local/apache2/conf/httpd.conf`
+Les fichier des sites se trouvent dans `/usr/local/apache2/htdocs/`
 
 
 ## Modification du service
 
-Une fois dans le fichier, il suffit d'aller supprimer, modifier ou ajouter votre site web ou votre nouveau mail dans les sections correspondant.
+Une fois dans le fichier, il suffit d'aller supprimer/ajouter/modifier le VirtualHost de votre site en bas du fichier. Et ajouter/modifier/supprimer des fichier de votre site dans le répertoire de votre site.
 
-* Pour modifier la zone ou en rajouter, il suffit de se rendre dans le fichier : ```named.conf.local``` qui se trouvent dans ```/etc/bind/```.
-* Pour rajouter, supprimer ou modifier un ressource record cela se passe dans ce fichier : ```db.tl1-3.ephec-ti.be.``` qui se trouvent dans ```/etc/bind/zones/```.
 
-![Image du fichier de zone ](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/fichierdezone.PNG)
+## Mise à jour d'Apache
 
-## Mise à jour du ou des services
-
-### Maj de Bind.
-* Pour mettre a jour bind, vous devez arrêter le service bind : `service named stop` .
-* Ensuite, vous devez vérifier si il exister une nouvelle version de bind : `apt-get update bind9`  .(compare les versions et télécharge si nouvelle)
-* Pour activer la mises à jour, il faut utiliser : `apt-get upgrade` .
-* Puis redemarrer le services : `service named start` .
+Pour voir l'état d'apache : ```sudo systemctl status apache2``` <br>
+Pour mettre à jour Apache : ```sudo apt-get update && sudo apt-get upgrade && sudo apt install apache2```
 
 ## Troubleshooting
 
-### Tests de ma configuration : 
+### Tests de la configuration
 
-Pour interroger directement le serveur DNS de son choix et obtenir de nombreuses informations, en plus de la résolution de noms et la résolution inverse.
-On utilise la commande ```dig```
+Pour tester la syntax des fichiers de configurations : `# httpd -t`
 
-![Image de la commande dig](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/image-test/Capture%20du%202021-03-20%2016-50-37.png)
-
-Comme vous pouvez constater sur l'image ci-dessus la commande dig @localhost www.tl1-3.ephec-ti.be. permet d'interroger le serveur afin d'obtenir une réponse qui ici est bien renvoyé.
-
-
-Si vous voulez toute les explications sur la configuration c'est [ICI](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/dns/installation-configuration-DNS.pdf) .
-
-
-Source : https://wiki.debian.org/fr/Bind9
-
-
+Pour lancer/relancer/stopper le server : `httpd -k [start/restart/stop]`
 
 
 
 ### LOGS
 
-* Pour avoir un aperçu de tous les messages, hormis les connexions des utilisateurs. Aller consulter le fichier ```var/log/syslog```.
-* Pour avoir un aperçu des échecs de connexion. Aller consulter le fichier ```var/log/faillog```
-* Pour avoir un aperçu des informations de connexion récente de tous les utilisateurs. Aller consulter le fichier ```var/log/lastlog```. Vous devez 
-  utiliser la commande ```lastlog``` pour afficher le contenu de ce fichier.
-* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs conteneur``` .
+* Pour tout types d'erreurs : ```/usr/local/apache2/error/error.log```.
+* Pour avoir un aperçu des erreurs lors de la création d'un conteneur : ```docker logs [conteneur]``` .
 
 Commande : 
-* Pour voir "en direct" les logs (tail -f) ```tail -f /var/log/nom_fichier_log```
-* Rechercher un paquet en particulier ```grep -R "nom_du_paquet" /var/log/*```
-* Avoir les 20 dernières lignes d'un fichier log ```tail -n 20 /var/log/messages |less```
+* Pour voir "en direct" les logs (tail -f) ```tail -f /usr/local/apache2/error/error.log```
 
 
 ## Erreurs fréquentes 
 ### Première erreur
-* Le fichier de zone étais mal configuré : 
-Solution : ```named-checkconf -z```
+* Un fichier de configuration mal configurer.
+* Solution : ```httpd -t```
 
 ### Deuxième erreur
-* Lors de la commande ```dig``` qui sert à tester le bon fonctionnement du service , nous recevions des error dans le status (refused , serverfail) : 
-
-* Solution : REFUSED** -> j'avais mis les mauvaises adresse IP dans le allow-query et le listen-on.
-
-* Solution : SERVERFAIL** -> j'avais oublié le  $ ORIGIN dans le fichier de zone qui définit un nom de base à partir duquel des substitutions de nom «non qualifiés» (ceux sans point de terminaison) sont effectuées lors du traitement du fichier de zone.
+* La page PHP n'affiche aucun contenu.
+* Solution : Le PHP contient une erreur, aller voir error.log pour plus d'informations.
 
 ### Troisième erreur
 
-* Lors de la création du conteneur docker, nous désirions mapper le port 53 pour bind. Malheureusement le port était déjà utiliser par un autre processus.
+* Erreur lors de la création d'un container docker, il se crée mais ne peut être allumer.
 
-* Solution : On utilise la commande ```netstat -tnaulp | grep :53``` pour savoir quel processus bloque( En mode root). Ensuite on kill le processus en question.
+* Solution : Utiliser la commande `docker run -ti -p [container-port]:[host-machine-port] --name [container-name] [image-name]` permet de créer un container tout en voyant les potentiels erreurs s'afficher sur le terminal.
