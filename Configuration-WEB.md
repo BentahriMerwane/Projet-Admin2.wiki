@@ -1,32 +1,10 @@
-config /usr/local/apache2/conf/apache2.conf<br>
-<a href="https://hub.docker.com/_/httpd">Image docker apache</a><br>
-<a href="https://www3.ntu.edu.sg/home/ehchua/programming/howto/Apache_HowToConfigure.html">config apache</a><br>
-<a href="https://hub.docker.com/_/php/">Image docker PHP</a><br>
+# Configuration
+### Web
+* le fichier [httpd.conf](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/web/httpd.conf) contient la configuration d'apache et les virtualhost de chaque site.
+* le fichier [index.html](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/web/www/index.html) contient le html du site www.
+* le fichier [index.php](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/web/b2b/index.php) contient le html et le php du site b2b. 
+### DB
+La Base de données est configurée dans l'intranet de woodytoys pour plus de sécurité. [Configuration de la DB](https://github.com/BentahriMerwane/Projet-Admin2/wiki/Configuration-SERVICE-INTERNE)
+<br><br>
+Image docker utilisé comme base : <a href="https://hub.docker.com/_/httpd">Image docker apache</a>
 
-```# Listen: Allows you to bind Apache to specific IP addresses and/or ports.
-Listen 8000
-
-# ServerName gives the name and port that the server uses to identify itself.
-# If your host doesn't have a registered DNS name, enter its IP address here.
-ServerName localhost:8000
-
-# ServerRoot: The top of the directory tree under which the server's
-# configuration, error, and log files are kept.
-# Assume that Apache HTTP server is installed in "d:\myProject\apache2"
-ServerRoot "/usr/local/apache2/"
-
-# DocumentRoot: The directory out of which you will serve your documents.
-DocumentRoot "/usr/local/apache2/htdocs"
-    
-# Access Control for the document base directory
-<Directory "/usr/local/apache2/htdocs">
-    # Show directory listing, and allow symbolic links
-    Options Indexes FollowSymLinks
- 
-    # Cannot override with .htaccess files.
-    AllowOverride None
- 
-    # Controls who can get stuff from this server.
-    Order allow,deny
-    Allow from all
-</Directory>```
