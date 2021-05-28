@@ -26,23 +26,23 @@ Le ```dockerfile``` qui contient les commandes à lancer au démarage du contene
 
 ## Mises à jour
 
-Mise à jour des logiciels
-Apache 2 :
-Veuillez introduire ses lignes de code dans l'invité de commande 
-
-sudo add-apt-repository ppa:ondrej/apache2
+* Apache 2 :
+Introduisez ses lignes de code dans l'invité de commande 
 
 sudo apt update
 
-sudo apt install apache2
+sudo apt-get install apache2
 
-BIND9 :
+* BIND9 :
+
 apt update
 
 apt-get install --only-upgrade bind9
 
 Supprimer un utilisateur de la base de données :
 DROP USER 'name_user'@'adresse_ip_user'
+
+
 ## Troubleshooting
 
 ## Erreurs fréquentes  
