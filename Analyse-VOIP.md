@@ -109,7 +109,70 @@ Comme solution nous avons choisis Asterisk :
 # Éléments de configuration
 ## Plan d'adressage 
 
-https://github.com/BentahriMerwane/Projet-Admin2/wiki/Configuration-VOIP#plan-adressage
+Chaque département est séparé dans des groupes différents, cela nous permettra de gérer les différentes communications plus facilement.
+
+Nous limitererons les appels en fonction des besoins décrits dans le cahier des charges. Par exemple, n'importe qui voudra contacter la direction devra passer par le secrétariat.
+
+Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro 1.
+
+<table border="1">
+<thead>
+<tr>
+<th>Département</th>
+<th>Type de machine</th>
+<th>Numéro SIP</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>HANGAR ouvrier</td>
+<td>FIXE</td>
+<td>500</td>
+</tr>
+<tr>
+<td>COMMERCIAUX</td>
+<td>smartphone</td>
+<td>400</td>
+</tr>
+<tr>
+<td>Les Comptables</td>
+<td>FIXE</td>
+<td>300</td>
+<tr>
+<tr>
+<td>COMPTABLE 2</td>
+<td>FIXE</td>
+<td>302</td>
+<tr>
+<td>COMPTABLE 1</td>
+<td>FIXE</td>
+<td>301</td>
+</tr>
+
+<tr>
+<td>Directeur</td>
+<td>FIXE</td>
+<td>110</td>
+</tr>
+<tr>
+<tr>
+<td>Secrétaire</td>
+<td>PC-SOFTFONE</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Boîte-Vocale</td>
+<td>-</td>
+<td>centaine  + 99</td>
+</tr>
+
+
+
+</tbody>
+
+</table>
+
 
 ## Etapes de configuration 
 Pour le serveur VOIP : 
