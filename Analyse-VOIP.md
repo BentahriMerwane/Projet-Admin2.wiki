@@ -113,7 +113,7 @@ Chaque département est séparé dans des groupes différents, cela nous permett
 
 Nous limitererons les appels en fonction des besoins décrits dans le cahier des charges. Par exemple, n'importe qui voudra contacter la direction devra passer par le secrétariat.
 
-Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro 1.
+Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro Sip reprit dans le plan.
 
 <table border="1">
 <thead>
