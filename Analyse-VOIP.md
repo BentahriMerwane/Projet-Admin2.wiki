@@ -13,12 +13,29 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
       disposent de smartphones avec lesquels ils peuvent téléphoner en déplacement. 
    *  La direction : Un numéro qui peut joindre tous les autres postes internes ainsi que l’extérieur. Ce numéro ne peut pas être joint directement, les 
       appels devant transiter préalablement par la secrétaire.
-* Les employés doivent pouvoir disposer d’une boîte vocale. L’entreprise est en outre engagée dans le rachat d’une entreprise concurrente. Il vous est 
-  donc demandé d’étudier dès maintenant la fusion des deux réseaux téléphoniques. Cela signifie que :
+* Les employés doivent pouvoir disposer d’une boîte vocale. Pour la fusion des deux réseaux téléphoniques :
    * Les deux plans d’adressage doivent être fusionnés en minimisant les changements nécessaires
    * Les deux serveurs de téléphonie doivent être configurés pour que les deux sites puissent se contacter en utilisant le nouveau plan d’adressage 
      interne. Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnalités supplémentaires, comme par exemple la visio-conférence ou 
      l’utilisation de téléphones ou de passerelles SIP vers la téléphonie classique.
+
+## Elements à mettre en place   
+
+Mise en place d'un serveur VoIP
+
+Mise en place d'un firewall afin de sécuriser le serveur.
+
+Un plan de numérotation
+
+Connexion entre les différents départements
+
+Connexion du réseau interne vers Internet et inversement.
+
+Configuration du SOA-externe afin de permettre les connexions du réseau public vers certaines lignes internes (Ajout des RR SRV dans le fichier de zone)
+
+Configuration d'un PBAX qui permet de relier des lignes internes au réseau public
+
+
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
