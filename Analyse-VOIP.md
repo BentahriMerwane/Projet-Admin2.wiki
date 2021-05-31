@@ -21,19 +21,19 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
 
 ## Elements à mettre en place   
 
-Mise en place d'un serveur VoIP
+* Mise en place d'un serveur VoIP
 
-Mise en place d'un firewall afin de sécuriser le serveur.
+* Mise en place d'un firewall afin de sécuriser le serveur.
 
-Un plan de numérotation
+* Un plan de numérotation
 
-Connexion entre les différents départements
+* Connexion entre les différents départements
 
-Connexion du réseau interne vers Internet et inversement.
+* Connexion du réseau interne vers Internet et inversement.
 
-Configuration du SOA-externe afin de permettre les connexions du réseau public vers certaines lignes internes (Ajout des RR SRV dans le fichier de zone)
+* Configuration du SOA-externe afin de permettre les connexions du réseau public vers certaines lignes internes (Ajout des RR SRV dans le fichier de zone)
 
-Configuration d'un PBAX qui permet de relier des lignes internes au réseau public
+* Configuration d'un PBAX qui permet de relier des lignes internes au réseau public
 
 
 
