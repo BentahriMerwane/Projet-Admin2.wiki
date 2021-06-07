@@ -163,10 +163,10 @@ La première des solutions pour se connecter au serveur et accéder à nos bases
 Dans le fichier php insérer ces lignes.
 
 
-> $hostname='172.16.0.7'; -> IP du serveur Mysql
-> $user = "user_b2b"; -> Utilisateur pour la connexion à la base de données
-> $password = "mot_de_passe"; -> mot de passe pour les connexions
-> $database = "db_b2b"; -> base de données
+> $hostname='172.16.0.7'; -> IP du serveur Mysql <br>
+> $user = "user_b2b"; -> Utilisateur pour la connexion à la base de données<br>
+> $password = "mot_de_passe"; -> mot de passe pour les connexions<br>
+> $database = "db_b2b"; -> base de données<br>
 > $table = "todo_list"; -> table de données
 
 ### Solution 2
@@ -179,10 +179,44 @@ Nous postons généralement les fichiers de configurations sur GITHUB qui peut �
 
 * les variables contantant la configuration
 
-> $mysql_host = $mysql_config['host'];
-> $mysql_username = $mysql_config['username'];
-> $mysql_password = $mysql_config['password'];
+> $mysql_host = $mysql_config['host'];<br>
+> $mysql_username = $mysql_config['username'];<br>
+> $mysql_password = $mysql_config['password'];<br>
 > $mysql_database = $mysql_config['database'];
 
-## les permissions sur les fichiers
+## les permissions sur les fichiers de configurations WEB
+
+Nous devons crée un utilisateur spécifique pour la configuration apache, nous allons utiliser un utilisateur nommée apache et qu'il soit propriétaire des fichiers de configurations.
+
+* Créez un utilisateur et un groupe appelés apache
+
+> # groupadd apache<br>
+> # useradd –G apache apache
+
+* Changer la propriété du répertoire d'installation Apache en un utilisateur non privilégié nouvellement créé
+
+> chown –R apache:apache /chemin_vers_configuration/apache
+
+
+* attribuer directive utilisateur et groupe dna sle fichiers httpd.conf 
+
+> User apache <br>
+> Group apache
+
+### Protéger les autorisations de répertoire binaire et de configuration
+
+Par défaut, l'autorisation pour le binaire et la configuration est 755, ce qui signifie que tout utilisateur d'un serveur peut afficher la configuration. Vous pouvez interdire à un autre utilisateur d'accéder au dossier conf et bin.
+
+* Modifier l'autorisation du dossier bin et conf
+
+> # chmod –R 750 bin conf
+
+*le propriaitaire des fichiers à tous les droits (lecture, écriture et exécution)
+*le groupe propriaitaire des fichiers (lecture et exécution)
+*les autres (aucun droit)
+
+
+
+
+
 
