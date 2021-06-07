@@ -190,8 +190,8 @@ Nous devons crée un utilisateur spécifique pour la configuration apache, nous 
 
 * Créez un utilisateur et un groupe appelés apache
 
-> # groupadd apache<br>
-> # useradd –G apache apache
+>  groupadd apache<br>
+>  useradd –G apache apache
 
 * Changer la propriété du répertoire d'installation Apache en un utilisateur non privilégié nouvellement créé
 
@@ -209,7 +209,7 @@ Par défaut, l'autorisation pour le binaire et la configuration est 755, ce qui 
 
 * Modifier l'autorisation du dossier bin et conf
 
-> # chmod –R 750 bin conf
+>  chmod –R 750 bin conf
 
 *le propriaitaire des fichiers à tous les droits (lecture, écriture et exécution)
 *le groupe propriaitaire des fichiers (lecture et exécution)
