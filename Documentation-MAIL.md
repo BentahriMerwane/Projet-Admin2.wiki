@@ -92,7 +92,16 @@ Maildir
 
 1.Pour supprimer tous les fichiers utilisateur du système
 
-* deluser --remove-home tecmint
+* deluser --remove-home <utilisateur>
+
+Ou via la commande **usermod** qui modifie les fichiers d'administration des comptes du système selon les modifications qui ont été indiquées sur la ligne de commande.
+
+La procédure suivante est recommandée pour supprimer un utilisateur du serveur Linux. Tout d'abord, verrouillez le compte utilisateur, saisissez : OU définissez la date à laquelle le compte utilisateur sera désactivé (la syntaxe est ) : si l'utilisateur essaie de se connecter, il recevra le message suivant :
+
+* passwd -l user -> verrouille l'utilisateur
+
+* usermod --expiredate 1 user -> désactive l'utilisateur dans une journée
+
 
 Pour vérifier que l'utilisateur est bien supprimé allez voir  dans le fichier /home si l'utilisateur n'y est plus.
 
@@ -105,6 +114,16 @@ le fichier auth.conf dans conf.d pour ajouter le mécanisme d'authentification �
 
 * La ligne  auth_mechanisms = plain login.
 
+**Procédure en cas de suppression d'un nouvel utilisateur**
+
+1. doveadm director kick user@example.com -> permet de nettoyer sa boite-émail
+2. doveadm obox user delete -u user@example.com -> permet de supprimer l'utilisateur et tout ce qui lui est liée,cela comprend tous les fichiers de messages en cours et toute l'indexation de Dovecot 
+et la mise en cache des métadonnées 
+
+ou 
+
+> rm -rf `doveadm user -f home $username`
+ 
 ## Troubleshooting
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
