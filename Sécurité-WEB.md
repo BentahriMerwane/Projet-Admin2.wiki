@@ -123,4 +123,66 @@ La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, 
 
 La fonction **bind_param()** Associe une variable PHP à un paramètre d'une requête SQL .
 
+## Base de données
+
+Pour la sécurité de notre base de données , le serveur web disposeras d'un utilisateur avoir des droits limité qui pourras seulement lire (select) et ajouter (insert). Cette utilisateur dispose de ces droits car ce sont ceux nécessaire au site web B2B.
+
+
+### Création d'un utilisateur
+
+1. Accédez à la ligne de commande et entrez dans le serveur MySQL
+
+> mysql
+
+2. Le script renvoie ce résultat, qui vérifie que vous accédez à un serveur MySQL.
+
+> mysql>
+
+3. Ensuite, exécutez la commande suivante :
+
+> CREATE USER 'user_b2b'@'172.16.0.7' IDENTIFIED BY 'mot_de_passe';
+
+### Droits à user_b2b
+
+**toujours dans le serveur mysql**
+
+> mysql> GRANT SELECT,INSERT,UPDATE ON db_b2b.* TO 'user_b2b'@'172.16.0.7';
+> mysql> FLUSH PRIVILEGES;
+
+- SELECT – Permet aux utilisateurs de récupérer des données
+- INSERT – Permet à  l'utilisateur d’ajouter de nouvelles entrées dans les tableaux
+- ON db_b2b.* - pour la base d données db_b2b . toutes les tables dans cette base de données. 
+- FLUSH PRIVILEGES -> Prendre en compte les changements
+
+## liaison serveur WEB à la base de données
+
+### Solution 1 :
+
+La première des solutions pour se connecter au serveur et accéder à nos bases de données MySQL serait d'établir directement une connexion vers la base de données dans le fichier php liées au formulaires b2b.
+
+Dans le fichier php insérer ces lignes.
+
+
+> $hostname='172.16.0.7'; -> IP du serveur Mysql
+> $user = "user_b2b"; -> Utilisateur pour la connexion à la base de données
+> $password = "mot_de_passe"; -> mot de passe pour les connexions
+> $database = "db_b2b"; -> base de données
+> $table = "todo_list"; -> table de données
+
+### Solution 2
+
+Nous postons généralement les fichiers de configurations sur GITHUB qui peut être vue pas tous , alors nous utiliserons un fichier ini qui pourras être analyse par le script PHP via une la fonction dans le PHP **parse_ini_file — Analyse un fichier de configuration**. Et les fichier ini ne seras pas poster sur Github avec un gitignore qui contiendras l'extension .ini .
+
+* parse_ini_file() charge le fichier filename et retourne les configurations qui s'y trouvent sous forme d'un tableau associatif. 
+
+> $mysql_config = parse_ini_file('mysql.ini');
+
+* les variables contantant la configuration
+
+> $mysql_host = $mysql_config['host'];
+> $mysql_username = $mysql_config['username'];
+> $mysql_password = $mysql_config['password'];
+> $mysql_database = $mysql_config['database'];
+
+## les permissions sur les fichiers
 
