@@ -109,6 +109,18 @@ _Explication de la commande : _
 6. Vérifier si le site web www ou b2b est munis d'un cadenas qui signifie que le HTTPS est mis en place. Ou 
 Si vous souhaitez tester la bonne sécurisation de votre installation, des sites telle que [Qualys](https://www.ssllabs.com/ssltest/index.html) qui va vérifier point par point votre sécurisation ssl.
 
+## Pourquoi mon HTTPS ne fonctionnent pas 
+
+La demande de  certificat auprès d'une autorité de certification (CA) ne fonctionnent pas puisque la configuration apache n'est pas bonne la lien entre le site web et le ServerNAme n'est pas détecter . Lors de l'ajout de mon domaine il me disent que celui-ci n'est pa trouver sur le serveur web or il est renseigner.
+
+![Erreur certbot](https://github.com/BentahriMerwane/Projet-Admin2/blob/main/documentation/Probl%C3%A8mes/VOIP/erreur-certbot.JPG)
+
+Solution : 
+
+Le faite d'avoir utiliser une image docker toute faite pour la configuration du WEb n'est pas la meilleur. Nous aurions du faire un configuration apache de A-Z et de renseigner nos propres informations telle le serveur de noms .
+
+
+
 ## Injection SQL
 
 La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité. 
