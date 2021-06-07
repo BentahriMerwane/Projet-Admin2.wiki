@@ -33,11 +33,20 @@ sudo apt update
 
 sudo apt-get install apache2
 
+Pour démarrer, redémarrer ou stopper le service apache : 
+```sudo service apache2 restart/start/stop```
+
 * BIND9 :
 
 apt update
 
 apt-get install --only-upgrade bind9
+
+Pour démarrer, redémarrer ou stopper le service Bind :
+```service bind9 start/stop/restart```
+
+Tapez la commande suivante pour recharger le serveur BIND pour recharger le fichier de zone ou modifications du fichier de configuration:
+```service bind9 reload```
 
 Supprimer un utilisateur de la base de données :
 DROP USER 'name_user'@'adresse_ip_user'
